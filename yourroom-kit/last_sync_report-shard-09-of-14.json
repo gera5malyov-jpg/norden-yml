@@ -1,6 +1,6 @@
 {
   "status": "УСПЕШНО",
-  "started_at": "2026-10-31T11:10:00+00:00",
+  "started_at": "2026-11-28T14:28:50+00:00",
   "dry_run": false,
   "source": "https://yourroom.ru/",
   "supplier": "ВашаКомната",
@@ -20,25 +20,145 @@
   "missing_rule": "если URL исчез из полного sitemap — остаток 0",
   "description_rule": "упоминания ВашаКомната/Вашакомната.РФ/yourroom.ru удаляются",
   "photo_rule": "используются только изображения без водяного знака; сначала ищется чистый оригинал, затем пробуется программное удаление; без пригодного фото карточка не создается",
-  "sitemap_urls": 575,
-  "product_pages_requested": 575,
-  "product_cards_parsed": 575,
-  "created": 2,
-  "updated": 562,
-  "zeroed_missing": 16,
-  "skipped_no_clean_photo": 11,
+  "sitemap_urls": 583,
+  "product_pages_requested": 583,
+  "product_cards_parsed": 583,
+  "created": 15,
+  "updated": 553,
+  "zeroed_missing": 27,
+  "skipped_no_clean_photo": 15,
   "skipped_no_price": 0,
-  "price_updates": 564,
-  "stock_updates": 580,
-  "images_clean_original": 254,
-  "images_clean_alternate": 1836,
-  "images_watermark_removed": 21,
-  "images_rejected_watermark_or_error": 51,
-  "images_uploaded": 24,
-  "image_upload_errors": 24,
+  "price_updates": 568,
+  "stock_updates": 595,
+  "images_clean_original": 247,
+  "images_clean_alternate": 1855,
+  "images_watermark_removed": 19,
+  "images_rejected_watermark_or_error": 52,
+  "images_uploaded": 45,
+  "image_upload_errors": 54,
   "parse_errors": [],
   "errors": [],
   "warnings": [
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
     {
       "stage": "kit_image_upload",
       "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
@@ -331,8 +451,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-16m14m",
       "name": "Модульная кухня \"Лофт\" 1,6*1,4м - Дуб крафт табачный + Графит",
-      "customer_price": "38732",
-      "old_price": "48420",
+      "customer_price": "40770",
+      "old_price": "50960",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -588,8 +708,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-venetsiya-16-m",
       "name": "Модульная кухня \"Венеция\" 1,6м - Санторини чёрный/Санторини белый",
-      "customer_price": "30647",
-      "old_price": "45070",
+      "customer_price": "32260",
+      "old_price": "47440",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -619,8 +739,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-basya-20-yasen-shimo-temnyj--yasen-shimo-svetlyj",
       "name": "Шкаф-купе \"Бассо\" 1,3 м - ясень шимо темный/ясень шимо светлый",
-      "customer_price": "12591",
-      "old_price": "24210",
+      "customer_price": "14507",
+      "old_price": "27900",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -652,8 +772,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-fortuna-venge-dub-belfort",
       "name": "Шкаф-купе \"Фортуна\" 1,7 м - венге/дуб белфорт",
-      "customer_price": "27733",
-      "old_price": "61630",
+      "customer_price": "33099",
+      "old_price": "73550",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -691,8 +811,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-fortuna-belyj1",
       "name": "Шкаф-купе \"Фортуна\" 1,7 м - Белое дерево",
-      "customer_price": "27491",
-      "old_price": "61090",
+      "customer_price": "32541",
+      "old_price": "72310",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -932,8 +1052,8 @@
     {
       "source_url": "https://yourroom.ru/products/stenka-makarena-4-vengeyasen-shimo-temnyj",
       "name": "Стенка \"Макарена-4\" - Венге / Ясень шимо темный",
-      "customer_price": "26218",
-      "old_price": "34960",
+      "customer_price": "27666",
+      "old_price": "36890",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -1074,8 +1194,8 @@
     {
       "source_url": "https://yourroom.ru/products/kompyuternyj-stol-olimp-dub-sonoma--belyj",
       "name": "Компьютерный стол \"Олимп\" - Дуб сонома/Белый",
-      "customer_price": "5701",
-      "old_price": "11400",
+      "customer_price": "6427",
+      "old_price": "12850",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Столы",
@@ -1145,8 +1265,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-16m-kr-160-ronda-venge",
       "name": "Кровать \"РОНДА\" 1,6*2,0 м с основанием ДСП (КР-160) - венге",
-      "customer_price": "6510",
-      "old_price": "11840",
+      "customer_price": "7145",
+      "old_price": "12990",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Кровати и тахты",
@@ -1246,7 +1366,7 @@
     },
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-nikol-3-yasen-shimo",
-      "name": "Шкаф-купе \"НИКОЛЬ-3\" 1,7 м - Ясень Шимо-Лиственница темная",
+      "name": "Шкаф-купе \"НИКОЛЬ-3\" 1,7 м - Ясень Шимо / Лиственница темная",
       "customer_price": "34136",
       "old_price": "56890",
       "manufacturer": "Эра",
@@ -1264,7 +1384,7 @@
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12 месяцев",
         "Страна-производитель": "Россия",
-        "Цвет": "Ясень Шимо-Лиственница темная"
+        "Цвет": "Ясень Шимо / Лиственница темная"
       },
       "description_preview": "Шкаф купе – это востребованная конструкция для каждого жилого помещения. Шкаф-купе \"НИКОЛЬ\" сочетает в себе продуманное внутреннее наполнение, современный дизайн и гармоничное оформление фасадов с отфрезерованными накладками из МДФ. Вся серия шкафов-купе «НИКОЛЬ» оснащена надежными, качественными и долговечными комплектующими. Двери в конструкции являются раздвижными. В данной модели используются АЛЮМИНИЕВЫЕ направляющие, по которым передвигаются ролики, за счет чего осуществляется бесшумное отк",
       "source_images": 4,
@@ -1279,8 +1399,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhnya-london-18m-dub-izumrud",
       "name": "Модульная кухня \"Лондон\" 1,8м - Дуб изумруд",
-      "customer_price": "28604",
-      "old_price": "35760",
+      "customer_price": "29087",
+      "old_price": "36360",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -1321,8 +1441,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-kjoln-24m-uluchshennaya-furnitura-soft-dajmond",
       "name": "Модульная кухня \"Кёльн\" 2,4м (Улучшенная фурнитура) - софт пломбир",
-      "customer_price": "42098",
-      "old_price": "54670",
+      "customer_price": "42976",
+      "old_price": "55810",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -1459,8 +1579,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-line-20-m-s",
       "name": "Модульная кухня \"Норд Line\" 2,0 м (стекло) - камень беж/софт пломбир",
-      "customer_price": "43537",
-      "old_price": "54420",
+      "customer_price": "45911",
+      "old_price": "57390",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -1498,8 +1618,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-16m2-m-ugol-universalnyj-gl",
       "name": "Кухонный угловой гарнитур \"Лофт\" 1,6*2,0 м - Белый (корпус) / Белый, Венге (фасад)",
-      "customer_price": "43681",
-      "old_price": "68250",
+      "customer_price": "45980",
+      "old_price": "71840",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -1650,8 +1770,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-detskaya-delfin-6-mdf-16m-belyj-glyanets",
       "name": "Кровать детская \"Дельфин-6\" 0,8*1,6 м - Белый глянец / Ясень шимо светлый (левый)",
-      "customer_price": "14254",
-      "old_price": "19010",
+      "customer_price": "15041",
+      "old_price": "20050",
       "manufacturer": "Регион 058",
       "category_path": [
         "Детская мебель",
@@ -1685,8 +1805,8 @@
     {
       "source_url": "https://yourroom.ru/products/kompyuternyj-stol-sk-11-ldsp-venge",
       "name": "Компьютерный стол \"СК-11\" - Венге",
-      "customer_price": "7695",
-      "old_price": "12830",
+      "customer_price": "8145",
+      "old_price": "13580",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -1787,8 +1907,8 @@
     {
       "source_url": "https://yourroom.ru/products/detskaya-krovat-yunior-9-16-mdf-belyj-glyanets--yasen-svetlyj-levyj",
       "name": "Кровать детская \"Юниор-9\" 0,8*1,6 м - Белый глянец / Ясень шимо светлый (левый)",
-      "customer_price": "14145",
-      "old_price": "18860",
+      "customer_price": "14927",
+      "old_price": "19900",
       "manufacturer": "Регион 058",
       "category_path": [
         "Детская мебель",
@@ -1825,8 +1945,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-detskaya-delfin-2-mdf-16m-vanil-matovaya--yasen-shimo-svetlyj",
       "name": "Кровать детская \"Дельфин-2\" 0,8*1,6 м - Ваниль матовая / Ясень светлый",
-      "customer_price": "11919",
-      "old_price": "17030",
+      "customer_price": "12577",
+      "old_price": "17970",
       "manufacturer": "Регион 058",
       "category_path": [
         "Детская мебель",
@@ -1926,8 +2046,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-detskaya-delfin-6-mdf-18m-belyj-p",
       "name": "Кровать детская \"Дельфин-6\" 0,8*1,8 м - Белый глянец / Ясень шимо светлый (правый)",
-      "customer_price": "15566",
-      "old_price": "20750",
+      "customer_price": "16426",
+      "old_price": "21900",
       "manufacturer": "Регион 058",
       "category_path": [
         "Детская мебель",
@@ -2060,8 +2180,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-nota-28",
       "name": "Комод \"Нота-28\" - Дуб скандинавский бежевый+Графит / дуб эндгрейн",
-      "customer_price": "8172",
-      "old_price": "11670",
+      "customer_price": "8624",
+      "old_price": "12320",
       "manufacturer": "Регион 058",
       "category_path": [
         "Комоды"
@@ -2102,8 +2222,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-nota-28-2",
       "name": "Комод \"Нота-28\" №2 - Дуб скандинавский бежевый+Графит / дуб эндгрейн",
-      "customer_price": "13494",
-      "old_price": "17990",
+      "customer_price": "14239",
+      "old_price": "18990",
       "manufacturer": "Регион 058",
       "category_path": [
         "Комоды"
@@ -2140,8 +2260,8 @@
     {
       "source_url": "https://yourroom.ru/products/gostinaya-anneli",
       "name": "Гостиная \"Аннели\" - Белый / Белый глянец",
-      "customer_price": "14058",
-      "old_price": "25560",
+      "customer_price": "15270",
+      "old_price": "27760",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Гостиные",
@@ -2174,8 +2294,8 @@
     {
       "source_url": "https://yourroom.ru/products/gostinaya-flora-4-grafit--dub-kraft-zolotoj",
       "name": "Гостиная \"Флора-4\" (Марта-11) - Дуб крафт золотой / Графит",
-      "customer_price": "26860",
-      "old_price": "44770",
+      "customer_price": "28344",
+      "old_price": "47240",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -2407,8 +2527,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-24-m-m",
       "name": "Модульная кухня \"Норд\" 2,4 м - Софт пломбир/орех канадский",
-      "customer_price": "44374",
-      "old_price": "55470",
+      "customer_price": "46807",
+      "old_price": "58510",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2438,8 +2558,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-prikrovatnaya-karina-6-mdf",
       "name": "Тумба прикроватная \"Карина-6\" - Дуб сонома / Графит",
-      "customer_price": "4181",
-      "old_price": "5500",
+      "customer_price": "4412",
+      "old_price": "5810",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -2493,8 +2613,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-karina-3-1420-m-sandal-svetlyj",
       "name": "Кровать \"Карина-3\" 1,4*2,0 м - сандал светлый",
-      "customer_price": "13756",
-      "old_price": "19650",
+      "customer_price": "14516",
+      "old_price": "20740",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -2524,8 +2644,8 @@
     {
       "source_url": "https://yourroom.ru/products/gostinaya-gamma-2-grafit--dub-kraft-zolotoj",
       "name": "Гостиная \"Гамма-2\" - Дуб крафт золотой / Графит",
-      "customer_price": "36834",
-      "old_price": "49110",
+      "customer_price": "38869",
+      "old_price": "51830",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -2557,8 +2677,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-14-m-n-soft-kakaoorekh-kanadskij",
       "name": "Модульная кухня \"Норд\" 1,4 м Н - софт латте/орех канадский",
-      "customer_price": "36770",
-      "old_price": "49030",
+      "customer_price": "38642",
+      "old_price": "51520",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2586,8 +2706,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhnya-london-18m-dub-grafit1",
       "name": "Модульная кухня \"Лондон\" 1,8м - Дуб графит",
-      "customer_price": "28604",
-      "old_price": "35760",
+      "customer_price": "29087",
+      "old_price": "36360",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2616,8 +2736,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-oliva-metallik-16kh20-m-n-belyj",
       "name": "Модульная угловая кухня \"Олива\" 1,6х2,0 м Н - Белый металлик",
-      "customer_price": "56766",
-      "old_price": "70960",
+      "customer_price": "57032",
+      "old_price": "71290",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2784,89 +2904,6 @@
       "source_images": 1,
       "clean_images": 1,
       "clean_modes": [
-        "clean_original"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/polka-navesnaya-pn-001-granzh",
-      "name": "Полка навесная \"ГРАНЖ\" ПН-001 - Дуб Крафт золотой",
-      "customer_price": "4406",
-      "old_price": "5870",
-      "manufacturer": "МК Стиль",
-      "category_path": [
-        "Распашные шкафы",
-        "Стеллажи"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "902x298x900 мм",
-        "Вес": "31 кг",
-        "Объем": "0.05 м³",
-        "Материал каркаса": "ЛДСП",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Навес мебели в стоимость сборки не входит. ГРАНЖ Полка навесная ПН-001 (квадрат) Габариты модуля: Д.902 х В.900 х Г.298 мм Описание: Крепление к стене на врезных нерегулируемых навесах. Сборка УНИВЕРСАЛЬНАЯ (8 возможных вариантов исполнения). Внутреннее пространство разделено на три отсека: два внешних (высота 334мм) и один средний (высота 168мм). Внешние отсеки поделены перегородкой на отделения шириной 586 и 266мм. Нагрузка - не более 8кг при равномерно распределённых статичных нагрузках. Цвет",
-      "source_images": 3,
-      "clean_images": 3,
-      "clean_modes": [
-        "clean_original",
-        "clean_original",
-        "clean_original"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/tumba-napolnaya-tm-001-granzh-grafit-soft-matovyj",
-      "name": "Тумба напольная \"ГРАНЖ\" ТМ-001 - Серый Шифер / Графит Софт матовый",
-      "customer_price": "4697",
-      "old_price": "5870",
-      "manufacturer": "МК Стиль",
-      "category_path": [
-        "Гостиные",
-        "ТВ-тумбы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "902x416x370 мм",
-        "Вес": "31 кг",
-        "Объем": "0.05 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Ширина ТВ ниши": "900",
-        "Высота ТВ ниши": "2000",
-        "Нужна ли сборка": "Да",
-        "Страна-производитель": "Россия",
-        "Цвет": "Серый Шифер / Графит Софт матовый"
-      },
-      "description_preview": "Описание: Тумба на регулируемых опорах. Внутреннее пространство цельное, без перегородок и полок. Накладной фасад МДФ с фрезеровкой. Без ручки. Открывание/закрывание при помощи отталкивателя — путём нажатия на фасад. Откидная створка на секретерных газ-лифтах. Не имеет видимых снаружи крепежей. Цветовая гамма: - Корпус - Белый (Шагрень) / Фасад МДФ - матовая Белый Софт - Корпус - Серый Шифер / Фасад МДФ - матовая Графит Софт - Кромка – в цвет корпуса. - Задняя стенка - Белая Используемые материа",
-      "source_images": 3,
-      "clean_images": 3,
-      "clean_modes": [
-        "clean_original",
-        "clean_original",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/shkaf-navesnoj-shn-001-granzh-belyj-soft-matovyj",
-      "name": "Шкаф навесной \"ГРАНЖ\" ШН-001 - Белый (Шагрень) / Белый Софт матовый",
-      "customer_price": "3236",
-      "old_price": "5390",
-      "manufacturer": "МК Стиль",
-      "category_path": [
-        "Распашные шкафы",
-        "Полки"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "302x320x600 мм",
-        "Вес": "31 кг",
-        "Объем": "0.02 м³",
-        "Материал каркаса": "ЛДСП",
-        "Страна-производитель": "Россия",
-        "Цвет": "Белый (Шагрень) / Белый Софт матовый"
-      },
-      "description_preview": "Навес мебели в стоимость сборки не входит. Шкаф навесной на регулируемых навесах. Универсальная сборка. Внутреннее пространство поделено съемной полкой на два равных отделения. Накладной фасад МДФ с фрезеровкой. Без ручки. Открывание/закрывание при помощи отталкивателя — путём нажатия на фасад. Не имеет видимых снаружи крепежей. Цветовая гамма: - Корпус - Белый (Шагрень) / Фасад МДФ - матовая Белый Софт - Корпус - Серый Шифер / Фасад МДФ - матовая Графит Софт - Кромка – в цвет корпуса. - Задняя ",
-      "source_images": 2,
-      "clean_images": 2,
-      "clean_modes": [
-        "clean_original",
         "clean_original"
       ]
     },
@@ -3119,8 +3156,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-alyans-10-20-m-grafit-2",
       "name": "Шкаф-купе \"Альянс-10\" 2,0 м с зеркалом - Зеркало, Графит",
-      "customer_price": "36526",
-      "old_price": "48700",
+      "customer_price": "38662",
+      "old_price": "51550",
       "manufacturer": "Регион 058",
       "category_path": [
         "Шкафы-купе"
@@ -3185,8 +3222,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-16-m-dub",
       "name": "Шкаф четырехдверный \"Бастион\" 1,6 м - дуб крафт золотой",
-      "customer_price": "16570",
-      "old_price": "22090",
+      "customer_price": "17539",
+      "old_price": "23390",
       "manufacturer": "Регион-58 (склад)",
       "category_path": [
         "Распашные шкафы",
@@ -3227,8 +3264,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-bastion-16m-belyj",
       "name": "Антресоль \"Бастион\" 1,6 м - белый древесный",
-      "customer_price": "5258",
-      "old_price": "6570",
+      "customer_price": "5549",
+      "old_price": "6940",
       "manufacturer": "Регион-58 (склад)",
       "category_path": [
         "Распашные шкафы",
@@ -3317,8 +3354,8 @@
     {
       "source_url": "https://yourroom.ru/products/stellazh-akatsiya-belyj",
       "name": "Стеллаж \"Акация\" - белый древесный",
-      "customer_price": "8417",
-      "old_price": "12950",
+      "customer_price": "8882",
+      "old_price": "13660",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -3348,8 +3385,8 @@
     {
       "source_url": "https://yourroom.ru/products/stol-uglovoj-akatsiya-belyj",
       "name": "Стол угловой \"Акация\" - белый древесный",
-      "customer_price": "7620",
-      "old_price": "20590",
+      "customer_price": "8041",
+      "old_price": "21730",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -3382,8 +3419,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-pion-2-2",
       "name": "Тумба прикроватная \"Пион\" - сандал светлый",
-      "customer_price": "3285",
-      "old_price": "3860",
+      "customer_price": "3467",
+      "old_price": "4080",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -3412,8 +3449,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-2-pion",
       "name": "Комод \"Пион\" №2 5 ящиков - сандал светлый",
-      "customer_price": "8869",
-      "old_price": "23970",
+      "customer_price": "9359",
+      "old_price": "25290",
       "manufacturer": "Регион 058",
       "category_path": [
         "Комоды"
@@ -3443,8 +3480,8 @@
     {
       "source_url": "https://yourroom.ru/products/kompyuternyj-stol-sk-11-ldsp-venge-2",
       "name": "Компьютерный стол \"СК-11\" (Улучшенная фурнитура) - Венге",
-      "customer_price": "8738",
-      "old_price": "14560",
+      "customer_price": "9249",
+      "old_price": "15420",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -3680,8 +3717,8 @@
     {
       "source_url": "https://yourroom.ru/products/pismennyj-stol-ps-03-shimo",
       "name": "Письменный стол ПС-03 - ясень шимо светлый",
-      "customer_price": "3783",
-      "old_price": "5400",
+      "customer_price": "3992",
+      "old_price": "5700",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -3746,8 +3783,8 @@
     {
       "source_url": "https://yourroom.ru/products/obuvnitsa-2-kh-yarusnaya-vizit-9-artvud",
       "name": "Обувница 2-х ярусная \"Визит-9\" - артвуд темный/артвуд светлый",
-      "customer_price": "9213",
-      "old_price": "13160",
+      "customer_price": "9722",
+      "old_price": "13890",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для прихожей",
@@ -3774,8 +3811,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikhozhaya-vizit-9",
       "name": "Прихожая \"Визит-9\" - артвуд темный/артвуд светлый",
-      "customer_price": "37558",
-      "old_price": "83460",
+      "customer_price": "39633",
+      "old_price": "88070",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для прихожей",
@@ -3978,8 +4015,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-08-m-dub-2-2",
       "name": "Шкаф двухдверный \"Бастион\" 0,8 м (Улучшенная фурнитура) - дуб крафт золотой",
-      "customer_price": "10261",
-      "old_price": "13680",
+      "customer_price": "10861",
+      "old_price": "14480",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -4012,8 +4049,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhstvorchatyj-2-ldsp-vengeyasen-shimo-svetlyj-2",
       "name": "Шкаф двустворчатый №2 ЛДСП (Улучшенная фурнитура) - Венге / Ясень Шимо светлый",
-      "customer_price": "11844",
-      "old_price": "15790",
+      "customer_price": "12498",
+      "old_price": "16660",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -4079,8 +4116,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bergen-shk-400-s-zerkalom-beloe-derevo",
       "name": "Шкаф однодверный \"Берген\" ШК-400 с зеркалом - Белое дерево",
-      "customer_price": "10676",
-      "old_price": "13350",
+      "customer_price": "11160",
+      "old_price": "13950",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -4111,8 +4148,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-20-m-belyj-2-2",
       "name": "Шкаф \"Бастион\" 2,0 м (Улучшенная фурнитура) - белый древесный",
-      "customer_price": "24433",
-      "old_price": "44420",
+      "customer_price": "25862",
+      "old_price": "47020",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -4263,8 +4300,8 @@
     {
       "source_url": "https://yourroom.ru/products/stellazh-knizhnyj-1-dub",
       "name": "Стеллаж книжный №1 - Дуб крафт золотой",
-      "customer_price": "4987",
-      "old_price": "9970",
+      "customer_price": "5262",
+      "old_price": "10520",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -4293,8 +4330,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-20-m-s-antresolyu-dub",
       "name": "Шкаф четырехдверный \"Бастион\" с антресолью 2,0 м - дуб крафт золотой",
-      "customer_price": "24188",
-      "old_price": "32250",
+      "customer_price": "25602",
+      "old_price": "34140",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -5026,8 +5063,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikhozhaya-kseniya-3-uluchshennaya-furnitura-yasen-shimo-temnyj--yasen-shimo-svetlyj",
       "name": "Прихожая \"Ксения-3\" (Улучшенная фурнитура) - Ясень шимо темный / Ясень шимо светлый",
-      "customer_price": "12795",
-      "old_price": "19680",
+      "customer_price": "13501",
+      "old_price": "20770",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для прихожей",
@@ -5235,8 +5272,8 @@
     {
       "source_url": "https://yourroom.ru/products/zhurnalnyj-stol-astra-belyj-sonoma",
       "name": "Журнальный стол \"Астра\" - Дуб сонома / Белый софт",
-      "customer_price": "4616",
-      "old_price": "8390",
+      "customer_price": "4871",
+      "old_price": "8860",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -5262,8 +5299,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-km-002",
       "name": "Комод с ящиками КМ-002 - венге/дуб белфорд",
-      "customer_price": "4972",
-      "old_price": "11050",
+      "customer_price": "5368",
+      "old_price": "11930",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Комоды"
@@ -5293,8 +5330,8 @@
     {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-kastillo-temnyj-h26-mm-900",
       "name": "Столешница Кастилло темный (h26 мм) - 900 мм",
-      "customer_price": "2588",
-      "old_price": "2880",
+      "customer_price": "2731",
+      "old_price": "3030",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -5317,8 +5354,8 @@
     {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-dub-votan-h38-mm-400",
       "name": "Столешница Дуб Вотан (h38 мм) - 400 мм",
-      "customer_price": "1765",
-      "old_price": "1960",
+      "customer_price": "1862",
+      "old_price": "2070",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -5341,8 +5378,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-detskaya-delfin-2-0816-m-vanil-matovyj--belyj-drevesnyj",
       "name": "Кровать детская \"Дельфин-2\" 0,8*1,6 м - Ваниль матовый / Белый древесный",
-      "customer_price": "11919",
-      "old_price": "17030",
+      "customer_price": "12577",
+      "old_price": "17970",
       "manufacturer": "Регион 058",
       "category_path": [
         "Детская мебель",
@@ -5377,8 +5414,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-detskaya-delfin-2-0816-m-limon-matovyj--belyj-drevesnyj",
       "name": "Кровать детская \"Дельфин-2\" 0,8*1,6 м - Лимон матовый / Белый древесный",
-      "customer_price": "11919",
-      "old_price": "17030",
+      "customer_price": "12577",
+      "old_price": "17970",
       "manufacturer": "Регион 058",
       "category_path": [
         "Детская мебель",
@@ -5413,8 +5450,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-2-astra-s-podsvetkoj-belyj-softach--belyj-sonoma-podsvetka",
       "name": "Пенал \"Астра\" №2 - Дуб сонома, Белый / Белый глянец, Подсветка",
-      "customer_price": "14634",
-      "old_price": "26610",
+      "customer_price": "15442",
+      "old_price": "28080",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -5445,8 +5482,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-astra-1420-m-s-podjomnym-mekhanizmom-belyj-softach--belyj-sonoma",
       "name": "Кровать \"Астра\" 1,4*2,0 м с подъёмным механизмом - Дуб сонома / Белый софт, Без подсветки",
-      "customer_price": "32281",
-      "old_price": "58690",
+      "customer_price": "34065",
+      "old_price": "61940",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -5481,8 +5518,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-astra-1620-m-s-podjomnym-mekhanizmom-belyj-softach--belyj-sonoma",
       "name": "Кровать \"Астра\" 1,6*2,0 м с подъёмным механизмом - Дуб сонома / Белый софт, Без подсветки",
-      "customer_price": "34761",
-      "old_price": "57940",
+      "customer_price": "36682",
+      "old_price": "61140",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -5517,8 +5554,8 @@
     {
       "source_url": "https://yourroom.ru/products/stenka-makarena-4-uluchshennaya-furnitura-yasen-shimo-svetlyj--yasen-shimo-temnyj",
       "name": "Стенка \"Макарена-4\" (Улучшенная фурнитура) - Ясень шимо светлый / Ясень шимо темный",
-      "customer_price": "30600",
-      "old_price": "51000",
+      "customer_price": "32290",
+      "old_price": "53820",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -5552,8 +5589,8 @@
     {
       "source_url": "https://yourroom.ru/products/stenka-makarena-4-uluchshennaya-furnitura-venge--yasen-shimo-temnyj",
       "name": "Стенка \"Макарена-4\" (Улучшенная фурнитура) - Венге / Ясень шимо темный",
-      "customer_price": "30600",
-      "old_price": "51000",
+      "customer_price": "32290",
+      "old_price": "53820",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -5655,8 +5692,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-dvukhyarusnaya-bembi-11-0818-m-limon-matovyj",
       "name": "Кровать двухъярусная \"Бемби-11\" 0,8*1,8 м - Лимон матовый / Ясень шимо светлый",
-      "customer_price": "31648",
-      "old_price": "48690",
+      "customer_price": "33396",
+      "old_price": "51380",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -5691,8 +5728,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-stoubi-shk-1000-dub-kraft-zolotoj--glyanets-belyj",
       "name": "Шкаф распашной \"Стоуби\" ШК-1000 - Дуб крафт золотой / Глянец белый",
-      "customer_price": "15738",
-      "old_price": "21860",
+      "customer_price": "17610",
+      "old_price": "24460",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -5757,8 +5794,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-4-kh-stvorchatyj-artek-belyj",
       "name": "Шкаф четырехдверный \"Артек\" - дуб крафт золотой / белый глянец",
-      "customer_price": "32616",
-      "old_price": "40770",
+      "customer_price": "34418",
+      "old_price": "43020",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -5791,8 +5828,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-4-kh-stvorchatyj-artek-grafit",
       "name": "Шкаф четырехдверный \"Артек\" - дуб крафт золотой / графит",
-      "customer_price": "30173",
-      "old_price": "37720",
+      "customer_price": "31840",
+      "old_price": "39800",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -5887,8 +5924,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-bruklin-14kh18-m-n-beton-belyj",
       "name": "Модульная угловая кухня \"Бруклин\" 1,4х1,8 м Н - Бетон белый",
-      "customer_price": "46216",
-      "old_price": "60020",
+      "customer_price": "46522",
+      "old_price": "60420",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -5923,8 +5960,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-bruklin-20-m-beton-belyj",
       "name": "Модульная кухня \"Бруклин\" 2,0 м - Бетон белый",
-      "customer_price": "31175",
-      "old_price": "40490",
+      "customer_price": "31668",
+      "old_price": "41130",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -5955,8 +5992,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-2-kh-yarusnaya-bembi-0820-m-belyj-drevesnyj--gavrish",
       "name": "Кровать 2-х ярусная \"Бемби\" 0,8*2,0 м - Левая, Белый древесный / Гарвиш",
-      "customer_price": "26471",
-      "old_price": "50910",
+      "customer_price": "27934",
+      "old_price": "53720",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -5989,8 +6026,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-2-kh-yarusnaya-bembi-0820-m-belyj-drevesnyj--belyj-glyanets",
       "name": "Кровать 2-х ярусная \"Бемби\" 0,8*2,0 м - Левая, Белый древесный / Белый глянец",
-      "customer_price": "26471",
-      "old_price": "33090",
+      "customer_price": "27934",
+      "old_price": "34920",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -6078,8 +6115,8 @@
     {
       "source_url": "https://yourroom.ru/products/kompyuternyj-stol-sk-17-artvud-temnyjartvud-svetlyj-2-2",
       "name": "Компьютерный стол \"СК-17\" СЛ - артвуд темный/артвуд светлый",
-      "customer_price": "5490",
-      "old_price": "9150",
+      "customer_price": "5790",
+      "old_price": "9650",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -6283,33 +6320,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/komplekt-matras--topper-h20-sm-1800kh2000-mm-2-2",
-      "name": "Комплект комфорт (Матрас + Топпер) h20 см СЛ - 1800х2000 мм",
-      "customer_price": "9290",
-      "old_price": "15480",
-      "manufacturer": "Виктория",
-      "category_path": [
-        "Матрасы, наматрасники",
-        "Матрасы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1800x2000x200 мм",
-        "Вес": "82 кг",
-        "Объем": "0.72 м³",
-        "Срок гарантии, месяцев": "12 месяцев",
-        "Ширина спального места": "1800",
-        "Длина спального места": "2000",
-        "Материал чехла": "Текстиль",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Комплект комфорт (Матрас + Топпер) h20 см -Матрас - Беспружинный материал холкон, высота 16 см -Топпер - Беспружинный материал холкон, высота 3 см, резинки по углам Ткань жаккард стеганный 100 гр синтепона Максимальный вес на 1-го человека: 100 кг Жесткость 1-й стороны: Средняя *Холкон - нетканый синтетический материал, который путем термической обработки получают из мельчайшего витого полиэфирного волокна, напоминающего пружинки, с внутренними полостями.",
-      "source_images": 1,
-      "clean_images": 1,
-      "clean_modes": [
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/160830170903180320120346180321155607",
       "name": "Наматрасник аквастоп СЛ - 800х1800 мм",
       "customer_price": "1290",
@@ -6339,8 +6349,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-2-kh-yarusnaya-bembi-0820-m-yasen-shimo-svetlyj--myata",
       "name": "Кровать 2-х ярусная \"Бемби\" 0,8*2,0 м - Левая, Ясень шимо светлый / Мята",
-      "customer_price": "26471",
-      "old_price": "38930",
+      "customer_price": "27934",
+      "old_price": "41080",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -6373,8 +6383,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-2-kh-yarusnaya-bembi-0820-m-yasen-shimo-temnyj--lajm-glyanets",
       "name": "Кровать 2-х ярусная \"Бемби\" 0,8*2,0 м - Левая, Ясень шимо светлый / Лайм глянец",
-      "customer_price": "26471",
-      "old_price": "31510",
+      "customer_price": "27934",
+      "old_price": "33250",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -6407,8 +6417,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-2-kh-yarusnaya-bembi-0820-m-yasen-shimo-svetlyj--gavrish",
       "name": "Кровать 2-х ярусная \"Бемби\" 0,8*2,0 м - Левая, Ясень шимо светлый / Гарвиш",
-      "customer_price": "26471",
-      "old_price": "60160",
+      "customer_price": "27934",
+      "old_price": "63490",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -6545,8 +6555,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-nota-28-uluchshennaya-furnitura-palisandrgrafit--dub-ekspressiv-bronzaatele-temnyj",
       "name": "Тумба под ТВ \"Нота-28\" (Улучшенная фурнитура) - Палисандр+графит / Дуб экспрессив бронза+ателье темный",
-      "customer_price": "10574",
-      "old_price": "17620",
+      "customer_price": "11158",
+      "old_price": "18600",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -6613,8 +6623,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-kjoln-1618-m",
       "name": "Модульная угловая кухня \"Кёльн\" 1,6*1,8 м - Софт пломбир",
-      "customer_price": "48127",
-      "old_price": "60160",
+      "customer_price": "48807",
+      "old_price": "61010",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -6652,8 +6662,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-16-m-kashemir",
       "name": "Шкаф четырехдверный \"Бастион\" 1,6 м - Кашемир",
-      "customer_price": "18229",
-      "old_price": "24310",
+      "customer_price": "19295",
+      "old_price": "25730",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -6688,8 +6698,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-12-m-uluchshennaya-furnitura-kashemir",
       "name": "Шкаф трехдверный \"Бастион\" 1,2 м (Улучшенная фурнитура) - Кашемир",
-      "customer_price": "15722",
-      "old_price": "26200",
+      "customer_price": "16641",
+      "old_price": "27740",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -6719,8 +6729,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-stoubi-shk-500-uluchshennaya-furnitura-dub-kraft-zolotoj--seryj-grafit",
       "name": "Шкаф \"Стоуби\" ШК-500 (Улучшенная фурнитура) - Дуб крафт золотой / Серый графит",
-      "customer_price": "9850",
-      "old_price": "22390",
+      "customer_price": "10364",
+      "old_price": "23550",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -6882,8 +6892,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-artek-uluchshennaya-furnitura-grafitdub-kraft-zolotoj",
       "name": "Пенал однодверный \"Артек\" (Улучшенная фурнитура) - дуб крафт золотой / графит",
-      "customer_price": "9322",
-      "old_price": "11650",
+      "customer_price": "9837",
+      "old_price": "12300",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -6914,8 +6924,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-2-kh-stvorchatyj-artek-uluchshennaya-furnitura-belyj-glyanetsdub-kraft-zolotoj",
       "name": "Шкаф двухдверный \"Артек\" (Улучшенная фурнитура) - дуб крафт золотой / белый глянец",
-      "customer_price": "17581",
-      "old_price": "21980",
+      "customer_price": "18553",
+      "old_price": "23190",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -7182,8 +7192,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-4-kh-stvorchatyj-ldsp-s-zerkalami-uluchshennaya-furnitura-yasen-shimo-svetlyjyasen-shimo-temnyj",
       "name": "Шкаф четырехдверный ЛДСП с зеркалами (Улучшенная фурнитура) - ясень шимо темный / ясень шимо светлый",
-      "customer_price": "27060",
-      "old_price": "49200",
+      "customer_price": "28555",
+      "old_price": "51920",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -7276,8 +7286,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bergen-shk-2000",
       "name": "Шкаф четырехдверный \"Берген\" ШК-2000 - Белое дерево",
-      "customer_price": "24701",
-      "old_price": "49400",
+      "customer_price": "26849",
+      "old_price": "53700",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -7720,9 +7730,11 @@
         "Страна-производитель": "Россия"
       },
       "description_preview": "",
-      "source_images": 0,
-      "clean_images": 0,
-      "clean_modes": []
+      "source_images": 1,
+      "clean_images": 1,
+      "clean_modes": [
+        "clean_alternate"
+      ]
     },
     {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-strombly-grey-standart-h38-mm-2100-mm",
@@ -7742,9 +7754,11 @@
         "Цвет": "2100 мм"
       },
       "description_preview": "",
-      "source_images": 0,
-      "clean_images": 0,
-      "clean_modes": []
+      "source_images": 1,
+      "clean_images": 1,
+      "clean_modes": [
+        "clean_alternate"
+      ]
     },
     {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-strombly-grey-standart-h38-mm-300-mm",
@@ -7764,9 +7778,11 @@
         "Страна-производитель": "Россия"
       },
       "description_preview": "",
-      "source_images": 0,
-      "clean_images": 0,
-      "clean_modes": []
+      "source_images": 1,
+      "clean_images": 1,
+      "clean_modes": [
+        "clean_alternate"
+      ]
     },
     {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-chjornaya-sakhara-premium-h38-mm-1500-mm",
@@ -7985,8 +8001,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-1-stvorchatyj-shk-1-ronda-s-zerkalom-dub-kraft-seryj--belyj",
       "name": "Шкаф 1-створчатый ШК-1 \"РОНДА\" с зеркалом - Дуб крафт серый / Белый",
-      "customer_price": "9665",
-      "old_price": "13810",
+      "customer_price": "10744",
+      "old_price": "15350",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -8085,8 +8101,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-karina-6-1420-m-mdf-2",
       "name": "Кровать \"Карина-6\" 1,4*2,0 м СЛ - Дуб сонома / Графит",
-      "customer_price": "11990",
-      "old_price": "17130",
+      "customer_price": "12490",
+      "old_price": "17840",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -8115,8 +8131,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-astra-1-uluchshennaya-furnitura-dub-sonoma-belyj--belyj-glyanets-bez-podsvetki",
       "name": "Шкаф двухдверный \"Астра\" №1 (Улучшенная фурнитура) - Дуб сонома, Белый / Белый глянец, Без подсветки",
-      "customer_price": "18970",
-      "old_price": "31620",
+      "customer_price": "20018",
+      "old_price": "33360",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -8175,8 +8191,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-oliva-metallik-1624-n-belyj-metallik",
       "name": "Модульная угловая кухня \"Олива\" 1,6*2,4м Н - Белый металлик",
-      "customer_price": "68517",
-      "old_price": "91360",
+      "customer_price": "68694",
+      "old_price": "91590",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -8277,8 +8293,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhnya-bosko-20m-dub-flagstaff",
       "name": "Кухонный гарнитур \"Боско\" №2 2,0м со стеклом - дуб флагстафф",
-      "customer_price": "22278",
-      "old_price": "27850",
+      "customer_price": "23450",
+      "old_price": "29310",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8307,8 +8323,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhnya-velvet-26-m-uluchshennaya-furnitura-milk--korpus-sonoma",
       "name": "Кухонный гарнитур \"Вельвет\" 2,6м без стекла (Улучшенная фурнитура) - Сонома (корпус) / Милк (фасад)",
-      "customer_price": "45812",
-      "old_price": "59500",
+      "customer_price": "48223",
+      "old_price": "62630",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8339,8 +8355,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhnya-venetsiya-26m-uluchshennaya-furnitura-venge",
       "name": "Модульная кухня \"Венеция\" 2,6м (Улучшенная фурнитура) - венге",
-      "customer_price": "50605",
-      "old_price": "76670",
+      "customer_price": "53268",
+      "old_price": "80710",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8370,8 +8386,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-venetsiya-1214m-uluchshennaya-furnitura-yasen-patina",
       "name": "Модульная угловая кухня \"Венеция\" 1,2*1,4м (Улучшенная фурнитура) - Ясень патина",
-      "customer_price": "30777",
-      "old_price": "44600",
+      "customer_price": "32397",
+      "old_price": "46950",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8427,8 +8443,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-16m-uluchshennaya-furnitura-dub-kraft-tabachnyjgrafit",
       "name": "Модульная кухня \"Лофт\" 1,6 м (Улучшенная фурнитура) - Дуб крафт табачный/Графит",
-      "customer_price": "33428",
-      "old_price": "43980",
+      "customer_price": "35188",
+      "old_price": "46300",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8442,7 +8458,7 @@
         "Материал фасада": "МДФ",
         "Тип сборки": "Универсальная",
         "Тип петель": "Петли с доводчиком",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Высота верхних шкафов, мм": "705",
@@ -8467,8 +8483,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-16m-uluchshennaya-furnitura-palisandr",
       "name": "Модульная кухня \"Лофт\" 1,6 м (Улучшенная фурнитура) - Палисандр",
-      "customer_price": "33428",
-      "old_price": "41790",
+      "customer_price": "35188",
+      "old_price": "43990",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8482,7 +8498,7 @@
         "Материал фасада": "МДФ",
         "Тип сборки": "Универсальная",
         "Тип петель": "Петли с доводчиком",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Высота верхних шкафов, мм": "705",
@@ -8504,8 +8520,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-16m-uluchshennaya-furnitura-milkgrin",
       "name": "Модульная кухня \"Лофт\" 1,6 м (Улучшенная фурнитура) - Милк/Грин",
-      "customer_price": "33428",
-      "old_price": "49890",
+      "customer_price": "35188",
+      "old_price": "52520",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8519,7 +8535,7 @@
         "Материал фасада": "МДФ",
         "Тип сборки": "Универсальная",
         "Тип петель": "Петли с доводчиком",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Высота верхних шкафов, мм": "705",
@@ -8541,8 +8557,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-1609m-uluchshennaya-furnitura-dub-kraft-tabachnyj--niz-grafit",
       "name": "Модульная кухня \"Лофт\" 1,6*0,9м (Улучшенная фурнитура) - Дуб крафт табачный + низ Графит",
-      "customer_price": "32216",
-      "old_price": "42950",
+      "customer_price": "33912",
+      "old_price": "45220",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8579,8 +8595,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-loft-16m20-m-uluchshennaya-furnitura-belyj--venge",
       "name": "Кухонный угловой гарнитур \"Лофт\" 1,6*2,0 м (Улучшенная фурнитура) - Белый (корпус) / Белый, Венге (фасад)",
-      "customer_price": "46957",
-      "old_price": "73370",
+      "customer_price": "49428",
+      "old_price": "77230",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -8608,8 +8624,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-liberti-24m-2-listvennitsa",
       "name": "Модульная кухня \"Либерти\" №2 2,4м - лиственница",
-      "customer_price": "36061",
-      "old_price": "55480",
+      "customer_price": "36859",
+      "old_price": "56710",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -8665,8 +8681,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-antero-p-500-uluchshennaya-furnitura-kashemir-ldsp--shampan-mdf",
       "name": "Пенал \"Антеро\" П-500 (Улучшенная фурнитура) - Кашемир / Шампань (МДФ)",
-      "customer_price": "11962",
-      "old_price": "19940",
+      "customer_price": "13210",
+      "old_price": "22020",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -8698,8 +8714,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-almeriya-shk-800-s-zerkalom-uluchshennaya-furnitura-seryj-grafit-ldsp--barkhat-seryj-mdf",
       "name": "Шкаф \"Альмерия\" ШК-800 с зеркалом (Улучшенная фурнитура) - Серый графит (ЛДСП) / Бархат серый (МДФ)",
-      "customer_price": "21131",
-      "old_price": "38420",
+      "customer_price": "22287",
+      "old_price": "40520",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -8820,9 +8836,9 @@
     },
     {
       "source_url": "https://yourroom.ru/products/yashchiki-bergen-vn2ya-pro-kashemir",
-      "name": "Ящики \"Берген\" ВН2Я ПРО - Кашемир",
-      "customer_price": "2464",
-      "old_price": "3790",
+      "name": "Ящики \"Берген\" ПРО ВН2Я - Кашемир",
+      "customer_price": "2941",
+      "old_price": "4520",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Элементы модульных систем",
@@ -8848,9 +8864,9 @@
     },
     {
       "source_url": "https://yourroom.ru/products/yashchiki-bergen-vn2ya-pro-beloe-derevo",
-      "name": "Ящики \"Берген\" ВН2Я ПРО - Белое дерево",
-      "customer_price": "2340",
-      "old_price": "3600",
+      "name": "Ящики \"Берген\" ПРО ВН2Я - Белое дерево",
+      "customer_price": "2703",
+      "old_price": "4160",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Элементы модульных систем",
@@ -8877,8 +8893,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bergen-pro-shk-800-s-polkami-kashemir-2",
       "name": "Шкаф \"Берген\" ПРО ШК-800 с полками - Кашемир",
-      "customer_price": "12654",
-      "old_price": "15820",
+      "customer_price": "12848",
+      "old_price": "16060",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -8909,8 +8925,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-uglovoj-bergen-shku-920-s-zerkalom-seryj-grafit-2",
       "name": "Шкаф угловой \"Берген\" ШКУ-920 с зеркалом (Улучшенная фурнитура) - Серый графит",
-      "customer_price": "15344",
-      "old_price": "19180",
+      "customer_price": "17088",
+      "old_price": "21360",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -8971,8 +8987,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-bergen-au-920-kashemir",
       "name": "Антресоль \"Берген\" АУ-920 - Кашемир",
-      "customer_price": "3598",
-      "old_price": "4500",
+      "customer_price": "3950",
+      "old_price": "4940",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -9098,8 +9114,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-s-zerkalami-i-yashchikami-bergen-shk-1600-kashemir",
       "name": "Шкаф четырехдверный \"Берген\" ШК-1600 с зеркалами и ящиками - Кашемир",
-      "customer_price": "31843",
-      "old_price": "70760",
+      "customer_price": "34168",
+      "old_price": "75930",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -9158,8 +9174,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bergen-shk-2000-s-zerkalami-seryj-grafit-2-2-2",
       "name": "Шкаф четырехдверный \"Берген\" ШК-2000 с зеркалами (Улучшенная фурнитура) - Серый графит",
-      "customer_price": "37359",
-      "old_price": "74720",
+      "customer_price": "40151",
+      "old_price": "80300",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -9188,8 +9204,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-20-m-s-antresolyu-belyj-drevesnyj--belyj-glyanets",
       "name": "Шкаф четырехдверный \"Бастион\" с антресолью 2,0 м - белый древесный / белый глянец",
-      "customer_price": "27428",
-      "old_price": "49870",
+      "customer_price": "29032",
+      "old_price": "52790",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9219,8 +9235,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-12-m-belyj-drevesnyj--belyj-glyanets",
       "name": "Шкаф трехдверный \"Бастион\" 1,2 м - Белый древесный / Белый глянец",
-      "customer_price": "13757",
-      "old_price": "22930",
+      "customer_price": "14561",
+      "old_price": "24270",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9250,8 +9266,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-bastion-10-m-grafit",
       "name": "Антресоль \"Бастион\" 1,0 м - графит",
-      "customer_price": "3511",
-      "old_price": "3511",
+      "customer_price": "3705",
+      "old_price": "3705",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9279,8 +9295,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-bastion-10-m-dub-kraft-zolotoj--grafit",
       "name": "Антресоль \"Бастион\" 1,0 м - дуб крафт золотой / графит",
-      "customer_price": "3511",
-      "old_price": "3511",
+      "customer_price": "3705",
+      "old_price": "3705",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9308,8 +9324,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-16-m-s-antresolyu-belyj-2-2",
       "name": "Шкаф четырехдверный \"Бастион\" с антресолью 1,6 м (Улучшенная фурнитура) - белый древесный",
-      "customer_price": "25468",
-      "old_price": "50940",
+      "customer_price": "26957",
+      "old_price": "53910",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9339,8 +9355,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-bastion-12-m-s-antresolyu-kashemir-2",
       "name": "Шкаф трехдверный \"Бастион\" с антресолью 1,2 м (Улучшенная фурнитура) - Кашемир",
-      "customer_price": "20928",
-      "old_price": "34880",
+      "customer_price": "22152",
+      "old_price": "36920",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9406,8 +9422,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-akatsiya-kashemir",
       "name": "Тумба под ТВ \"Акация\" - кашемир",
-      "customer_price": "8272",
-      "old_price": "12730",
+      "customer_price": "8729",
+      "old_price": "13430",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -9440,8 +9456,8 @@
     {
       "source_url": "https://yourroom.ru/products/pismennyj-stol-ps-10-yasen-shimo-svetlyj",
       "name": "Письменный стол ПС-10 - Ясень шимо светлый",
-      "customer_price": "9602",
-      "old_price": "9602",
+      "customer_price": "10133",
+      "old_price": "10133",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -9473,8 +9489,8 @@
     {
       "source_url": "https://yourroom.ru/products/veshalka-vsh-1-vega-dub-kraft-seryj--belyj",
       "name": "Вешалка \"Вега\" ВШ-1 - Дуб крафт серый / Белый",
-      "customer_price": "8967",
-      "old_price": "8967",
+      "customer_price": "9989",
+      "old_price": "9989",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для прихожей",
@@ -9505,8 +9521,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvustvorchatyj-kord-10m-dub-kraft-zolotoj--grafit",
       "name": "Шкаф двустворчатый \"Корд\" 1,0м - дуб крафт золотой / графит",
-      "customer_price": "12923",
-      "old_price": "12923",
+      "customer_price": "13637",
+      "old_price": "13637",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9599,8 +9615,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhstvorchatyj-kord-15m-kashemir",
       "name": "Шкаф трехстворчатый \"Корд\" 1,5м - кашемир",
-      "customer_price": "19575",
-      "old_price": "19575",
+      "customer_price": "20657",
+      "old_price": "20657",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9631,8 +9647,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-kord-20m-grafit",
       "name": "Шкаф четырехдверный \"Корд\" 2,0м - графит",
-      "customer_price": "23557",
-      "old_price": "23557",
+      "customer_price": "24859",
+      "old_price": "24859",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9662,8 +9678,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-kord-20m-dub-kraft-zolotoj--grafit",
       "name": "Шкаф четырехдверный \"Корд\" 2,0м - дуб крафт золотой / графит",
-      "customer_price": "23557",
-      "old_price": "23557",
+      "customer_price": "24859",
+      "old_price": "24859",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9693,8 +9709,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-kord-20m-kashemir",
       "name": "Шкаф четырехдверный \"Корд\" 2,0м - кашемир",
-      "customer_price": "23557",
-      "old_price": "23557",
+      "customer_price": "24859",
+      "old_price": "24859",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9862,8 +9878,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhonnyj-garnitur-ajden-pro-20m",
       "name": "Кухонный гарнитур \"Айден\" ПРО 2,0м - серый графит",
-      "customer_price": "25848",
-      "old_price": "25848",
+      "customer_price": "29171",
+      "old_price": "29171",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -9901,8 +9917,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-bergen-km-1200-kashemir",
       "name": "Комод \"Берген\" КМ-1200 - Кашемир",
-      "customer_price": "10400",
-      "old_price": "10400",
+      "customer_price": "11737",
+      "old_price": "11737",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Комоды"
@@ -9932,8 +9948,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-odnodvernyj-bastion-05-m-dub-kraft-zolotoj",
       "name": "Шкаф однодверный \"Бастион\" 0,5 м - Дуб крафт золотой",
-      "customer_price": "7548",
-      "old_price": "7548",
+      "customer_price": "7965",
+      "old_price": "7965",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9962,8 +9978,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-bastion-05-m-kashemir",
       "name": "Антресоль \"Бастион\" 0,5 м - Кашемир",
-      "customer_price": "2281",
-      "old_price": "2281",
+      "customer_price": "2407",
+      "old_price": "2407",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -9991,8 +10007,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikhozhaya-bastion-s-antresolyu-kashemir",
       "name": "Прихожая \"Бастион\" с антресолью - Кашемир",
-      "customer_price": "14752",
-      "old_price": "14752",
+      "customer_price": "15567",
+      "old_price": "15567",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для прихожей",
@@ -10160,8 +10176,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-10-m-dub-kraft-zolotoj--grin",
       "name": "Антресоль \"Авис\" 1,0 м - Дуб крафт золотой / Грин",
-      "customer_price": "4254",
-      "old_price": "4254",
+      "customer_price": "4489",
+      "old_price": "4489",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10189,8 +10205,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-12-m-dub-endrejn--belyj-softach",
       "name": "Антресоль \"Авис\" 1,2 м - Дуб эндгрейн / Белый софтач",
-      "customer_price": "5711",
-      "old_price": "5711",
+      "customer_price": "6026",
+      "old_price": "6026",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10218,8 +10234,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avis-15-m-1-dub-kraft-zolotoj--krema",
       "name": "Шкаф трехдверный \"Авис\" 1,5 м №1 - Дуб крафт золотой / Крема",
-      "customer_price": "25630",
-      "old_price": "25630",
+      "customer_price": "27046",
+      "old_price": "27046",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10250,8 +10266,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avis-15-m-1-dub-kraft-zolotoj--grafit",
       "name": "Шкаф трехдверный \"Авис\" 1,5 м №1 - Дуб крафт золотой / Графит",
-      "customer_price": "25630",
-      "old_price": "25630",
+      "customer_price": "27046",
+      "old_price": "27046",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10282,8 +10298,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-15-m-dub-kraft-zolotoj--grafit",
       "name": "Антресоль \"Авис\" 1,5 м - Дуб крафт золотой / Графит",
-      "customer_price": "6281",
-      "old_price": "6281",
+      "customer_price": "6628",
+      "old_price": "6628",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10311,8 +10327,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-16-m-dub-endrejn--grafit",
       "name": "Антресоль \"Авис\" 1,6 м - Дуб эндгрейн / Графит",
-      "customer_price": "7575",
-      "old_price": "7575",
+      "customer_price": "7993",
+      "old_price": "7993",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10340,8 +10356,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-20-m-dub-kraft-zolotoj--grafit",
       "name": "Антресоль \"Авис\" 2,0 м - Дуб крафт золотой / Графит",
-      "customer_price": "8426",
-      "old_price": "8426",
+      "customer_price": "8891",
+      "old_price": "8891",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10435,8 +10451,8 @@
     {
       "source_url": "https://yourroom.ru/products/gostinaya-gamma-2-venge--yasen-shimo-svetlyj-2",
       "name": "Гостиная \"Гамма-2\" (Улучшенная фурнитура) - Венге / Ясень шимо светлый",
-      "customer_price": "40769",
-      "old_price": "54360",
+      "customer_price": "43021",
+      "old_price": "57360",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -10471,8 +10487,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-armad-1-05-m-dub-kraft-zolotoj--grafit",
       "name": "Пенал \"Армад\" №1 0,5 м - Дуб крафт золотой / Графит",
-      "customer_price": "9403",
-      "old_price": "9403",
+      "customer_price": "9922",
+      "old_price": "9922",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10503,8 +10519,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvustvorchatyj-armad-08-m-grafit",
       "name": "Шкаф двухдверный \"Армад\" 0,8 м - Графит",
-      "customer_price": "10960",
-      "old_price": "10960",
+      "customer_price": "11565",
+      "old_price": "11565",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10533,8 +10549,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvustvorchatyj-armad-08-m-dub-kraft-zolotoj--grafit",
       "name": "Шкаф двухдверный \"Армад\" 0,8 м - Дуб крафт золотой / Графит",
-      "customer_price": "10960",
-      "old_price": "10960",
+      "customer_price": "11565",
+      "old_price": "11565",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10597,8 +10613,8 @@
     {
       "source_url": "https://yourroom.ru/products/yashchiki-dlya-shkafov-bastion-05-m-kashemir",
       "name": "Ящики для шкафов \"Бастион\" 0,5 м - кашемир",
-      "customer_price": "3014",
-      "old_price": "3014",
+      "customer_price": "3180",
+      "old_price": "3180",
       "manufacturer": "Регион 058",
       "category_path": [
         "Элементы модульных систем",
@@ -10625,8 +10641,8 @@
     {
       "source_url": "https://yourroom.ru/products/yashchiki-dlya-shkafov-bastion-05-m-molochnyj-shokolad",
       "name": "Ящики для шкафов \"Бастион\" 0,5 м - молочный шоколад",
-      "customer_price": "3014",
-      "old_price": "3014",
+      "customer_price": "3180",
+      "old_price": "3180",
       "manufacturer": "Регион 058",
       "category_path": [
         "Элементы модульных систем",
@@ -10653,8 +10669,8 @@
     {
       "source_url": "https://yourroom.ru/products/yashchiki-dlya-shkafov-bastion-10-m-grafit",
       "name": "Ящики для шкафов \"Бастион\" 1,0 м - графит",
-      "customer_price": "4706",
-      "old_price": "4706",
+      "customer_price": "4966",
+      "old_price": "4966",
       "manufacturer": "Регион 058",
       "category_path": [
         "Элементы модульных систем",
@@ -10681,8 +10697,8 @@
     {
       "source_url": "https://yourroom.ru/products/yashchiki-dlya-shkafov-bastion-1-15-m-dub-kraft-zolotoj",
       "name": "Ящики для шкафов \"Бастион\" 1,5м №1 - дуб крафт золотой",
-      "customer_price": "4326",
-      "old_price": "4326",
+      "customer_price": "4565",
+      "old_price": "4565",
       "manufacturer": "Регион 058",
       "category_path": [
         "Элементы модульных систем",
@@ -10709,8 +10725,8 @@
     {
       "source_url": "https://yourroom.ru/products/yashchiki-dlya-shkafov-bastion-2-15-m-grafit",
       "name": "Ящики для шкафов \"Бастион\" 1,5м №2 - графит",
-      "customer_price": "3014",
-      "old_price": "3014",
+      "customer_price": "3180",
+      "old_price": "3180",
       "manufacturer": "Регион 058",
       "category_path": [
         "Элементы модульных систем",
@@ -10737,8 +10753,8 @@
     {
       "source_url": "https://yourroom.ru/products/zerkala-na-shkaf-kupe-alyans-10-20-m",
       "name": "Зеркала на шкаф-купе \"Альянс-10\" 2,0 м",
-      "customer_price": "5466",
-      "old_price": "5466",
+      "customer_price": "5768",
+      "old_price": "5768",
       "manufacturer": "Регион 058",
       "category_path": [
         "Элементы модульных систем",
@@ -10760,8 +10776,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-odnodvernyj-nota-11-yasen-shimo-temnyj--yasen-shimo-svetlyj",
       "name": "Пенал однодверный \"Нота-11\" - Ясень шимо темный / ясень шимо светлый",
-      "customer_price": "7530",
-      "old_price": "12550",
+      "customer_price": "7946",
+      "old_price": "13240",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -10975,8 +10991,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-kukhonnyj-avrora-dub-sonoma--grafit",
       "name": "Пенал кухонный \"Аврора\" - Дуб сонома / Графит",
-      "customer_price": "11239",
-      "old_price": "11239",
+      "customer_price": "11830",
+      "old_price": "11830",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для кухни",
@@ -11391,8 +11407,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-uglovaya-kukhnya-oliviya-3020-m-mono-keramika--seryj-soft",
       "name": "Модульная угловая кухня \"Оливия\" 3,0*2,0 м - Моно Керамика / Серый софт",
-      "customer_price": "78022",
-      "old_price": "78022",
+      "customer_price": "91300",
+      "old_price": "91300",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -11549,8 +11565,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-avis-10-m-s-antresolyu-kashemir",
       "name": "Шкаф двухдверный \"Авис\" 1,0 м с антресолью - Кашемир",
-      "customer_price": "23738",
-      "old_price": "23738",
+      "customer_price": "25050",
+      "old_price": "25050",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -11632,8 +11648,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-briz-4-yashchika-belyjtsement-svetlyj",
       "name": "Комод \"Бриз\" 4 ящика - Белый/Цемент светлый",
-      "customer_price": "7294",
-      "old_price": "9120",
+      "customer_price": "7530",
+      "old_price": "9410",
       "manufacturer": "Диал",
       "category_path": [
         "Комоды"
@@ -11662,8 +11678,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikhozhaya-innes-4",
       "name": "Прихожая-купе \"Иннэс-4\" - Бетон Светлый/Камень Темный",
-      "customer_price": "17358",
-      "old_price": "21700",
+      "customer_price": "18426",
+      "old_price": "23030",
       "manufacturer": "Диал",
       "category_path": [
         "Мебель для прихожей",
@@ -11692,8 +11708,8 @@
     {
       "source_url": "https://yourroom.ru/products/zerkalo-innes-6",
       "name": "Зеркало \"Иннэс-6\" - Сандал белый",
-      "customer_price": "5702",
-      "old_price": "7130",
+      "customer_price": "5973",
+      "old_price": "7470",
       "manufacturer": "Диал",
       "category_path": [
         "Мебель для прихожей",
@@ -11723,8 +11739,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-uglovoj-innes-6",
       "name": "Шкаф угловой \"Иннэс-6\" - Бодега белая/Сандал белый",
-      "customer_price": "15584",
-      "old_price": "19480",
+      "customer_price": "16399",
+      "old_price": "20500",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -11752,8 +11768,8 @@
     {
       "source_url": "https://yourroom.ru/products/otkrytaya-polka-innes-7-2-belyj",
       "name": "Открытая полка \"Иннэс-7\" №2 - Белый",
-      "customer_price": "2842",
-      "old_price": "3550",
+      "customer_price": "2932",
+      "old_price": "3670",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -11779,8 +11795,8 @@
     {
       "source_url": "https://yourroom.ru/products/stol-innes-7-1-dub-kraft-zolotoj--tiramisu-matovyj",
       "name": "Стол \"Иннэс-7\" №1 - Дуб крафт золотой / Тирамису матовый",
-      "customer_price": "5593",
-      "old_price": "6990",
+      "customer_price": "5575",
+      "old_price": "6970",
       "manufacturer": "Диал",
       "category_path": [
         "Столы",
@@ -11811,8 +11827,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-innes-7-1-dub-kraft-zolotoj--monblan",
       "name": "Тумба под ТВ \"Иннэс-7\" №1 (1600) - Дуб крафт золотой / Монблан",
-      "customer_price": "8055",
-      "old_price": "10070",
+      "customer_price": "8344",
+      "old_price": "10430",
       "manufacturer": "Диал",
       "category_path": [
         "Гостиные",
@@ -11844,8 +11860,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-podvesnaya-innes-7-2-1800-belyj--beton-snezhnyj",
       "name": "Тумба под ТВ подвесная \"Иннэс-7\" №2 (1800) - Белый / Бетон снежный",
-      "customer_price": "7186",
-      "old_price": "8980",
+      "customer_price": "7403",
+      "old_price": "9250",
       "manufacturer": "Диал",
       "category_path": [
         "Гостиные",
@@ -11877,8 +11893,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-podvesnaya-innes-7-3-2000-dub-kraft-zolotoj--monblan",
       "name": "Тумба под ТВ подвесная \"Иннэс-7\" №3 (2000) - Дуб крафт золотой / Монблан",
-      "customer_price": "8923",
-      "old_price": "11150",
+      "customer_price": "9285",
+      "old_price": "11610",
       "manufacturer": "Диал",
       "category_path": [
         "Гостиные",
@@ -11910,8 +11926,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-podvesnaya-innes-7-3-2000-belyj--beton-snezhnyj",
       "name": "Тумба под ТВ подвесная \"Иннэс-7\" №3 (2000) - Белый / Бетон снежный",
-      "customer_price": "8417",
-      "old_price": "10520",
+      "customer_price": "8688",
+      "old_price": "10860",
       "manufacturer": "Диал",
       "category_path": [
         "Гостиные",
@@ -11943,8 +11959,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-innes-7-1-belyj--beton-snezhnyj",
       "name": "Шкаф двухдверный \"Иннэс-7\" №1 - Белый / Бетон снежный",
-      "customer_price": "17485",
-      "old_price": "21860",
+      "customer_price": "18191",
+      "old_price": "22740",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -11974,8 +11990,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-avis-16-m-s-antresolyu-kashemir",
       "name": "Шкаф четырехдверный \"Авис\" 1,6 м с антресолью - Кашемир",
-      "customer_price": "38779",
-      "old_price": "48470",
+      "customer_price": "40922",
+      "old_price": "51150",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -12006,8 +12022,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-avis-16-m-s-antresolyu-dub-kraft-zolotoj--grin",
       "name": "Шкаф четырехдверный \"Авис\" 1,6 м с антресолью - Дуб крафт золотой / Грин",
-      "customer_price": "36725",
-      "old_price": "45910",
+      "customer_price": "38754",
+      "old_price": "48440",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -12038,8 +12054,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-avis-16-m-s-antresolyu-dub-kraft-zolotoj--sapfir",
       "name": "Шкаф четырехдверный \"Авис\" 1,6 м с антресолью - Дуб крафт золотой / Сапфир",
-      "customer_price": "37214",
-      "old_price": "46520",
+      "customer_price": "39270",
+      "old_price": "49090",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -12070,8 +12086,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvustvorchatyj-armad-10-m-s-antresolyu-belyj-drevesnyj",
       "name": "Шкаф двустворчатый \"Армад\" 1,0 м с антресолью - Белый древесный",
-      "customer_price": "16806",
-      "old_price": "21010",
+      "customer_price": "17734",
+      "old_price": "22170",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -12103,8 +12119,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-armad-1-20-m-s-antresolyu-kashemir",
       "name": "Шкаф четырехдверный \"Армад\" №1 2,0 м с антресолью - Кашемир",
-      "customer_price": "29114",
-      "old_price": "36390",
+      "customer_price": "30722",
+      "old_price": "38400",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -12165,8 +12181,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-innes-7-1620-m-s-podemnym-mekhanizmom-dub-kraft-zolotoj--tiramisu-matovyj",
       "name": "Кровать \"Иннэс-7\" 1,6*2,0 м с подъемным механизмом - Дуб крафт золотой / Тирамису матовый",
-      "customer_price": "24363",
-      "old_price": "30450",
+      "customer_price": "25195",
+      "old_price": "31490",
       "manufacturer": "Диал",
       "category_path": [
         "Кровати и тахты",
@@ -12201,8 +12217,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-ket-1-450-belyj",
       "name": "Антресоль \"Кэт-1\" 450 - Белый",
-      "customer_price": "2154",
-      "old_price": "2690",
+      "customer_price": "2371",
+      "old_price": "2960",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -12231,8 +12247,8 @@
     {
       "source_url": "https://yourroom.ru/products/veshalka-ket-1-1-belyj",
       "name": "Вешалка \"Кэт-1\" №1 - Белый",
-      "customer_price": "8652",
-      "old_price": "10820",
+      "customer_price": "9394",
+      "old_price": "11740",
       "manufacturer": "Диал",
       "category_path": [
         "Мебель для прихожей",
@@ -12265,8 +12281,8 @@
     {
       "source_url": "https://yourroom.ru/products/penal-ket-1-belyj",
       "name": "Пенал \"Кэт-1\" - Белый",
-      "customer_price": "6896",
-      "old_price": "8620",
+      "customer_price": "7674",
+      "old_price": "9590",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -12409,8 +12425,8 @@
     {
       "source_url": "https://yourroom.ru/products/vykatnaya-krovat-ket-1-0819-m-yasen-ankor-svetlyj",
       "name": "Выкатная кровать \"Кэт-1\" 0,8*1,9 м - Ясень Анкор светлый",
-      "customer_price": "6643",
-      "old_price": "8300",
+      "customer_price": "6896",
+      "old_price": "8620",
       "manufacturer": "Диал",
       "category_path": [
         "Кровати и тахты",
@@ -12695,8 +12711,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-ket-3-1620-m-s-osnovaniem-ldsp-art031-m1-kashemir--alysia-003-velyur",
       "name": "Кровать арт.031-М1 (Полосы) 1,6*2,0 м с основанием ЛДСП - Кашемир / Алисия 003 (велюр)",
-      "customer_price": "21955",
-      "old_price": "25830",
+      "customer_price": "22860",
+      "old_price": "26890",
       "manufacturer": "Диал",
       "category_path": [
         "Кровати и тахты",
@@ -12730,8 +12746,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-ket-3-kvadrat-1620-m-s-podemnym-mekhanizmom-art004",
       "name": "Кровать \"Кэт-3\" (Квадрат) 1,6*2,0 м с подъемным механизмом (арт.004) - Alysia 003 (велюр)",
-      "customer_price": "40508",
-      "old_price": "47660",
+      "customer_price": "41377",
+      "old_price": "48680",
       "manufacturer": "Диал",
       "category_path": [
         "Кровати и тахты",
@@ -12765,8 +12781,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-ket-4-dub-venge",
       "name": "Шкаф двухдверный \"Кэт-4\" - Дуб Венге",
-      "customer_price": "20019",
-      "old_price": "25020",
+      "customer_price": "21394",
+      "old_price": "26740",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -12797,8 +12813,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-uglovoj-ket-4-dub-venge",
       "name": "Шкаф угловой \"Кэт-4\" - Дуб Венге",
-      "customer_price": "19240",
-      "old_price": "24050",
+      "customer_price": "20489",
+      "old_price": "25610",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -12958,8 +12974,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-spalnya-akatsiya-1-2",
       "name": "Комплект мебели \"Акация\" №1 - Кашемир",
-      "customer_price": "19865",
-      "old_price": "24830",
+      "customer_price": "20962",
+      "old_price": "26200",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -13251,8 +13267,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-ket-6",
       "name": "Шкаф двухдверный \"Кэт-6\" - Бодега белая/Сандал белый",
-      "customer_price": "17575",
-      "old_price": "21970",
+      "customer_price": "18444",
+      "old_price": "23060",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -13282,8 +13298,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-ket-6-s-yashchikami",
       "name": "Шкаф трехдверный \"Кэт-6\" с ящиками - Бодега белая/Сандал белый",
-      "customer_price": "32290",
-      "old_price": "40360",
+      "customer_price": "33738",
+      "old_price": "42170",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -13314,8 +13330,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-ket-6-1220m-s-osnovaniem-ldsp-art017-2",
       "name": "Кровать \"Кэт-6\" 1,2*2,0м с основанием ЛДСП (арт.017) - Высокий щиток, Бодега белая/Сандал белый",
-      "customer_price": "14914",
-      "old_price": "18640",
+      "customer_price": "15403",
+      "old_price": "19250",
       "manufacturer": "Диал",
       "category_path": [
         "Кровати и тахты",
@@ -13350,8 +13366,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-ket-6-1420m-s-ortopedichsekim-osnovaniem-art017",
       "name": "Кровать \"Кэт-6\" 1,4*2,0м с ортопедичсеким основанием (арт.017) - Низкий щиток, Бодега белая/Сандал белый",
-      "customer_price": "17666",
-      "old_price": "22080",
+      "customer_price": "18462",
+      "old_price": "23080",
       "manufacturer": "Диал",
       "category_path": [
         "Кровати и тахты",
@@ -13385,8 +13401,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-spalnya-ket-6-3",
       "name": "Модульная спальня \"Кэт-6\" №3 - Бодега белая/Сандал белый",
-      "customer_price": "86120",
-      "old_price": "107650",
+      "customer_price": "89034",
+      "old_price": "111290",
       "manufacturer": "Диал",
       "category_path": [
         "Спальни",
@@ -13425,8 +13441,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-kolibri-s-yashchikami",
       "name": "Шкаф двухдверный \"Колибри\" с ящиками - Бодега белая/Сандал белый",
-      "customer_price": "17774",
-      "old_price": "22220",
+      "customer_price": "18697",
+      "old_price": "23370",
       "manufacturer": "Диал",
       "category_path": [
         "Распашные шкафы",
@@ -13456,8 +13472,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-art-008-115-m-venge-linum--dub-belfort",
       "name": "Шкаф-купе арт. 008 1,15 м - Венге линум / Дуб Белфорт",
-      "customer_price": "21720",
-      "old_price": "27150",
+      "customer_price": "22969",
+      "old_price": "28710",
       "manufacturer": "Диал",
       "category_path": [
         "Шкафы-купе"
@@ -13486,8 +13502,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-art-009-15-m-venge-linum--dub-belfort",
       "name": "Шкаф-купе арт. 009 1,5 м - Венге линум / Дуб Белфорт",
-      "customer_price": "24906",
-      "old_price": "31130",
+      "customer_price": "26173",
+      "old_price": "32720",
       "manufacturer": "Диал",
       "category_path": [
         "Шкафы-купе"
@@ -13516,8 +13532,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-sharm-k-4-vysokij",
       "name": "Комод \"Шарм\" К-4 высокий - Ясень Анкор светлый",
-      "customer_price": "12362",
-      "old_price": "15450",
+      "customer_price": "12417",
+      "old_price": "15520",
       "manufacturer": "Диал",
       "category_path": [
         "Комоды"
@@ -13548,8 +13564,8 @@
     {
       "source_url": "https://yourroom.ru/products/nadstrojka-dlya-tv-tumby-almeriya-n-2000",
       "name": "Надстройка для ТВ-тумбы \"Альмерия\" Н-2000 - Серый графит / Бархат серый",
-      "customer_price": "14908",
-      "old_price": "17540",
+      "customer_price": "16235",
+      "old_price": "19100",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Гостиные",
@@ -13580,8 +13596,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-avangard-08-m-s-antresolyu-grafit",
       "name": "Шкаф двухдверный \"Авангард\" 0,8 м с антресолью - Графит",
-      "customer_price": "18960",
-      "old_price": "18960",
+      "customer_price": "20007",
+      "old_price": "20007",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -13616,8 +13632,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avangard-12-m-s-antresolyu-belyj-drevesnyj",
       "name": "Шкаф трехдверный \"Авангард\" 1,2 м с антресолью Белый древесный - Белый древесный",
-      "customer_price": "23204",
-      "old_price": "23204",
+      "customer_price": "24486",
+      "old_price": "24486",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -13651,8 +13667,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avangard-12-m-s-antresolyu-grafit",
       "name": "Шкаф трехдверный \"Авангард\" 1,2 м с антресолью - Графит",
-      "customer_price": "25811",
-      "old_price": "25811",
+      "customer_price": "27237",
+      "old_price": "27237",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -13686,8 +13702,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avis-15-m-1-s-antresolyu-dub-kraft-zolotoj--krema",
       "name": "Шкаф трехдверный \"Авис\" 1,5 м №1 с антресолью - Дуб крафт золотой / Крема",
-      "customer_price": "31910",
-      "old_price": "31910",
+      "customer_price": "33673",
+      "old_price": "33673",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -13720,8 +13736,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avis-15-m-1-s-antresolyu-dub-endgrejn--grin",
       "name": "Шкаф трехдверный \"Авис\" 1,5 м №1 с антресолью - Дуб эндгрейн / Грин",
-      "customer_price": "33901",
-      "old_price": "33901",
+      "customer_price": "35774",
+      "old_price": "35774",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -13829,8 +13845,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhonnyj-garnitur-ajden-miks-20-m-so-stoleshnitsej",
       "name": "Кухонный гарнитур \"Айден Микс\" 2,0 м со столешницей - Кашемир / Дуб крафт золотой",
-      "customer_price": "25574",
-      "old_price": "30090",
+      "customer_price": "27356",
+      "old_price": "32180",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -13981,7 +13997,7 @@
         "Объем": "0.21 м³",
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -14099,7 +14115,7 @@
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
         "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -14130,7 +14146,7 @@
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
         "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -14206,8 +14222,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-ankoridzh-dub-kraft-zolotoj--krema",
       "name": "Шкаф двухдверный \"Анкоридж\" 0,9 м - Дуб крафт золотой / Крема",
-      "customer_price": "19023",
-      "old_price": "22380",
+      "customer_price": "20074",
+      "old_price": "23620",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14236,8 +14252,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-ankoridzh-dub-endgrejn--krema",
       "name": "Шкаф двухдверный \"Анкоридж\" 0,9 м - Дуб эндгрейн / Крема",
-      "customer_price": "20263",
-      "old_price": "23840",
+      "customer_price": "21382",
+      "old_price": "25160",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14266,8 +14282,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-ankoridzh-11-m-dub-kraft-zolotoj--grin",
       "name": "Шкаф двухдверный \"Анкоридж\" 1,1 м - Дуб крафт золотой / Грин",
-      "customer_price": "22136",
-      "old_price": "26040",
+      "customer_price": "23359",
+      "old_price": "27480",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14296,8 +14312,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-ankoridzh-13-m-dub-endgrejn--grafit",
       "name": "Шкаф четырехдверный \"Анкоридж\" 1,3 м - Дуб эндгрейн / Графит",
-      "customer_price": "29829",
-      "old_price": "35090",
+      "customer_price": "31477",
+      "old_price": "37030",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14326,8 +14342,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-ankoridzh-13-m-kashemir",
       "name": "Шкаф четырехдверный \"Анкоридж\" 1,3 м - Кашемир",
-      "customer_price": "29974",
-      "old_price": "35260",
+      "customer_price": "31630",
+      "old_price": "37210",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14356,8 +14372,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-ankoridzh-17-m-dub-endgrejn--kashemir",
       "name": "Шкаф четырехдверный \"Анкоридж\" 1,7 м - Дуб эндгрейн / Кашемир",
-      "customer_price": "34652",
-      "old_price": "40770",
+      "customer_price": "36567",
+      "old_price": "43020",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14386,8 +14402,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-ankoridzh-20-m-dub-kraft-zolotoj--sapfir",
       "name": "Шкаф четырехдверный \"Анкоридж\" 2,0 м - Дуб крафт золотой / Сапфир",
-      "customer_price": "37639",
-      "old_price": "44280",
+      "customer_price": "39718",
+      "old_price": "46730",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14416,8 +14432,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-ankoridzh-11-m-dub-kraft-zolotoj--krema",
       "name": "Антресоль \"Анкоридж\" 1,1 м - Дуб крафт золотой / Крема",
-      "customer_price": "5041",
-      "old_price": "5930",
+      "customer_price": "5319",
+      "old_price": "6260",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14445,8 +14461,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-ankoridzh-17-m-dub-endgrejn--grin",
       "name": "Антресоль \"Анкоридж\" 1,7 м - Дуб эндгрейн / Грин",
-      "customer_price": "7783",
-      "old_price": "9160",
+      "customer_price": "8213",
+      "old_price": "9660",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14474,8 +14490,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-ankoridzh-20-m-dub-kraft-zolotoj--grafit",
       "name": "Антресоль \"Анкоридж\" 2,0 м - Дуб крафт золотой / Графит",
-      "customer_price": "8199",
-      "old_price": "9650",
+      "customer_price": "8652",
+      "old_price": "10180",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14503,8 +14519,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-ankoridzh-20-m-dub-kraft-zolotoj--belyj-soft-tach",
       "name": "Антресоль \"Анкоридж\" 2,0 м - Дуб крафт золотой / Белый софтач",
-      "customer_price": "8199",
-      "old_price": "9650",
+      "customer_price": "8652",
+      "old_price": "10180",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14604,8 +14620,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-bergen-shk-1000-s-zerkalami-beloe-derevo",
       "name": "Шкаф-купе \"Берген\" ШК-1000 с зеркалами - Белое дерево",
-      "customer_price": "22280",
-      "old_price": "24760",
+      "customer_price": "24840",
+      "old_price": "27600",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -14635,8 +14651,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-bergen-shk-1000-s-zerkalami-kashemir",
       "name": "Шкаф-купе \"Берген\" ШК-1000 с зеркалами - Кашемир",
-      "customer_price": "22700",
-      "old_price": "25220",
+      "customer_price": "25565",
+      "old_price": "28410",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -14666,8 +14682,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-avis-1-dub-kraft-zolotoj--grafit",
       "name": "Комод \"Авис\" №1 - Дуб крафт золотой / Графит",
-      "customer_price": "8263",
-      "old_price": "9180",
+      "customer_price": "8719",
+      "old_price": "9690",
       "manufacturer": "Регион 058",
       "category_path": [
         "Комоды"
@@ -14695,8 +14711,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-avis-1-dub-kraft-zolotoj--grin",
       "name": "Комод \"Авис\" №1 - Дуб крафт золотой / Грин",
-      "customer_price": "8263",
-      "old_price": "9180",
+      "customer_price": "8719",
+      "old_price": "9690",
       "manufacturer": "Регион 058",
       "category_path": [
         "Комоды"
@@ -14724,8 +14740,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-avis-10-m-grafit--kashemir",
       "name": "Шкаф двухдверный \"Авис\" 1,0 м - Графит / Кашемир",
-      "customer_price": "19267",
-      "old_price": "19267",
+      "customer_price": "20332",
+      "old_price": "20332",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14755,8 +14771,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-avis-12-m-grafit--krema",
       "name": "Шкаф трехдверный \"Авис\" 1,2 м - Графит / Крема",
-      "customer_price": "23105",
-      "old_price": "23105",
+      "customer_price": "24381",
+      "old_price": "24381",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -14787,8 +14803,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-12-m-grafit",
       "name": "Антресоль \"Авис\" 1,2 м - Графит",
-      "customer_price": "5584",
-      "old_price": "5584",
+      "customer_price": "5892",
+      "old_price": "5892",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -15809,187 +15825,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/stellazh-lavis-sd-4501-belyjbelyj-soft-seryj-emalit",
-      "name": "Стеллаж \"Лавис\" СД 450.1 - Белый/Белый софт-Серый эмалит",
-      "customer_price": "13981",
-      "old_price": "15530",
-      "manufacturer": "ДСВ",
-      "category_path": [
-        "Распашные шкафы",
-        "Стеллажи"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "450x445x2200 мм",
-        "Вес": "74.4 кг",
-        "Объем": "0.44 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Тип направляющих ящиков": "Шариковые",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Белый/Белый софт-Серый эмалит"
-      },
-      "description_preview": "Стеллаж \"Лавис\" СД 450.1 - это высокий, узкий и вместительный шкаф-пенал открытого типа для детской или подростковой комнаты. Он занимает минимум места на полу, но за счет своей высоты позволяет аккуратно разложить множество книг, учебников, наград и личных вещей ребенка. Применяемые материалы и палитра Рельефные фасады: фасады ящиков выполнены из качественного МДФ и украшены стильной вертикальной фрезеровкой. Богатая палитра: коллекция выпускается в широком разнообразии модных оттенков, что поз",
-      "source_images": 1,
-      "clean_images": 1,
-      "clean_modes": [
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/stellazh-lavis-sd-9011-belyjbelyj-soft-roza",
-      "name": "Стеллаж \"Лавис\" СД 900.1 - Белый/Белый софт-Роза",
-      "customer_price": "23234",
-      "old_price": "25820",
-      "manufacturer": "ДСВ",
-      "category_path": [
-        "Распашные шкафы",
-        "Стеллажи"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "900x445x2200 мм",
-        "Вес": "83.62 кг",
-        "Объем": "0.87 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Тип направляющих ящиков": "Шариковые",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Белый/Белый софт-Роза"
-      },
-      "description_preview": "Стеллаж \"Лавис\" СД 901.1 - это высокий, широкий и вместительный шкаф-пенал открытого типа для детской или подростковой комнаты. За счет увеличенной ширины, стеллаж позволяет аккуратно разложить множество книг, учебников, наград и личных вещей ребенка. Применяемые материалы и палитра Рельефные фасады: створки выполнены из качественного МДФ и украшены стильной вертикальной фрезеровкой. Богатая палитра: коллекция выпускается в широком разнообразии модных оттенков, что позволяет легко вписать мебель",
-      "source_images": 1,
-      "clean_images": 1,
-      "clean_modes": [
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/penal-lavis-shd-4501-belyjbelyj-soft-persik-soft",
-      "name": "Пенал \"Лавис\" ШД 450.1 - Белый/Белый софт-Персик софт",
-      "customer_price": "18714",
-      "old_price": "20790",
-      "manufacturer": "ДСВ",
-      "category_path": [
-        "Распашные шкафы",
-        "Однодверные шкафы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "450x445x2200 мм",
-        "Вес": "60.2 кг",
-        "Объем": "0.45 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Тип сборки": "Универсальная",
-        "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Шариковые",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Белый/Белый софт-Персик софт"
-      },
-      "description_preview": "Шкаф \"Лавис\" ШД 450.1 - это высокий, компактный и универсальный одностворчатый шкаф-пенал для детской или подростковой комнаты. Он занимает минимум места в ширину, поэтому отлично подходит для небольших помещений, помогая аккуратно разложить одежду, белье, книги или школьные принадлежности. Применяемые материалы и палитра Рельефные фасады: створки выполнены из качественного МДФ и украшены стильной вертикальной фрезеровкой. Богатая палитра: коллекция выпускается в широком разнообразии модных отте",
-      "source_images": 4,
-      "clean_images": 4,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/modulnaya-detskaya-lavis-1",
-      "name": "Модульная детская \"Лавис\" №1 - Белый/Белый софт",
-      "customer_price": "133332",
-      "old_price": "148150",
-      "manufacturer": "ДСВ",
-      "category_path": [
-        "Детская мебель",
-        "Детская модульная мебель"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "900x2032x2200 мм",
-        "Вес": "469.21 кг",
-        "Объем": "12.93 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Ширина спального места": "900",
-        "Длина спального места": "2000",
-        "Основание": "Настил",
-        "Подъемный механизм": "Нет",
-        "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Шариковые",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Состав комплекта Стеллаж угловой \"Ки-ки\", \"Лавис\" СДУ 370.1 Белый В комплекте 1 шт Габариты ШхГхВ (мм) 370 x 426 x 2150 Кровать \"Лавис\" КРД 900.1 0,9*2,0 м с основанием ЛДСП Белый/Белый софт В комплекте 1 шт Габариты ШхГхВ (мм) 970 x 2032 x 900 Надстройка \"Лавис\" НД 1040.1 Белый/Белый софт В комплекте 1 шт Габариты ШхГхВ (мм) 1040 x 266 x 1090 Стеллаж \"Лавис\" СД 450.1 Белый/Белый софт В комплекте 1 шт Габариты ШхГхВ (мм) 450 x 445 x 2200 Стол письменный \"Лавис\" СТД 1070.1 Белый/Белый софт В комп",
-      "source_images": 14,
-      "clean_images": 14,
-      "clean_modes": [
-        "watermark_removed",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/modulnaya-detskaya-lavis-2-belyjbelyj-softgrafit-soft",
-      "name": "Модульная детская \"Лавис\" №2 - Белый/Белый софт-Графит софт",
-      "customer_price": "130147",
-      "old_price": "144610",
-      "manufacturer": "ДСВ",
-      "category_path": [
-        "Детская мебель",
-        "Детская модульная мебель"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "900x2032x2200 мм",
-        "Вес": "431.85 кг",
-        "Объем": "11.16 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Ширина спального места": "900",
-        "Длина спального места": "2000",
-        "Основание": "Настил",
-        "Подъемный механизм": "Нет",
-        "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Шариковые",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Состав комплекта Стеллаж угловой \"Ки-ки\", \"Лавис\" СДУ 370.1 Белый В комплекте 1 шт Габариты ШхГхВ (мм) 370 x 426 x 2150 Диван-кровать \"Лавис\" ДКД 2000.1 0,9*2,0 м с основанием ЛДСП Белый/Белый софт-Графит софт В комплекте 1 шт Габариты ШхГхВ (мм) 2032 x 950 x 930 Комод \"Лавис\" КМД 800.1 Белый/Белый софт-Графит софт В комплекте 1 шт Габариты ШхГхВ (мм) 800 x 450 x 860 Полка \"Лавис\" ПЛД 800.1 Белый/Белый софт В комплекте 2 шт Габариты ШхГхВ (мм) 800 x 250 x 260 Шкаф угловой \"Лавис\" ШДУ 765.1 Белый",
-      "source_images": 11,
-      "clean_images": 11,
-      "clean_modes": [
-        "watermark_removed",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/stul-prezident-4sht-pudra-velyur",
       "name": "Стул \"Президент\" 4шт. - Пудра (велюр)",
       "customer_price": "24908",
@@ -16137,8 +15972,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-bastion-10m-s-zerkalami-belyj-drevesnyj--belyj-glyanets",
       "name": "Шкаф двухдверный \"Бастион\" 1,0м с зеркалами - Белый древесный / Белый глянец",
-      "customer_price": "17638",
-      "old_price": "17638",
+      "customer_price": "18613",
+      "old_price": "18613",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16169,8 +16004,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-bastion-12m-s-zeralami-belyj-drevesnyj--belyj-glyanets",
       "name": "Шкаф трехдверный \"Бастион\" 1,2м с зеркалами - Белый древесный / Белый глянец",
-      "customer_price": "20887",
-      "old_price": "27850",
+      "customer_price": "22041",
+      "old_price": "29390",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16201,8 +16036,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-bastion-12m-s-zeralami-dub-kraft-zolotoj--grafit",
       "name": "Шкаф трехдверный \"Бастион\" 1,2м с зеркалами - Дуб крафт золотой / Графит",
-      "customer_price": "20887",
-      "old_price": "27850",
+      "customer_price": "22041",
+      "old_price": "29390",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16233,8 +16068,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-bastion-15m-1-s-zerkalami-grafit",
       "name": "Шкаф трехдверный \"Бастион\" 1,5м №1 с зеркалами - Графит",
-      "customer_price": "22760",
-      "old_price": "37930",
+      "customer_price": "24091",
+      "old_price": "40150",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16265,8 +16100,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-bastion-15m-2-s-zerkalami-dub-kraft-zolotoj",
       "name": "Шкаф трехдверный \"Бастион\" 1,5м №2 с зеркалами - Дуб крафт золотой",
-      "customer_price": "23017",
-      "old_price": "38360",
+      "customer_price": "24363",
+      "old_price": "40610",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16297,8 +16132,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-bastion-16m-s-zerkalami-belyj-drevesnyj--belyj-glyanets",
       "name": "Шкаф четырехдверный \"Бастион\" 1,6м с зеркалами - Белый древесный / Белый глянец",
-      "customer_price": "27729",
-      "old_price": "36970",
+      "customer_price": "29261",
+      "old_price": "39010",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16329,8 +16164,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-bastion-10m-s-zerkalami-i-antresolyu-kashemir",
       "name": "Шкаф двухдверный \"Бастион\" 1,0м с зеркалами и антресолью - Кашемир",
-      "customer_price": "21150",
-      "old_price": "28200",
+      "customer_price": "22318",
+      "old_price": "29760",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16362,8 +16197,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-bastion-10m-s-zerkalami-i-antresolyu-dub-kraft-zolotoj--grafit",
       "name": "Шкаф двухдверный \"Бастион\" 1,0м с зеркалами и антресолью - Дуб крафт золотой / Графит",
-      "customer_price": "21150",
-      "old_price": "28200",
+      "customer_price": "22318",
+      "old_price": "29760",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16395,8 +16230,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-bastion-12m-s-zerkalami-i-antresolyu-dub-kraft-zolotoj",
       "name": "Шкаф трехдверный \"Бастион\" 1,2м с зеркалами и антресолью - Дуб крафт золотой",
-      "customer_price": "22906",
-      "old_price": "30540",
+      "customer_price": "24171",
+      "old_price": "32230",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16428,8 +16263,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-bastion-12m-s-zerkalami-i-antresolyu-belyj-drevesnyj",
       "name": "Шкаф трехдверный \"Бастион\" 1,2м с зеркалами и антресолью - Белый древесный",
-      "customer_price": "22906",
-      "old_price": "30540",
+      "customer_price": "24171",
+      "old_price": "32230",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16461,8 +16296,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-bastion-16m-s-zerkalami-i-antresolyu-grafit",
       "name": "Шкаф четырехдверный \"Бастион\" 1,6м с зеркалами и антресолью - Графит",
-      "customer_price": "33784",
-      "old_price": "45050",
+      "customer_price": "35650",
+      "old_price": "47530",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16494,8 +16329,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-bastion-16m-s-zerkalami-i-antresolyu-dub-kraft-zolotoj--grafit",
       "name": "Шкаф четырехдверный \"Бастион\" 1,6м с зеркалами и антресолью - Дуб крафт золотой / Графит",
-      "customer_price": "33784",
-      "old_price": "45050",
+      "customer_price": "35650",
+      "old_price": "47530",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16599,8 +16434,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-avis-1420-m-s-osnovaniem-ldsp-dub-endrejn--krema",
       "name": "Кровать \"Авис\" 1,4*2,0 м с основанием ЛДСП - Дуб эндгрейн / Крема",
-      "customer_price": "14091",
-      "old_price": "16580",
+      "customer_price": "14869",
+      "old_price": "17490",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -16632,8 +16467,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-avis-1620-m-s-osnovaniem-ldsp-dub-kraft-zolotoj--grafit",
       "name": "Кровать \"Авис\" 1,6*2,0 м с основанием ЛДСП - Дуб крафт золотой / Графит",
-      "customer_price": "13666",
-      "old_price": "16080",
+      "customer_price": "14421",
+      "old_price": "16970",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -16665,8 +16500,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-avis-1620-m-s-osnovaniem-ldsp-dub-kraft-zolotoj--krema",
       "name": "Кровать \"Авис\" 1,6*2,0 м с основанием ЛДСП - Дуб крафт золотой / Крема",
-      "customer_price": "13666",
-      "old_price": "16080",
+      "customer_price": "14421",
+      "old_price": "16970",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -16698,8 +16533,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikrovatnaya-tumba-avis-chernye-ruchki-dub-kraft-zolotoj--grin",
       "name": "Прикроватная тумба \"Авис\" Черные ручки - Дуб крафт золотой / Грин",
-      "customer_price": "3376",
-      "old_price": "3970",
+      "customer_price": "3562",
+      "old_price": "4190",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -16727,8 +16562,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikrovatnaya-tumba-avis-chernye-ruchki-dub-kraft-zolotoj--grafit",
       "name": "Прикроватная тумба \"Авис\" Черные ручки - Дуб крафт золотой / Графит",
-      "customer_price": "3376",
-      "old_price": "3970",
+      "customer_price": "3562",
+      "old_price": "4190",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -16756,8 +16591,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikrovatnaya-tumba-avis-zolotye-ruchki-dub-endgrejn--krema",
       "name": "Прикроватная тумба \"Авис\" Золотые ручки - Дуб эндгрейн / Крема",
-      "customer_price": "3611",
-      "old_price": "4250",
+      "customer_price": "3810",
+      "old_price": "4480",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -16785,8 +16620,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-avis-chernye-ruchki-dub-endgrejn--belyj-softach",
       "name": "Тумба под ТВ \"Авис\" Черные ручки - Дуб эндгрейн / Белый софтач",
-      "customer_price": "12181",
-      "old_price": "14330",
+      "customer_price": "12854",
+      "old_price": "15120",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -16816,8 +16651,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-avis-chernye-ruchki-dub-kraft-zolotoj--sapfir",
       "name": "Тумба под ТВ \"Авис\" Черные ручки - Дуб крафт золотой / Сапфир",
-      "customer_price": "11322",
-      "old_price": "13320",
+      "customer_price": "11947",
+      "old_price": "14060",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -16847,8 +16682,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-avis-chernye-ruchki-dub-kraft-zolotoj--grin",
       "name": "Тумба под ТВ \"Авис\" Черные ручки - Дуб крафт золотой / Грин",
-      "customer_price": "11322",
-      "old_price": "13320",
+      "customer_price": "11947",
+      "old_price": "14060",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -16878,8 +16713,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-pod-tv-avis-zolotye-ruchki-dub-endgrejn--grin",
       "name": "Тумба под ТВ \"Авис\" Золотые ручки - Дуб эндгрейн / Грин",
-      "customer_price": "12181",
-      "old_price": "14330",
+      "customer_price": "12854",
+      "old_price": "15120",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -16909,8 +16744,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-akatsiya-1-dub-kraft-zolotoj--molochnyj-shokolad",
       "name": "Комод \"Акация\" №1 - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "6335",
-      "old_price": "8800",
+      "customer_price": "6685",
+      "old_price": "9280",
       "manufacturer": "Регион 058",
       "category_path": [
         "Комоды"
@@ -16938,8 +16773,8 @@
     {
       "source_url": "https://yourroom.ru/products/stellazh-akatsiya-dub-kraft-zolotoj--molochnyj-shokolad",
       "name": "Стеллаж \"Акация\" - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "9973",
-      "old_price": "15340",
+      "customer_price": "10524",
+      "old_price": "16190",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -16968,8 +16803,8 @@
     {
       "source_url": "https://yourroom.ru/products/kosmeticheskij-stol-akatsiya-dub-kraft-zolotoj--molochnyj-shokolad",
       "name": "Косметический стол \"Акация\" - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "3439",
-      "old_price": "5730",
+      "customer_price": "3629",
+      "old_price": "6050",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -16999,8 +16834,8 @@
     {
       "source_url": "https://yourroom.ru/products/prikhozhaya-artek-dub-kraft-zolotoj--molochnyj-shokolad",
       "name": "Прихожая \"Артек\" - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "17358",
-      "old_price": "31560",
+      "customer_price": "18317",
+      "old_price": "33300",
       "manufacturer": "Регион 058",
       "category_path": [
         "Мебель для прихожей",
@@ -17030,8 +16865,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-bastion-20-m-dub-kraft-zolotoj--molochnyj-shokolad",
       "name": "Антресоль \"Бастион\" 2,0 м - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "7575",
-      "old_price": "13530",
+      "customer_price": "7993",
+      "old_price": "14270",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17058,8 +16893,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-uglovaya-bastion-dub-kraft-zolotojmolochnyj-shokolad",
       "name": "Антресоль угловая \"Бастион\" - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "4869",
-      "old_price": "7490",
+      "customer_price": "5138",
+      "old_price": "7900",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17087,8 +16922,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-bastion-08-m-dub-kraft-zolotoj--molochnyj-shokolad",
       "name": "Шкаф двухдверный \"Бастион\" 0,8 м - Дуб крафт золотой / Молочный шоколад",
-      "customer_price": "11808",
-      "old_price": "15740",
+      "customer_price": "12498",
+      "old_price": "16660",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17120,8 +16955,8 @@
     {
       "source_url": "https://yourroom.ru/products/krovat-karina-6-1620-m-s-osnovaniem-ldsp-dub-sonoma--fistashka",
       "name": "Кровать \"Карина-6\" 1,6*2,0 м с основанием ЛДСП - Дуб сонома / Фисташка",
-      "customer_price": "16082",
-      "old_price": "26800",
+      "customer_price": "16970",
+      "old_price": "28280",
       "manufacturer": "Регион 058",
       "category_path": [
         "Кровати и тахты",
@@ -17155,8 +16990,8 @@
     {
       "source_url": "https://yourroom.ru/products/tumba-prikrovatnaya-karina-6-dub-sonoma--fistashka",
       "name": "Тумба прикроватная \"Карина-6\" - Дуб сонома / Фисташка",
-      "customer_price": "4181",
-      "old_price": "5500",
+      "customer_price": "4412",
+      "old_price": "5810",
       "manufacturer": "Регион 058",
       "category_path": [
         "Спальни",
@@ -17187,8 +17022,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-keln-20-m-karamel-soft",
       "name": "Модульная кухня \"Кельн\" 2,0 м - Карамель софт",
-      "customer_price": "40792",
-      "old_price": "45320",
+      "customer_price": "41915",
+      "old_price": "46570",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -17225,8 +17060,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-keln-26-m-karamel-soft",
       "name": "Модульная кухня \"Кельн\" 2,6 м - Карамель софт",
-      "customer_price": "56225",
-      "old_price": "62470",
+      "customer_price": "58320",
+      "old_price": "64800",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -17332,8 +17167,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-london-20-m-dub-grafit",
       "name": "Модульная кухня \"Лондон\" 2,0 м - Дуб графит",
-      "customer_price": "39690",
-      "old_price": "44100",
+      "customer_price": "40424",
+      "old_price": "44920",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -17406,8 +17241,8 @@
     {
       "source_url": "https://yourroom.ru/products/stol-kompyuternyj-avis-chernye-ruchki-dub-kraft-zolotoj--grin",
       "name": "Стол компьютерный \"Авис\" Черные ручки - Дуб крафт золотой / Грин",
-      "customer_price": "9394",
-      "old_price": "10440",
+      "customer_price": "9913",
+      "old_price": "11010",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -17437,8 +17272,8 @@
     {
       "source_url": "https://yourroom.ru/products/stol-kompyuternyj-avis-zolotye-ruchki-dub-endgrejn--kashemir",
       "name": "Стол компьютерный \"Авис\" Золотые ручки - Дуб эндгрейн / Кашемир",
-      "customer_price": "10371",
-      "old_price": "11520",
+      "customer_price": "10944",
+      "old_price": "12160",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -17468,8 +17303,8 @@
     {
       "source_url": "https://yourroom.ru/products/stol-kompyuternyj-avis-zolotye-ruchki-dub-endgrejn--krema",
       "name": "Стол компьютерный \"Авис\" Золотые ручки - Дуб эндгрейн / Крема",
-      "customer_price": "10371",
-      "old_price": "11520",
+      "customer_price": "10944",
+      "old_price": "12160",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -17499,8 +17334,8 @@
     {
       "source_url": "https://yourroom.ru/products/stol-kompyuternyj-avis-zolotye-ruchki-dub-kraft-zolotoj--belyj-softach",
       "name": "Стол компьютерный \"Авис\" Золотые ручки - Дуб крафт золотой / Белый софтач",
-      "customer_price": "9394",
-      "old_price": "10440",
+      "customer_price": "9913",
+      "old_price": "11010",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -17530,8 +17365,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-navesnoj-avangard-otkrytyj",
       "name": "Шкаф навесной \"Авангард\" открытый - Дуб крафт золотой",
-      "customer_price": "1638",
-      "old_price": "1820",
+      "customer_price": "1729",
+      "old_price": "1920",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17561,8 +17396,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-gostinaya-avangard-2-grafit",
       "name": "Модульная гостиная \"Авангард\" №2 - Графит",
-      "customer_price": "17530",
-      "old_price": "19480",
+      "customer_price": "18498",
+      "old_price": "20550",
       "manufacturer": "Регион 058",
       "category_path": [
         "Гостиные",
@@ -17595,8 +17430,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-04-m-dub-kraft-zolotoj--grin",
       "name": "Антресоль \"Авис\" 0,4 м - Дуб крафт золотой / Грин",
-      "customer_price": "2199",
-      "old_price": "2199",
+      "customer_price": "2321",
+      "old_price": "2321",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17624,8 +17459,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-04-m-dub-endgrejn--kashemir",
       "name": "Антресоль \"Авис\" 0,4 м - Дуб эндгрейн / Кашемир",
-      "customer_price": "2380",
-      "old_price": "2380",
+      "customer_price": "2512",
+      "old_price": "2512",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17653,8 +17488,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-05-m-dub-kraft-zolotoj--grafit",
       "name": "Антресоль \"Авис\" 0,5 м - Дуб крафт золотой / Графит",
-      "customer_price": "2525",
-      "old_price": "2525",
+      "customer_price": "2664",
+      "old_price": "2664",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17682,8 +17517,8 @@
     {
       "source_url": "https://yourroom.ru/products/antresol-avis-05-m-dub-endgrejn--grin",
       "name": "Антресоль \"Авис\" 0,5 м - Дуб эндгрейн / Грин",
-      "customer_price": "2724",
-      "old_price": "2724",
+      "customer_price": "2875",
+      "old_price": "2875",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17711,8 +17546,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-odnodvernyj-avis-04-m-dub-kraft-zolotoj--grafit--zolotye-ruchki",
       "name": "Шкаф однодверный \"Авис\" 0,4 м Золотые ручки - Дуб крафт золотой / Графит",
-      "customer_price": "10317",
-      "old_price": "11460",
+      "customer_price": "10887",
+      "old_price": "12100",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17741,8 +17576,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-odnodvernyj-avis-04-m-dub-kraft-zolotoj--belyj-softach--chernye-ruchki",
       "name": "Шкаф однодверный \"Авис\" 0,4 м Черные ручки - Дуб крафт золотой / Белый софтач",
-      "customer_price": "10154",
-      "old_price": "11280",
+      "customer_price": "10715",
+      "old_price": "11910",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17771,8 +17606,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-odnodvernyj-avis-05-m-zolotye-ruchki-dub-kraft-zolotoj--kashemir",
       "name": "Шкаф однодверный \"Авис\" 0,5 м Золотые ручки - Дуб крафт золотой / Кашемир",
-      "customer_price": "11964",
-      "old_price": "13290",
+      "customer_price": "12625",
+      "old_price": "14030",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -17801,8 +17636,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-odnodvernyj-avis-05-m-zolotye-ruchki-dub-endgrejn--belyj-softach",
       "name": "Шкаф однодверный \"Авис\" 0,5 м Золотые ручки - Дуб эндгрейн / Белый софтач",
-      "customer_price": "12815",
-      "old_price": "14240",
+      "customer_price": "13523",
+      "old_price": "15030",
       "manufacturer": "Регион 058",
       "category_path": [
         "Распашные шкафы",
@@ -18137,36 +17972,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/antresol-bergen-a-1600-seryj-grafit-2-2",
-      "name": "Антресоль \"Берген\" А-1600 СЛ - Серый графит СЛ",
-      "customer_price": "3390",
-      "old_price": "3390",
-      "manufacturer": "Интерьер-Центр",
-      "category_path": [
-        "Распашные шкафы",
-        "Антресоли для шкафов"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1600x520x400 мм",
-        "Вес": "35 кг",
-        "Объем": "0.06 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "ЛДСП",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "24",
-        "Тип петель": "Без доводчиков",
-        "Страна-производитель": "Россия",
-        "Цвет": "Серый графит СЛ"
-      },
-      "description_preview": "Антресоль к шкафу Берген ШК-1600. Габариты (ШхГхВ): 1600х520х400 мм Материал корпуса: ЛДСП Материал каркаса: ЛДСП Лицевая фурнитура отсутствует. На фасадах установлена система открывания PUSH-TO-OPEN",
-      "source_images": 2,
-      "clean_images": 2,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/antresol-bergen-au-920-seryj-grafit-2-2",
       "name": "Антресоль \"Берген\" АУ-920 СЛ - Серый графит СЛ",
       "customer_price": "1880",
@@ -18246,41 +18051,6 @@
       "source_images": 2,
       "clean_images": 2,
       "clean_modes": [
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/komod-rivera-k1000-2d",
-      "name": "Комод \"Ривьера\" К1000-2Д - Белый гладкий / Шато белый",
-      "customer_price": "8587",
-      "old_price": "9540",
-      "manufacturer": "Эра",
-      "category_path": [
-        "Комоды"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1006x428x822 мм",
-        "Вес": "46 кг",
-        "Объем": "0.07 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "МДФ",
-        "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Шариковые",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "12",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Стильный дизайн, продуманный до мелочей. Комбинация выдвижных ящиков и вместительных створок делает хранение максимально удобным. Этот комод создан для вашего комфорта и рассчитан на долгие годы ежедневного использования. Корпус: ЛДСП Белый гладкий Фасад: МДФ Шато белый Ручки: Прочный металл 150 мм Комплект состоит из: МДФ Комод РИВЬЕРА К1000-2Д Фасад Шато Белый МДФ Комод РИВЬЕРА К1000-2Д Корпус Белый гладкий",
-      "source_images": 8,
-      "clean_images": 8,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
         "clean_alternate",
         "clean_alternate"
       ]
@@ -18458,11 +18228,594 @@
         "clean_alternate",
         "clean_alternate"
       ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/antresol-bastion-05-m-h-300-mm-dub-kraft-zolotoj",
+      "name": "Антресоль \"Бастион\" 0,5 м (h 300 мм) - Дуб крафт золотой",
+      "customer_price": "2034",
+      "old_price": "2034",
+      "manufacturer": "Регион 058",
+      "category_path": [
+        "Распашные шкафы",
+        "Антресоли для шкафов"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "500x520x300 мм",
+        "Вес": "31 кг",
+        "Объем": "0.02 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб крафт золотой"
+      },
+      "description_preview": "Высота антресоли 300 мм. Антресоль для однодверного шкафа Бастион – это элегантное и функциональное решение для оптимизации пространства в вашем доме. Она предназначена для установки над стандартным однодверным шкафом, создавая дополнительное место для хранения вещей, которые используются не ежедневно. Это могут быть сезонная одежда, постельные принадлежности, коробки с обувью или другие предметы, которым не нашлось места в основном шкафу. Главное преимущество данной антресоли – её универсальнос",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/antresol-bastion-08-m-h-300-mm-seraya-gavan",
+      "name": "Антресоль \"Бастион\" 0,8 м (h 300 мм) - Серая гавань",
+      "customer_price": "3266",
+      "old_price": "3266",
+      "manufacturer": "Регион 058",
+      "category_path": [
+        "Распашные шкафы",
+        "Антресоли для шкафов"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x520x300 мм",
+        "Вес": "31 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Серая гавань"
+      },
+      "description_preview": "Высота антресоли 300 мм. Антресоль для шкафа Бастион – это элегантное и функциональное решение для оптимизации пространства в вашем доме. Она предназначена для установки над шкафом, создавая дополнительное место для хранения вещей, которые используются не ежедневно. Это могут быть сезонная одежда, постельные принадлежности, коробки с обувью или другие предметы, которым не нашлось места в основном шкафу. Главное преимущество данной антресоли – её универсальность. В комплекте предусмотрены специал",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/antresol-bastion-08-m-h-300-mm-chernyj",
+      "name": "Антресоль \"Бастион\" 0,8 м (h 300 мм) - Черный",
+      "customer_price": "3266",
+      "old_price": "3266",
+      "manufacturer": "Регион 058",
+      "category_path": [
+        "Распашные шкафы",
+        "Антресоли для шкафов"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x520x300 мм",
+        "Вес": "31 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Черный"
+      },
+      "description_preview": "Высота антресоли 300 мм. Антресоль для шкафа Бастион или Акация – это элегантное и функциональное решение для оптимизации пространства в вашем доме. Она предназначена для установки над шкафом, создавая дополнительное место для хранения вещей, которые используются не ежедневно. Это могут быть сезонная одежда, постельные принадлежности, коробки с обувью или другие предметы, которым не нашлось места в основном шкафу. Главное преимущество данной антресоли – её универсальность. В комплекте предусмотр",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/antresol-bastion-20-m-h-300-mm-molochnyj-shokolad",
+      "name": "Антресоль \"Бастион\" 2,0 м (h 300 мм) - Молочный шоколад",
+      "customer_price": "8404",
+      "old_price": "8404",
+      "manufacturer": "Регион 058",
+      "category_path": [
+        "Распашные шкафы",
+        "Антресоли для шкафов"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2000x520x300 мм",
+        "Вес": "49 кг",
+        "Объем": "0.42 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Молочный шоколад"
+      },
+      "description_preview": "Высота антресоли 300 мм. Антресоль для шкафа Бастион – это элегантное и функциональное решение для оптимизации пространства в вашем доме. Она предназначена для установки над шкафом, создавая дополнительное место для хранения вещей, которые используются не ежедневно. Это могут быть сезонная одежда, постельные принадлежности, коробки с обувью или другие предметы, которым не нашлось места в основном шкафу. Главное преимущество данной антресоли – её универсальность. В комплекте предусмотрены специал",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/stol-pismennyj-rich-sp-001-dub-kraft-zolotoj--belyj-gladkij--sumerechnyj-goluboj",
+      "name": "Стол письменный \"RICH\" СП-001 - Дуб Крафт золотой / Белый (гладкий) / Сумеречный голубой",
+      "customer_price": "6766",
+      "old_price": "8460",
+      "manufacturer": "МК Стиль",
+      "category_path": [
+        "Столы",
+        "Письменные столы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1016x590x762 мм",
+        "Вес": "36 кг",
+        "Объем": "0.07 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип сборки": "Универсальная",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "24",
+        "Материал столешницы": "ЛДСП",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб Крафт золотой / Белый (гладкий) / Сумеречный голубой"
+      },
+      "description_preview": "\"Безопасность\" и \"Комфорт\" - эти слова сразу приходят на ум, когда речь заходит о модульной детской Rich. Прибавим к этому широкую модульную линейку из 13 функциональных предметов гарнитура и получим ту детскую, за которую ребенок точно скажет вам «Спасибо». Преимущества модульной детской \"Rich\": - Оригинальные фасады с фрезерованными выемками, которые заменяют ручки - Все выдвижные ящики гарнитура оборудованы надежными шариковыми направляющими - Изделия линейки Rich оснащены подпятниками для то",
+      "source_images": 4,
+      "clean_images": 4,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/polka-navesnaya-praga-dub-votan-2",
+      "name": "Полка навесная \"Прага\" SL - Дуб вотан",
+      "customer_price": "1290",
+      "old_price": "1290",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Полки"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1190x212x264 мм",
+        "Вес": "31 кг",
+        "Объем": "0.07 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб вотан"
+      },
+      "description_preview": "Навес мебели в стоимость сборки не входит. Гостиная \"Прага\" – это стильная, элегантная и функциональная мебель. Гостиная предоставляет широкие возможности дизайна интерьера, предлагая выбор модульных блоков. Создать комфортную и красивую гостиную — это искусство, которое требует внимания к каждой детали. Сочетание современных цветов делает мебель одновременно строгой и лаконичной, при этом стильной и уютной, а что самое важное – цвета универсальные и классические. В деревянных декорах есть что-т",
+      "source_images": 5,
+      "clean_images": 5,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-bastion-10-m-s-antresolyu-h-25-m-belyj-drevesnyj",
+      "name": "Шкаф двухдверный \"Бастион\" 1,0 м с антресолью (h 2,5 м) - Белый древесный",
+      "customer_price": "15356",
+      "old_price": "15356",
+      "manufacturer": "Регион 058",
+      "category_path": [
+        "Распашные шкафы",
+        "Двухдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1000x520x2500 мм",
+        "Вес": "100.1 кг",
+        "Объем": "0.9 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Белый древесный"
+      },
+      "description_preview": "Состав комплекта Шкаф двухдверный \"Бастион\" 1,0 м белый древесный В комплекте 1 шт Габариты ШхГхВ (мм) 1000 x 520 x 2200 Антресоль \"Бастион\" 1,0 м (h 300 мм) Белый древесный В комплекте 1 шт Габариты ШхГхВ (мм) 1000 x 520 x 300 Двухстворчатый распашной шкаф \"Бастион\" с антресолью - это универсальное и вместительное решение для оптимизации хранения в прихожей, спальне или гардеробной. Главное преимущество модели - трансформируемое внутреннее наполнение, планировку которого вы определяете индивиду",
+      "source_images": 6,
+      "clean_images": 6,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/namatrasnik-akvastop-1800kh2000mm-2",
+      "name": "Наматрасник аквастоп СЛ - 1800х2000 мм СЛ",
+      "customer_price": "2337",
+      "old_price": "7790",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Наматрасники для матраса"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1800x2000 мм",
+        "Вес": "31 кг",
+        "Объем": "0 м³",
+        "Ширина спального места": "1800",
+        "Длина спального места": "2000",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Гигиенический наматрасник из трикотажной ткани, защищающий от влаги. Предназначен для защиты от влаги и загрязнений. Продлевает срока эксплуатации матраса.",
+      "source_images": 3,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/matras-klassik-ekonom-800kh2000mm-2-2-2-2-2-2",
+      "name": "Матрас Классик Эконом h17 см СЛ - 800х2000 мм СЛ",
+      "customer_price": "3150",
+      "old_price": "10500",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x2000x170 мм",
+        "Вес": "31 кг",
+        "Объем": "0.27 м³",
+        "Ширина спального места": "800",
+        "Длина спального места": "2000",
+        "Материал чехла": "Текстиль",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Матрас «Классик Эконом» высота матраса 17 см, две стороны одинаковой жесткости (средне-мягкая), нагрузка на одно спальное место 80 кг. Матрас произведен без клея, по технологии пристрелки. Состав: Бонель 14 см, спонбонд, эргоформ 1 см, ткань жаккард стеганный на 100гр сентипона, усиление по углам матраса. Внимание! Цвет матраса может меняться в зависимости от партии",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/matras-standart-ppu-800kh1400-mm-2-2",
+      "name": "Матрас Стандарт (ППУ) h10 см СЛ - 800х1400 мм СЛ",
+      "customer_price": "2790",
+      "old_price": "9300",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Элементы модульных систем",
+        "Дополнительно - матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x1400x100 мм",
+        "Вес": "31 кг",
+        "Объем": "0.01 м³",
+        "Ширина спального места": "800",
+        "Длина спального места": "1400",
+        "Материал чехла": "Текстиль",
+        "Наполнение": "ППУ",
+        "Материал каркаса": "Искусственная кожа, Рогожка",
+        "Срок гарантии, месяцев": "12 месяцев",
+        "Жесткость": "Средняя",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Классический беспружинный матрас на основе современного эргоформ 100 мм и стеганного жаккарда. Идеальный вариант для загородного отдыха. Состав: ППУ h 10 см (эрголатекс), бязь стеганная на 100 г. синтепона Высота изделия - 100 мм. Обратите внимание! Под воздействием низких температур при транспортировке ППУ может уменьшаться в объёме на 10 см2. В комнатной температуре изделие приходит в норму в течение 2-3 суток.",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/matras-standart-ppu-900kh1900-mm-h10-sm-2-2-2",
+      "name": "Матрас Стандарт (ППУ) h10 см СЛ - 900х1900 мм СЛ",
+      "customer_price": "3150",
+      "old_price": "10500",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "900x1900x100 мм",
+        "Вес": "31 кг",
+        "Объем": "0.17 м³",
+        "Срок гарантии, месяцев": "12 месяцев",
+        "Ширина спального места": "900",
+        "Длина спального места": "1900",
+        "Материал чехла": "Текстиль",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Классический беспружинный матрас на основе современного эргоформ 100 мм и стеганного жаккарда. Идеальный вариант для загородного отдыха. Состав: ППУ h 10 см (эрголатекс), бязь стеганная на 100 г. синтепона Высота изделия - 100 мм. Обратите внимание! Под воздействием низких температур при транспортировке ППУ может уменьшаться в объёме на 10 см2. В комнатной температуре изделие приходит в норму в течение 2-3 суток.",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/matras-klassik-800kh1600-mm-12h-2-2",
+      "name": "Матрас Классик h12 см СЛ - 800х1600 мм СЛ",
+      "customer_price": "2547",
+      "old_price": "8490",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x1600x120 мм",
+        "Вес": "31 кг",
+        "Объем": "0.15 м³",
+        "Срок гарантии, месяцев": "12 месяцев",
+        "Ширина спального места": "800",
+        "Длина спального места": "1600",
+        "Материал чехла": "Текстиль",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Высота изделия - 120 мм. Жесткость - средняя. Максимальный вес на 1 спальное место - 90 кг. Состав: Ткань жаккард стег. на 100 г синтепона, ППУ 1 см, фетр, пруж. блок боннель, фетр, ППУ 1 см. без ппу отбортовки, усиление пружинного блока по углам.",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/matras-baby-andy-h-11sm-8001800-mm-2-2-2-2",
+      "name": "Матрас детский \"Энди\" h 11см СЛ - 800х1800 мм СЛ",
+      "customer_price": "4860",
+      "old_price": "16200",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x1800x110 мм",
+        "Вес": "31 кг",
+        "Объем": "0.16 м³",
+        "Максимально допустимая нагрузка на 1 сп. место, кг": "80",
+        "Срок гарантии, месяцев": "12",
+        "Материал чехла": "Жаккард",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Матрас разной жесткости (средней и жесткой). Состав: 3см струттопласт, 2 см кокоса, 3см струттопласта, 2см кокоса, ткань хлопок стеганный на 200гр синтипона Чехол: съемный, хлопок.",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/krovat-palmera-kr-001-1620-m-s-ortopedicheskim-osnovaniem-belyj-gladkij--velyutto-soft-190-velyur",
+      "name": "Кровать \"Пальмера\" КР-001 1,6*2,0 м с ортопедическим основанием - Белый (Гладкий) / Велютто Софт 190 (велюр)",
+      "customer_price": "21544",
+      "old_price": "23940",
+      "manufacturer": "МК Стиль",
+      "category_path": [
+        "Кровати и тахты",
+        "Двуспальные кровати"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1660x2042x909 мм",
+        "Вес": "88 кг",
+        "Объем": "0.19 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП (Обивка велюр)",
+        "Ширина спального места": "1600",
+        "Длина спального места": "2000",
+        "Основание": "Ортопедическое",
+        "Подъемный механизм": "Нет",
+        "Максимально допустимая нагрузка на 1 сп. место, кг": "170",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "24",
+        "Материал обивки": "Велюр",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Двуспальная кровать \"Пальмера\" КР-001 (160х200 см) в комплекте с ортопедическим основанием сочетает лаконичный дизайн, мягкое изголовье и продуманную систему хранения. Главные преимущества Готовое решение: ортопедическое основание уже входит в комплект, а мягкое изголовье поставляется в полностью собранном виде. Комфортное изголовье: щит из ЛДСП дополнен объёмными мягкими накладками (ДСП, поролон 20 мм, синтепон) в износостойкой тканевой обивке - удобно опираться во время чтения или просмотра фи",
+      "source_images": 4,
+      "clean_images": 4,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-vega-1200-bez-zerkala-grafit",
+      "name": "Шкаф трехдверный \"Вега\" 1200 без зеркала - Графит",
+      "customer_price": "12502",
+      "old_price": "14710",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x510x1980 мм",
+        "Вес": "98.6 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Графит"
+      },
+      "description_preview": "Трёхстворчатый шкаф \"Вега\" 1200 - практичное решение для организации хранения вещей и текстиля. Лаконичный дизайн с глухими фасадами гармонично дополнит интерьер спальни, гостиной или детской комнаты. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней части позволяют удобно рассортировать бельё, аксессуары, документы и мелкие вещи. Платяное отделение со штангой предназначено для бережного хранения верхней одежды, платьев и костюмов на вешалках. Бельевая секция с полкам",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-vega-1200-bez-zerkala-satin",
+      "name": "Шкаф трехдверный \"Вега\" 1200 без зеркала - Сатин",
+      "customer_price": "12502",
+      "old_price": "14710",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x510x1980 мм",
+        "Вес": "98.6 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Сатин"
+      },
+      "description_preview": "Трёхстворчатый шкаф \"Вега\" 1200 - практичное решение для организации хранения вещей и текстиля. Лаконичный дизайн с глухими фасадами гармонично дополнит интерьер спальни, гостиной или детской комнаты. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней части позволяют удобно рассортировать бельё, аксессуары, документы и мелкие вещи. Платяное отделение со штангой предназначено для бережного хранения верхней одежды, платьев и костюмов на вешалках. Бельевая секция с полкам",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-vega-1200-s-zerkalom-belyj-gladkij--grafit",
+      "name": "Шкаф трехдверный \"Вега\" 1200 с зеркалом - Белый гладкий / Графит",
+      "customer_price": "14125",
+      "old_price": "16620",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x510x1980 мм",
+        "Вес": "105.5 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "Зеркало; ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Белый гладкий / Графит"
+      },
+      "description_preview": "Распашной шкаф \"Вега\" 1200 объединяет функции вместительного шкафа, бельевого комода и полноростового зеркала. Зеркальный фасад делает комнату светлее и помогает легко подобрать образ перед выходом. Лаконичный дизайн гармонично дополнит интерьер спальни, гостиной или детской комнаты. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней части позволяют удобно рассортировать бельё, аксессуары, документы и мелкие вещи. Платяное отделение со штангой предназначено для бережно",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-vega-1200-s-zerkalom-dub-votan--grafit",
+      "name": "Шкаф трехдверный \"Вега\" 1200 с зеркалом - Дуб вотан / Графит",
+      "customer_price": "14125",
+      "old_price": "16620",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x510x1980 мм",
+        "Вес": "105.5 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "Зеркало; ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб вотан / Графит"
+      },
+      "description_preview": "Распашной шкаф \"Вега\" 1200 объединяет функции вместительного шкафа, бельевого комода и полноростового зеркала. Зеркальный фасад делает комнату светлее и помогает легко подобрать образ перед выходом. Лаконичный дизайн гармонично дополнит интерьер спальни, гостиной или детской комнаты. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней части позволяют удобно рассортировать бельё, аксессуары, документы и мелкие вещи. Платяное отделение со штангой предназначено для бережно",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-vega-1600-kombinirovannyj-satin",
+      "name": "Шкаф четырехдверный \"Вега\" 1600 комбинированный - Сатин",
+      "customer_price": "15397",
+      "old_price": "18110",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1600x510x1980 мм",
+        "Вес": "123 кг",
+        "Объем": "0.04 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Сатин"
+      },
+      "description_preview": "Вместительный распашной шкаф \"Вега\" 1600 комбинированный практичное решение для организации хранения в спальне, гостиной или прихожей. Лаконичный дизайн с глухими фасадами гармонично вписывается в современный интерьер и помогает визуально упорядочить пространство. Продуманная эргономика и наполнение: Левая секция (бельевая). Включает четыре широкие полки, образующие пять глубоких ниш для аккуратного хранения сложенной одежды, постельного белья и коробок. Правая верхняя секция (платяная). Оснащен",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
     }
   ],
   "complete": true,
-  "days_since_last_success": 27.93,
-  "sitemap_urls_total": 7717,
+  "days_since_last_success": 28.05,
+  "sitemap_urls_total": 7873,
   "warehouse_id": "019a5ab3-c024-706c-8b63-9059588d3d76",
-  "finished_at": "2026-10-31T13:23:46+00:00"
+  "finished_at": "2026-11-28T16:35:42+00:00"
 }
