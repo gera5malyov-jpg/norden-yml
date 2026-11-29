@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-28T14:55:23.514216+00:00",
+  "started_at": "2026-11-29T15:04:28.465043+00:00",
   "source": "Yandex KIT only",
   "routing_characteristic": "Webasyst=336",
   "type_name": "deephouse-336",
@@ -8,10 +8,10 @@
   "webasyst_stock_id": "66",
   "kit_stock": "МСК",
   "kit_stock_id": "019a5a68-bc57-78c0-90ba-5727cfaccf49",
-  "kit_variants_scanned": 1269,
-  "kit_webasyst_336_variants": 1231,
+  "kit_variants_scanned": 1270,
+  "kit_webasyst_336_variants": 1232,
   "kit_duplicate_skus": 0,
-  "webasyst_products": 1948,
+  "webasyst_products": 1949,
   "webasyst_duplicate_skus": 2,
   "processed": 5,
   "created": 0,
@@ -3024,6 +3024,11 @@
     {
       "sku": "DEEP-64111+64110",
       "variant_id": "01a12077-aa93-746e-8fff-49b1eed649db",
+      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+    },
+    {
+      "sku": "DEEP-64114+64110",
+      "variant_id": "01a2279b-75d5-7311-8d81-6cfafbc2e21c",
       "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
     },
     {
@@ -6242,7 +6247,7 @@
   ],
   "complete": false,
   "webasyst_routing_feature_code": "kenner_f93046718124",
-  "webasyst_336_products": 1948,
-  "finished_at": "2026-11-28T15:11:05.867470+00:00",
+  "webasyst_336_products": 1949,
+  "finished_at": "2026-11-29T15:21:02.462099+00:00",
   "status": "degraded"
 }
