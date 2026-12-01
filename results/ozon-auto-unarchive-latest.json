@@ -1,17 +1,19 @@
 {
-  "started_at_utc": "2026-11-30T08:13:27.853086+00:00",
+  "started_at_utc": "2026-12-01T16:03:16.464615+00:00",
   "mode": "is_autoarchived_true_only",
   "max_restore_per_run": 100,
-  "archived_total_reported": 7420,
-  "archived_items_inspected": 2436,
-  "autoarchive_candidates_seen": 100,
-  "manual_or_other_archive_skipped": 2336,
+  "archived_total_reported": 7220,
+  "archived_items_inspected": 2338,
+  "autoarchive_candidates_seen": 1,
+  "manual_or_other_archive_skipped": 2337,
   "missing_info_skipped": 0,
-  "restored_count": 100,
-  "failed_count": 0,
-  "failures_by_reason": {},
-  "limit_hit": "local_daily_safety_cap",
+  "restored_count": 0,
+  "failed_count": 1,
+  "failures_by_reason": {
+    "restore_limit_exceeded": 1
+  },
+  "limit_hit": "restore_limit_exceeded",
   "complete_for_this_run": false,
-  "outcome": "run_cap_reached",
-  "finished_at_utc": "2026-11-30T08:15:09.830812+00:00"
+  "outcome": "quota_blocked",
+  "finished_at_utc": "2026-12-01T16:03:26.546628+00:00"
 }
