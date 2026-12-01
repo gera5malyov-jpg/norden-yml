@@ -9,6 +9,9 @@ on:
     paths:
       - '.github/workflows/ozon-promo-readback.yml'
   workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'  # 09:17 MSK
+    - cron: '47 10 * * *' # 13:47 MSK, backup check
 
 permissions:
   contents: read
@@ -83,10 +86,12 @@ jobs:
           os.makedirs("ozon",exist_ok=True)
           with open("ozon/promo_readback_latest.json","w",encoding="utf-8") as f:json.dump(report,f,ensure_ascii=False,indent=2)
           print("PROMO_READBACK",json.dumps(report,ensure_ascii=False)[:12000])
+          if report["below_min_total"] or report["unknown_price_total"] or report["missing_action_price_total"]:
+            raise SystemExit("Promo audit: below-minimum prices or incomplete verification")
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ozon-promo-readback
           path: ozon/promo_readback_latest.json
-          retention-days: 7
+          retention-days: 30
