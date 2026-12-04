@@ -12,7 +12,6 @@
     "VPNTYPE-FRA1.conf",
     "VPNTYPE-FRA2.conf",
     "VPNTYPE-IZM1.conf",
-    "VPNTYPE-MAD1.conf",
     "VPNTYPE-MIN1.conf",
     "VPNTYPE-MOS1.conf",
     "VPNTYPE-MOS3.conf",
@@ -27,12 +26,11 @@
     "VPNTYPE-AMS5.conf": "b23b376851def90f42f164f64bb5a4467e3fefd11a817de51732ff0f126a0e12",
     "VPNTYPE-AST1.conf": "e32bb2cf75649ccd7b2af03b218f6b0170728180e43cd63af1312f339edffa0c",
     "VPNTYPE-ATL2.conf": "0870400af7d6721598bad1f2104df19484196a43700d17180a486cb3d2f1aca7",
-    "VPNTYPE-CHI1.conf": "94ded165571a78dddd8c3be132550e71a82253305886e50ee79add9ef1f046be",
+    "VPNTYPE-CHI1.conf": "b510438d8ace34c8b5d490fa7386afc66714d2781ef4c092d1c143b78bdeb1d2",
     "VPNTYPE-FRA1.conf": "264890399414fff3efcc3244874154ab2f2e7337bdb036c0cd0b3f1f9d258451",
     "VPNTYPE-FRA2.conf": "28ad39e423dacc717b2bda4257e82f7596b4da31694a27057f217b3254d8c2ca",
     "VPNTYPE-IZM1.conf": "3bab2f32de4c70386596caf9f1f0125f94bd09084234da931b8104c23c3911c1",
-    "VPNTYPE-MAD1.conf": "f01675b3b95e64a9fa30e6642d8b004d9ece20f590f83c2816d69efc3f20e32b",
-    "VPNTYPE-MIN1.conf": "f6d443fc4a8e67f84cf22d8800452e577c79317124159bef32f47f6c326a1886",
+    "VPNTYPE-MIN1.conf": "bfe5f13bc84bbb8592f17a48115e2e899e006085882a3c4bfab6ab41e4aae0e5",
     "VPNTYPE-MOS1.conf": "640715b035f02b5f8dfa3b4ca1ebeece8b890835eb3db0e4159eb24e6901dd12",
     "VPNTYPE-MOS3.conf": "97b15834a109499b1bd9456fe58f87959e2acc16c93ccda274b6acf60c574d65",
     "VPNTYPE-PAR1.conf": "83376b89734d159e6817c754b80a01a9f7739807bdb8cf77caf822d6384d0fb8",
@@ -50,7 +48,6 @@
     "VPNTYPE-FRA1.conf": "🇩🇪 Германия Франкфурт 100 Мбит/с WireGuard",
     "VPNTYPE-FRA2.conf": "🇩🇪 Германия Франкфурт 2 100 Мбит/с WireGuard",
     "VPNTYPE-IZM1.conf": "🇹🇷 Турция Измир 100 Мбит/с WireGuard",
-    "VPNTYPE-MAD1.conf": "🇪🇸 Испания Мадрид 100 Мбит/с WireGuard",
     "VPNTYPE-MIN1.conf": "🇧🇾 Беларусь Минск 100 Мбит/с WireGuard",
     "VPNTYPE-MOS1.conf": "🇷🇺 Россия Москва 100 Мбит/с WireGuard",
     "VPNTYPE-MOS3.conf": "🇷🇺 Россия Москва 3 100 Мбит/с WireGuard",
@@ -60,11 +57,13 @@
     "VPNTYPE-TEL1.conf": "🇮🇱 Израиль Тель-Авив 100 Мбит/с WireGuard",
     "VPNTYPE-TEL3.conf": "🇮🇱 Израиль Тель-Авив 3 100 Мбит/с WireGuard"
   },
-  "updated_at": "2026-11-30T19:02:04.183493+00:00",
+  "updated_at": "2026-12-04T14:44:29.832219+00:00",
   "added_on_last_scan": [],
-  "removed_on_last_scan": [],
+  "removed_on_last_scan": [
+    "VPNTYPE-MAD1.conf"
+  ],
   "updated_on_last_scan": [
-    "VPNTYPE-MAD1.conf",
-    "VPNTYPE-MOS1.conf"
+    "VPNTYPE-CHI1.conf",
+    "VPNTYPE-MIN1.conf"
   ]
 }
