@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-01T23:09:47.018934+00:00",
+  "started_at": "2026-12-04T05:42:48.985095+00:00",
   "source": "Yandex KIT only",
   "routing_characteristic": "Webasyst=334",
   "type_name": "kennermebel-334",
@@ -13,12 +13,12 @@
   "kit_duplicate_skus": 0,
   "webasyst_products": 88,
   "webasyst_duplicate_skus": 0,
-  "processed": 87,
+  "processed": 88,
   "created": 0,
-  "updated_prices_stock": 26,
+  "updated_prices_stock": 45,
   "summaries_updated_from_kit": 0,
   "kit_variants_without_images": 1,
-  "unchanged": 61,
+  "unchanged": 43,
   "features_created": 0,
   "feature_values_written": 0,
   "file_urls_resolved": 1426,
@@ -421,11 +421,6 @@
       "message": "invalid_param: Код kenner_7bee2e47a1be уже существует."
     },
     {
-      "sku": "334-320854",
-      "variant_id": "01a0c414-2715-7dd3-a047-1e493927ccad",
-      "message": "HTTPSConnectionPool(host='profikompany.ru', port=443): Read timed out. (read timeout=90)"
-    },
-    {
       "sku": "334-321152",
       "variant_id": "01a1cfd3-1921-7749-8f96-18408cf01502",
       "message": "invalid_param: Код kenner_7bee2e47a1be уже существует."
@@ -494,33 +489,13 @@
   "sample_new": [],
   "sample_updates": [
     {
-      "sku": "334-320822",
-      "fields": [
-        "stock"
-      ],
-      "price": "18480.00",
-      "compare_price": "18480.00",
-      "stock": 24,
-      "images_in_summary": 13
-    },
-    {
-      "sku": "334-320827",
-      "fields": [
-        "stock"
-      ],
-      "price": "19760.00",
-      "compare_price": "19760.00",
-      "stock": 6,
-      "images_in_summary": 15
-    },
-    {
       "sku": "334-320829",
       "fields": [
         "stock"
       ],
       "price": "20180.00",
       "compare_price": "20180.00",
-      "stock": 24,
+      "stock": 26,
       "images_in_summary": 16
     },
     {
@@ -530,17 +505,17 @@
       ],
       "price": "20180.00",
       "compare_price": "20180.00",
-      "stock": 42,
+      "stock": 32,
       "images_in_summary": 15
     },
     {
-      "sku": "334-320832",
+      "sku": "334-320833",
       "fields": [
         "stock"
       ],
       "price": "20180.00",
       "compare_price": "20180.00",
-      "stock": 72,
+      "stock": 58,
       "images_in_summary": 16
     },
     {
@@ -550,7 +525,7 @@
       ],
       "price": "16700.00",
       "compare_price": "16700.00",
-      "stock": 16,
+      "stock": 18,
       "images_in_summary": 25
     },
     {
@@ -560,8 +535,18 @@
       ],
       "price": "21080.00",
       "compare_price": "21080.00",
-      "stock": 10,
+      "stock": 16,
       "images_in_summary": 20
+    },
+    {
+      "sku": "334-320841",
+      "fields": [
+        "stock"
+      ],
+      "price": "21080.00",
+      "compare_price": "21080.00",
+      "stock": 42,
+      "images_in_summary": 1
     },
     {
       "sku": "334-320844",
@@ -570,7 +555,7 @@
       ],
       "price": "26280.00",
       "compare_price": "26280.00",
-      "stock": 132,
+      "stock": 156,
       "images_in_summary": 16
     },
     {
@@ -580,8 +565,18 @@
       ],
       "price": "26280.00",
       "compare_price": "26280.00",
-      "stock": 136,
+      "stock": 156,
       "images_in_summary": 17
+    },
+    {
+      "sku": "334-320848",
+      "fields": [
+        "stock"
+      ],
+      "price": "26280.00",
+      "compare_price": "26280.00",
+      "stock": 148,
+      "images_in_summary": 12
     },
     {
       "sku": "334-320849",
@@ -590,7 +585,7 @@
       ],
       "price": "26280.00",
       "compare_price": "26280.00",
-      "stock": 80,
+      "stock": 124,
       "images_in_summary": 13
     },
     {
@@ -600,7 +595,7 @@
       ],
       "price": "17340.00",
       "compare_price": "17340.00",
-      "stock": 68,
+      "stock": 64,
       "images_in_summary": 16
     },
     {
@@ -610,93 +605,98 @@
       ],
       "price": "17340.00",
       "compare_price": "17340.00",
-      "stock": 38,
+      "stock": 30,
       "images_in_summary": 17
     },
     {
-      "sku": "334-320852",
+      "sku": "334-320854",
       "fields": [
         "stock"
       ],
       "price": "17340.00",
       "compare_price": "17340.00",
-      "stock": 68,
-      "images_in_summary": 13
+      "stock": 31,
+      "images_in_summary": 16
     },
     {
       "sku": "334-321127",
       "fields": [
-        "stock"
+        "compare_price",
+        "price"
       ],
-      "price": "10200.00",
-      "compare_price": "10200.00",
+      "price": "10610.00",
+      "compare_price": "10610.00",
       "stock": 3,
       "images_in_summary": 12
     },
     {
       "sku": "334-321922",
       "fields": [
-        "stock"
+        "compare_price",
+        "price"
       ],
-      "price": "32800.00",
-      "compare_price": "32800.00",
+      "price": "33830.00",
+      "compare_price": "33830.00",
       "stock": 12,
       "images_in_summary": 21
     },
     {
+      "sku": "334-321925",
+      "fields": [
+        "price"
+      ],
+      "price": "35660.00",
+      "compare_price": "58500.00",
+      "stock": 11,
+      "images_in_summary": 16
+    },
+    {
       "sku": "334-321998",
       "fields": [
-        "stock"
+        "compare_price",
+        "price"
       ],
-      "price": "34480.00",
-      "compare_price": "34480.00",
+      "price": "34640.00",
+      "compare_price": "34640.00",
       "stock": 1,
       "images_in_summary": 17
+    },
+    {
+      "sku": "334-322001",
+      "fields": [
+        "compare_price",
+        "price"
+      ],
+      "price": "35070.00",
+      "compare_price": "35070.00",
+      "stock": 7,
+      "images_in_summary": 13
     },
     {
       "sku": "334-322300",
       "fields": [
+        "price",
         "stock"
       ],
-      "price": "42850.00",
+      "price": "44590.00",
       "compare_price": "96367.00",
-      "stock": 8,
+      "stock": 7,
       "images_in_summary": 24
     },
     {
-      "sku": "334-323231",
+      "sku": "334-322381",
       "fields": [
         "stock"
       ],
-      "price": "37360.00",
-      "compare_price": "37360.00",
-      "stock": 1,
-      "images_in_summary": 28
-    },
-    {
-      "sku": "334-323309",
-      "fields": [
-        "stock"
-      ],
-      "price": "35740.00",
-      "compare_price": "49400.00",
-      "stock": 6,
-      "images_in_summary": 17
-    },
-    {
-      "sku": "334-323310",
-      "fields": [
-        "stock"
-      ],
-      "price": "35740.00",
-      "compare_price": "35740.00",
-      "stock": 4,
-      "images_in_summary": 26
+      "price": "12240.00",
+      "compare_price": "12240.00",
+      "stock": 16,
+      "images_in_summary": 11
     }
   ],
   "complete": false,
   "webasyst_routing_feature_code": "kenner_f93046718124",
   "webasyst_334_products": 88,
-  "finished_at": "2026-12-02T00:25:50.159411+00:00",
+  "finished_at": "2026-12-04T06:42:52.080668+00:00",
   "status": "degraded"
 }
