@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-04T06:44:13.804547+00:00",
+  "started_at": "2026-12-05T15:05:58.572448+00:00",
   "source": "Yandex KIT only",
   "routing_characteristic": "Webasyst=336",
   "type_name": "deephouse-336",
@@ -8,11 +8,11 @@
   "webasyst_stock_id": "66",
   "kit_stock": "МСК",
   "kit_stock_id": "019a5a68-bc57-78c0-90ba-5727cfaccf49",
-  "kit_variants_scanned": 1272,
-  "kit_webasyst_336_variants": 1234,
+  "kit_variants_scanned": 1275,
+  "kit_webasyst_336_variants": 1237,
   "kit_duplicate_skus": 0,
-  "webasyst_products": 1949,
-  "webasyst_duplicate_skus": 2,
+  "webasyst_products": 1954,
+  "webasyst_duplicate_skus": 3,
   "processed": 5,
   "created": 0,
   "updated_prices_stock": 5,
@@ -2144,7 +2144,7 @@
     {
       "sku": "DEEP-62926",
       "variant_id": "01a23f8b-9aeb-71ec-b594-db660f5066f0",
-      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+      "message": "duplicate Webasyst SKU in type 24: DEEP-62926"
     },
     {
       "sku": "DEEP-62952",
@@ -6170,6 +6170,21 @@
       "sku": "DEEP-67973",
       "variant_id": "01a1b5c2-5b4b-7ace-85b3-273ddbd43337",
       "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+    },
+    {
+      "sku": "DEEP-68257",
+      "variant_id": "01a246b3-25c5-7d45-9431-c36e1be951b5",
+      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+    },
+    {
+      "sku": "DEEP-68259",
+      "variant_id": "01a246b3-6ad5-7b59-ad6e-573c48ec2ece",
+      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+    },
+    {
+      "sku": "DEEP-68261",
+      "variant_id": "01a246b3-4e61-7c0a-a013-d867f516b1f8",
+      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
     }
   ],
   "sample_new": [],
@@ -6257,7 +6272,7 @@
   ],
   "complete": false,
   "webasyst_routing_feature_code": "kenner_f93046718124",
-  "webasyst_336_products": 1949,
-  "finished_at": "2026-12-04T07:00:06.663221+00:00",
+  "webasyst_336_products": 1954,
+  "finished_at": "2026-12-05T15:22:28.094174+00:00",
   "status": "degraded"
 }
