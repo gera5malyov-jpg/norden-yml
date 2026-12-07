@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-06T15:08:42.121615+00:00",
+  "started_at": "2026-12-07T16:46:26.018552+00:00",
   "source": "Yandex KIT only",
   "routing_characteristic": "Webasyst=336",
   "type_name": "deephouse-336",
@@ -8,8 +8,8 @@
   "webasyst_stock_id": "66",
   "kit_stock": "МСК",
   "kit_stock_id": "019a5a68-bc57-78c0-90ba-5727cfaccf49",
-  "kit_variants_scanned": 1275,
-  "kit_webasyst_336_variants": 1237,
+  "kit_variants_scanned": 1277,
+  "kit_webasyst_336_variants": 1239,
   "kit_duplicate_skus": 0,
   "webasyst_products": 1954,
   "webasyst_duplicate_skus": 3,
@@ -6112,6 +6112,16 @@
       "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
     },
     {
+      "sku": "DEEP-67513",
+      "variant_id": "01a2515a-24ce-713b-8024-a8ee5e45bcfc",
+      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+    },
+    {
+      "sku": "DEEP-67514",
+      "variant_id": "01a2515a-491f-745c-8447-a37ffe0736cc",
+      "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
+    },
+    {
       "sku": "DEEP-67606",
       "variant_id": "01a19c5e-ccdb-7456-9dfa-90f24bd4cc6c",
       "message": "invalid_param: Код deephouse336_a9cdcd751b63 уже существует."
@@ -6250,7 +6260,7 @@
       ],
       "price": "2990.00",
       "compare_price": "4485.00",
-      "stock": 13,
+      "stock": 12,
       "images_in_summary": 1
     },
     {
@@ -6273,6 +6283,6 @@
   "complete": false,
   "webasyst_routing_feature_code": "kenner_f93046718124",
   "webasyst_336_products": 1954,
-  "finished_at": "2026-12-06T15:24:31.159393+00:00",
+  "finished_at": "2026-12-07T17:01:20.473327+00:00",
   "status": "degraded"
 }
