@@ -1,0 +1,93 @@
+name: Ozon detach all pricing strategies only
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ozon-detach-all-strategies-20261208.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ozon-promo-v2-reconcile
+  cancel-in-progress: false
+jobs:
+  detach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OZON_CLIENT_ID: ${{ secrets.OZON_CLIENT_ID }}
+      OZON_API_KEY: ${{ secrets.OZON_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Detach strategy members and verify
+        run: |
+          PYTHONPATH=ozon python - <<'PY'
+          import json,time
+          from pathlib import Path
+          from promo_v2_reconcile import api,load_prices,chunks,num
+          report={"status":"STARTED","strategies_before":{},"strategies_after":{},"errors":[]}
+          out=Path("ozon/strategy_detach_all_20261208.json")
+          def memberships():
+              result={}
+              seen=set()
+              for page in range(1,101):
+                  d=api("/v1/pricing-strategy/list",{"page":page,"limit":49})
+                  rows=d.get("strategies")
+                  if not isinstance(rows,list):raise RuntimeError("Unexpected strategy list schema")
+                  for st in rows:
+                      sid=str(st["id"])
+                      if sid in seen:raise RuntimeError("Repeated strategy pagination")
+                      seen.add(sid)
+                      r=api("/v1/pricing-strategy/products/list",{"strategy_id":sid}).get("result")
+                      if not isinstance(r,dict) or not isinstance(r.get("product_id"),list):raise RuntimeError("Unexpected strategy membership schema")
+                      result[sid]=set(str(pid) for pid in r["product_id"])
+                  if len(rows)<49:break
+              else:raise RuntimeError("Strategy page limit exceeded")
+              return result
+          def allids(m):return set().union(*m.values()) if m else set()
+          try:
+              before=memberships()
+              target=allids(before)
+              report["strategies_before"]={k:len(v) for k,v in before.items()}
+              report["unique_products_before"]=len(target)
+              print("BEFORE",json.dumps(report),flush=True)
+              if target:
+                  prices=load_prices()
+                  missing=[x for x in target if int(x) not in prices]
+                  if missing:raise RuntimeError("Cannot snapshot prices for all strategy members")
+                  for batch in chunks(sorted(target),50):
+                      d=api("/v1/pricing-strategy/products/delete",{"product_id":batch})
+                      r=d.get("result") or {}
+                      if int(r.get("failed_product_count") or 0) or r.get("errors"):
+                          report["errors"].append({"batch":batch,"result":r})
+                      print("DETACH_BATCH",len(batch),"failed",r.get("failed_product_count"),flush=True)
+                  time.sleep(8)
+              after=memberships()
+              remaining=allids(after)
+              report["strategies_after"]={k:len(v) for k,v in after.items()}
+              report["remaining_products"]=len(remaining)
+              report["confirmed_detached"]=len(target-remaining)
+              report["remaining_sample"]=sorted(remaining)[:50]
+              if target:
+                  fresh=load_prices()
+                  changed=[]
+                  for pid in target:
+                      a=prices[int(pid)].get("price") or {}
+                      b=(fresh.get(int(pid)) or {}).get("price") or {}
+                      if not b or any(num(a.get(k))!=num(b.get(k)) for k in ("price","min_price","old_price")):
+                          changed.append({"product_id":pid,"offer_id":prices[int(pid)].get("offer_id"),"before":{k:str(a.get(k)) for k in ("price","min_price","old_price")},"after":{k:str(b.get(k)) for k in ("price","min_price","old_price")}})
+                  report["price_changes_detected"]=changed
+              report["status"]="COMPLETE" if not remaining and not report.get("price_changes_detected") else "NEEDS_REVIEW"
+              if report["status"]!="COMPLETE":raise RuntimeError("Remaining strategy members or unexpected price changes")
+          finally:
+              out.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+              print("FINAL_STRATEGY_REPORT",json.dumps(report,ensure_ascii=False)[:18000],flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ozon-strategy-detach-all
+          path: ozon/strategy_detach_all_20261208.json
+          retention-days: 7
