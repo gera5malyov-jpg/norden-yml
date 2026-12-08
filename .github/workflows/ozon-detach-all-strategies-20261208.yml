@@ -55,9 +55,26 @@ jobs:
               print("BEFORE",json.dumps(report),flush=True)
               if target:
                   prices=load_prices()
-                  missing=[x for x in target if int(x) not in prices]
-                  if missing:raise RuntimeError("Cannot snapshot prices for all strategy members")
-                  for batch in chunks(sorted(target),50):
+                  def fetch_missing(ids, dest):
+                      for group in chunks(sorted(ids),100):
+                          try:
+                              data=api("/v5/product/info/prices",{"cursor":"","filter":{"visibility":"ALL","product_id":[int(x) for x in group]},"limit":1000})
+                              for row in data.get("items") or []:
+                                  pid=int(row.get("product_id") or 0)
+                                  if pid and str(pid) in group:
+                                      dest[pid]=row
+                          except Exception as exc:
+                              report["errors"].append({"targeted_lookup_failed":len(group),"error":str(exc)[:400]})
+                  missing={x for x in target if int(x) not in prices}
+                  report["catalog_price_rows"]=len(prices)
+                  report["missing_before_targeted"]=len(missing)
+                  fetch_missing(missing,prices)
+                  safe={x for x in target if int(x) in prices and (prices[int(x)].get("price") or {}).get("min_price") is not None}
+                  report["skipped_without_verified_price"]=len(target-safe)
+                  report["skipped_sample"]=sorted(target-safe)[:50]
+                  Path("ozon/strategy_detach_price_snapshot.json").write_text(json.dumps({x:prices[int(x)] for x in safe},ensure_ascii=False))
+                  print("PRICE_COVERAGE",len(safe),"of",len(target),flush=True)
+                  for batch in chunks(sorted(safe),50):
                       d=api("/v1/pricing-strategy/products/delete",{"product_id":batch})
                       r=d.get("result") or {}
                       if int(r.get("failed_product_count") or 0) or r.get("errors"):
@@ -73,7 +90,8 @@ jobs:
               if target:
                   fresh=load_prices()
                   changed=[]
-                  for pid in target:
+                  fetch_missing({x for x in safe if int(x) not in fresh},fresh)
+                  for pid in safe:
                       a=prices[int(pid)].get("price") or {}
                       b=(fresh.get(int(pid)) or {}).get("price") or {}
                       if not b or any(num(a.get(k))!=num(b.get(k)) for k in ("price","min_price","old_price")):
@@ -89,5 +107,7 @@ jobs:
         if: always()
         with:
           name: ozon-strategy-detach-all
-          path: ozon/strategy_detach_all_20261208.json
+          path: |
+            ozon/strategy_detach_all_20261208.json
+            ozon/strategy_detach_price_snapshot.json
           retention-days: 7
