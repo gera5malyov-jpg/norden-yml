@@ -1,21 +1,19 @@
 {
-  "started_at_utc": "2026-12-11T06:00:53.421158+00:00",
+  "started_at_utc": "2026-12-11T15:24:39.513089+00:00",
   "mode": "is_autoarchived_true_only",
   "max_restore_per_run": 100,
-  "archived_total_reported": 6320,
-  "archived_items_inspected": 4577,
-  "autoarchive_candidates_seen": 61,
-  "manual_or_other_archive_skipped": 4516,
+  "archived_total_reported": 6259,
+  "archived_items_inspected": 4562,
+  "autoarchive_candidates_seen": 40,
+  "manual_or_other_archive_skipped": 4522,
   "missing_info_skipped": 0,
-  "restored_count": 60,
-  "failed_count": 0,
-  "failures_by_reason": {},
-  "limit_hit": null,
-  "complete_for_this_run": false,
-  "outcome": "fatal_error",
-  "fatal_error": {
-    "type": "TimeoutError",
-    "message": "The read operation timed out"
+  "restored_count": 39,
+  "failed_count": 1,
+  "failures_by_reason": {
+    "restore_limit_exceeded": 1
   },
-  "finished_at_utc": "2026-12-11T06:03:02.012092+00:00"
+  "limit_hit": "restore_limit_exceeded",
+  "complete_for_this_run": false,
+  "outcome": "quota_blocked",
+  "finished_at_utc": "2026-12-11T15:25:38.104650+00:00"
 }
