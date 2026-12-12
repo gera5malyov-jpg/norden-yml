@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-11T23:47:09.002089+00:00",
-  "finished_at": "2026-12-11T23:47:09.002113+00:00",
+  "started_at": "2026-12-12T22:31:31.143594+00:00",
+  "finished_at": "2026-12-12T22:31:31.143614+00:00",
   "status": "error",
   "dry_run": false,
   "feed_url": "https://afinalux.ru/index.php?route=feed/yandex_yml",
   "brand_expected": "Afina Garden",
-  "error": "Cannot download Afina Garden feed after retries: HTTPConnectionPool(host='afinalux.ru', port=80): Max retries exceeded with url: /index.php?route=feed/yandex_yml (Caused by ConnectTimeoutError(<HTTPConnection(host='afinalux.ru', port=80) at 0x7fc99986a1b0>, 'Connection to afinalux.ru timed out. (connect timeout=10)'))"
+  "error": "Cannot download Afina Garden feed after retries: HTTPConnectionPool(host='afinalux.ru', port=80): Max retries exceeded with url: /index.php?route=feed/yandex_yml (Caused by ConnectTimeoutError(<HTTPConnection(host='afinalux.ru', port=80) at 0x76557286e060>, 'Connection to afinalux.ru timed out. (connect timeout=10)'))"
 }
