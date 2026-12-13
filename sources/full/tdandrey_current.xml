@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13T04:29:39+00:00">
+<yml_catalog date="2026-12-13T21:40:33+00:00">
   <shop>
     <name>TD Andrey</name>
     <company>TD Andrey</company>
@@ -2483,7 +2483,7 @@
 <param name="Остаток СПБ">1</param>
 <param name="Оптовая цена СПБ">7672</param>
 <param name="Розничная цена СПБ">13460</param>
-<param name="Остаток Москва">1</param>
+<param name="Остаток Москва">0</param>
 <param name="Оптовая цена Москва">7672</param>
 <param name="Розничная цена Москва">13460</param>
 <param name="Остаток Пятигорск">0</param>
@@ -2505,7 +2505,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">1</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">1</param>
+<param name="stock.msk.value">0</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">7672</param>
 <param name="price.spb.valueRetail">13460</param>
@@ -2806,80 +2806,6 @@
 <param name="price.msk.valueRetail">13410</param>
 <param name="images[0].url">https://lk.tdandrey.ru/upload/products/p2023-10-17/352caaef-c529-11e7-80c9-1062ebdf3e34_4088680c-1df1-11e8-80cb-1062ebdf3e34/1.jpg</param>
 <param name="images[0].name">1.jpg</param>
-<param name="size.width">77</param>
-<param name="size.height">97</param>
-<param name="size.lenght">77</param>
-<param name="size.weight">46</param>
-<param name="packages.count">2</param>
-<param name="packages.items[0].name">Упаковка 1</param>
-<param name="packages.items[0].width">47</param>
-<param name="packages.items[0].height">15</param>
-<param name="packages.items[0].lenght">0</param>
-<param name="packages.items[0].weight">0</param>
-<param name="packages.items[1].name">Упаковка 2</param>
-<param name="packages.items[1].width">78</param>
-<param name="packages.items[1].height">6.5</param>
-<param name="packages.items[1].lenght">0</param>
-<param name="packages.items[1].weight">0</param>
-<param name="categoryes[0][0].id">125</param>
-<param name="categoryes[0][0].parentId">0</param>
-<param name="categoryes[0][0].name">Мебель для спальни</param>
-<param name="categoryes[0][1].id">129</param>
-<param name="categoryes[0][1].parentId">125</param>
-<param name="categoryes[0][1].name">Комоды</param>
-</offer>
-<offer id="58" available="true">
-<name>Комод Катрин 7 (770*790*770)</name>
-<price>13410</price>
-<currencyId>RUR</currencyId>
-<vendor>Тэкс</vendor>
-<vendorCode>260038</vendorCode>
-<picture>https://lk.tdandrey.ru/upload/products/p2023-10-17/352caaef-c529-11e7-80c9-1062ebdf3e34_5c4354e4-7ab5-11ec-872f-00155d000a00/4.jpg</picture>
-<description>Размер: (ВхШхГ)  790х770х770 
-Цветовое решение: 
-Корпус: ЛДСП - Белый с тиснением
-Фасад: ЛДСП - Белый с тиснением
-Ручки: Пластик
-Угловой комод с открытыми полками и выдвижными ящиками.
-Разнообразная цветовая палитра.
-Выдвижные ящики установлены на роликовых направляющих.
-Максимальная нагрузка для выдвижных ящиков на дно: 8-10 кг.
-Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">1</param>
-<param name="Оптовая цена СПБ">7644</param>
-<param name="Розничная цена СПБ">13410</param>
-<param name="Остаток Москва">0</param>
-<param name="Оптовая цена Москва">7644</param>
-<param name="Розничная цена Москва">13410</param>
-<param name="Остаток Пятигорск">0</param>
-<param name="id">58</param>
-<param name="name">Комод Катрин 7 (770*790*770)</param>
-<param name="name2">белый</param>
-<param name="sku">260038</param>
-<param name="vendor.id">2</param>
-<param name="vendor.name">Тэкс</param>
-<param name="description">Размер: (ВхШхГ)  790х770х770 
-Цветовое решение: 
-Корпус: ЛДСП - Белый с тиснением
-Фасад: ЛДСП - Белый с тиснением
-Ручки: Пластик
-Угловой комод с открытыми полками и выдвижными ящиками.
-Разнообразная цветовая палитра.
-Выдвижные ящики установлены на роликовых направляющих.
-Максимальная нагрузка для выдвижных ящиков на дно: 8-10 кг.
-Товар поставляется в разобранном виде.</param>
-<param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">1</param>
-<param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">0</param>
-<param name="price.spb.name">Санкт-Петербург</param>
-<param name="price.spb.valueOpt">7644</param>
-<param name="price.spb.valueRetail">13410</param>
-<param name="price.msk.name">Москва</param>
-<param name="price.msk.valueOpt">7644</param>
-<param name="price.msk.valueRetail">13410</param>
-<param name="images[0].url">https://lk.tdandrey.ru/upload/products/p2023-10-17/352caaef-c529-11e7-80c9-1062ebdf3e34_5c4354e4-7ab5-11ec-872f-00155d000a00/4.jpg</param>
-<param name="images[0].name">4.jpg</param>
 <param name="size.width">77</param>
 <param name="size.height">97</param>
 <param name="size.lenght">77</param>
@@ -72259,69 +72185,6 @@
 <param name="categoryes[0][1].parentId">125</param>
 <param name="categoryes[0][1].name">Модульные спальни</param>
 </offer>
-<offer id="9109" available="true">
-<name>Гостиная "Милан ШК-43" (СНЯТ С ПРО-ВА)</name>
-<price>20995</price>
-<currencyId>RUR</currencyId>
-<vendor>БТС</vendor>
-<vendorCode>341706</vendorCode>
-<picture>https://lk.tdandrey.ru/upload/products/p2023-10-23/ae27b5ea-5c10-11ed-b9a5-00155da28800_c39a7d90-5c10-11ed-b9a5-00155da28800/shkaf-milan-shk-43.jpg</picture>
-<picture>https://lk.tdandrey.ru/upload/products/p2023-10-23/ae27b5ea-5c10-11ed-b9a5-00155da28800_c39a7d90-5c10-11ed-b9a5-00155da28800/shkaf-milan-shk-43-vnutri.jpg</picture>
-<description>Размер:(ШхВхГ) 902х2088х456
-Материал корпуса/фасада: ЛДСП/МДФ
-Цвет корпуса/фасада: Венге/Белый Глянец
-Штанга: Продольная
-Шкаф Милан ШК-43 оборудован двумя просторными полками, выполняющими роль стяжки, которые образуют три системы хранения: верхнюю зону для головных уборов или постельных принадлежностей и нижнюю для сезонной обуви.
-Эффектное контрастное сочетание корпуса насыщенного цвета венге и фасада белый глянец с современными эргономичными ручками, выглядит очень самодостаточно и элегантно. 
-Задняя стенка моделей выполнена из полностью облагороженного ЛДВП белого цвета.
-Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">1</param>
-<param name="Оптовая цена СПБ">11973</param>
-<param name="Розничная цена СПБ">20995</param>
-<param name="Остаток Москва">0</param>
-<param name="Оптовая цена Москва">11973</param>
-<param name="Розничная цена Москва">20995</param>
-<param name="Остаток Пятигорск">0</param>
-<param name="id">9109</param>
-<param name="name">Гостиная "Милан ШК-43" (СНЯТ С ПРО-ВА)</param>
-<param name="name2">венге/белый глянец</param>
-<param name="sku">341706</param>
-<param name="vendor.id">3</param>
-<param name="vendor.name">БТС</param>
-<param name="description">Размер:(ШхВхГ) 902х2088х456
-Материал корпуса/фасада: ЛДСП/МДФ
-Цвет корпуса/фасада: Венге/Белый Глянец
-Штанга: Продольная
-Шкаф Милан ШК-43 оборудован двумя просторными полками, выполняющими роль стяжки, которые образуют три системы хранения: верхнюю зону для головных уборов или постельных принадлежностей и нижнюю для сезонной обуви.
-Эффектное контрастное сочетание корпуса насыщенного цвета венге и фасада белый глянец с современными эргономичными ручками, выглядит очень самодостаточно и элегантно. 
-Задняя стенка моделей выполнена из полностью облагороженного ЛДВП белого цвета.
-Товар поставляется в разобранном виде.</param>
-<param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">1</param>
-<param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">0</param>
-<param name="price.spb.name">Санкт-Петербург</param>
-<param name="price.spb.valueOpt">11973</param>
-<param name="price.spb.valueRetail">20995</param>
-<param name="price.msk.name">Москва</param>
-<param name="price.msk.valueOpt">11973</param>
-<param name="price.msk.valueRetail">20995</param>
-<param name="images[0].url">https://lk.tdandrey.ru/upload/products/p2023-10-23/ae27b5ea-5c10-11ed-b9a5-00155da28800_c39a7d90-5c10-11ed-b9a5-00155da28800/shkaf-milan-shk-43.jpg</param>
-<param name="images[0].name">Шкаф-Милан-ШК-43.jpg</param>
-<param name="images[1].url">https://lk.tdandrey.ru/upload/products/p2023-10-23/ae27b5ea-5c10-11ed-b9a5-00155da28800_c39a7d90-5c10-11ed-b9a5-00155da28800/shkaf-milan-shk-43-vnutri.jpg</param>
-<param name="images[1].name">Шкаф-Милан-ШК-43-внутри.jpg</param>
-<param name="size.width">90.2</param>
-<param name="size.height">208.8</param>
-<param name="size.lenght">45.6</param>
-<param name="size.weight">65.126</param>
-<param name="packages.count">0</param>
-<param name="categoryes[0][0].id">37</param>
-<param name="categoryes[0][0].parentId">0</param>
-<param name="categoryes[0][0].name">Мебель для гостиной</param>
-<param name="categoryes[0][1].id">40</param>
-<param name="categoryes[0][1].parentId">37</param>
-<param name="categoryes[0][1].name">Модульные гостиные</param>
-</offer>
 <offer id="9112" available="true">
 <name>Корпус 4Р1</name>
 <price>2949</price>
@@ -75378,7 +75241,7 @@
 Зеркало: 1000х400
 Задняя стенка: ЛДВП
 Товар продается в разобранном виде.</description>
-<param name="Остаток СПБ">2</param>
+<param name="Остаток СПБ">1</param>
 <param name="Оптовая цена СПБ">12950</param>
 <param name="Розничная цена СПБ">22712</param>
 <param name="Остаток Москва">2</param>
@@ -75402,7 +75265,7 @@
 Задняя стенка: ЛДВП
 Товар продается в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">2</param>
+<param name="stock.spb.value">1</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">2</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -83654,7 +83517,7 @@
 Опоры стола имеют пластиковые подпятники, предохраняющие напольные покрытия от повреждения.
 Сборка стола не универсальная.
 Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">3</param>
+<param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">7784</param>
 <param name="Розничная цена СПБ">13652</param>
 <param name="Остаток Москва">0</param>
@@ -83677,7 +83540,7 @@
 Сборка стола не универсальная.
 Товар поставляется в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">3</param>
+<param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">0</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -104278,7 +104141,7 @@
 <param name="Остаток СПБ">4</param>
 <param name="Оптовая цена СПБ">5544</param>
 <param name="Розничная цена СПБ">9728</param>
-<param name="Остаток Москва">4</param>
+<param name="Остаток Москва">3</param>
 <param name="Оптовая цена Москва">5544</param>
 <param name="Розничная цена Москва">9728</param>
 <param name="Остаток Пятигорск">0</param>
@@ -104299,7 +104162,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">4</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">4</param>
+<param name="stock.msk.value">3</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">5544</param>
 <param name="price.spb.valueRetail">9728</param>
@@ -104778,7 +104641,7 @@
 Надежная фурнитура. 
 Матрас в стоимость кровати не входит.
 Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">10</param>
+<param name="Остаток СПБ">9</param>
 <param name="Оптовая цена СПБ">5208</param>
 <param name="Розничная цена СПБ">9135</param>
 <param name="Остаток Москва">2</param>
@@ -104803,7 +104666,7 @@
 Матрас в стоимость кровати не входит.
 Товар поставляется в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">10</param>
+<param name="stock.spb.value">9</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">2</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -127346,7 +127209,7 @@
 <param name="Остаток СПБ">3</param>
 <param name="Оптовая цена СПБ">6636</param>
 <param name="Розничная цена СПБ">11640</param>
-<param name="Остаток Москва">4</param>
+<param name="Остаток Москва">3</param>
 <param name="Оптовая цена Москва">6636</param>
 <param name="Розничная цена Москва">11640</param>
 <param name="Остаток Пятигорск">0</param>
@@ -127367,7 +127230,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">3</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">4</param>
+<param name="stock.msk.value">3</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">6636</param>
 <param name="price.spb.valueRetail">11640</param>
@@ -127427,7 +127290,7 @@
 <param name="Остаток СПБ">0</param>
 <param name="Оптовая цена СПБ">6636</param>
 <param name="Розничная цена СПБ">11640</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">6636</param>
 <param name="Розничная цена Москва">11640</param>
 <param name="Остаток Пятигорск">0</param>
@@ -127448,7 +127311,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">0</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">6636</param>
 <param name="price.spb.valueRetail">11640</param>
@@ -152024,71 +151887,6 @@
 <param name="categoryes[0][1].parentId">37</param>
 <param name="categoryes[0][1].name">Стенки</param>
 </offer>
-<offer id="18547" available="true">
-<name>Гостиная Оскар-5 (2500*1920*450)</name>
-<price>40264</price>
-<currencyId>RUR</currencyId>
-<vendor>Тэкс</vendor>
-<vendorCode>260179</vendorCode>
-<picture>https://lk.tdandrey.ru/upload/products/p2023-10-15/c9f7014e-c444-11e7-80c9-1062ebdf3e34_8ec4bd09-dbff-11ec-8dfa-00155d000a00/2.jpg</picture>
-<picture>https://lk.tdandrey.ru/upload/products/p2023-10-15/c9f7014e-c444-11e7-80c9-1062ebdf3e34_8ec4bd09-dbff-11ec-8dfa-00155d000a00/5.jpg</picture>
-<description>Размер: (ВхШхГ) 1920х2500х450  
-Ниша под ТВ: 750х1150х450
-Цветовое решение: 
-Корпус: ЛДСП - Белый с тиснением
-Фасад: ЛДСП - Белый с тиснением
-Тонированное стекло в витрине, наличие хромированных труб системы Joker в открытой нише.
-Удобная система хранения вещей.
-Ручки: Пластик.
-Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">0</param>
-<param name="Оптовая цена СПБ">22960</param>
-<param name="Розничная цена СПБ">40264</param>
-<param name="Остаток Москва">2</param>
-<param name="Оптовая цена Москва">22960</param>
-<param name="Розничная цена Москва">40264</param>
-<param name="Остаток Пятигорск">0</param>
-<param name="id">18547</param>
-<param name="name">Гостиная Оскар-5 (2500*1920*450)</param>
-<param name="name2">белый</param>
-<param name="sku">260179</param>
-<param name="vendor.id">2</param>
-<param name="vendor.name">Тэкс</param>
-<param name="description">Размер: (ВхШхГ) 1920х2500х450  
-Ниша под ТВ: 750х1150х450
-Цветовое решение: 
-Корпус: ЛДСП - Белый с тиснением
-Фасад: ЛДСП - Белый с тиснением
-Тонированное стекло в витрине, наличие хромированных труб системы Joker в открытой нише.
-Удобная система хранения вещей.
-Ручки: Пластик.
-Товар поставляется в разобранном виде.</param>
-<param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">0</param>
-<param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
-<param name="price.spb.name">Санкт-Петербург</param>
-<param name="price.spb.valueOpt">22960</param>
-<param name="price.spb.valueRetail">40264</param>
-<param name="price.msk.name">Москва</param>
-<param name="price.msk.valueOpt">22960</param>
-<param name="price.msk.valueRetail">40264</param>
-<param name="images[0].url">https://lk.tdandrey.ru/upload/products/p2023-10-15/c9f7014e-c444-11e7-80c9-1062ebdf3e34_8ec4bd09-dbff-11ec-8dfa-00155d000a00/2.jpg</param>
-<param name="images[0].name">2.jpg</param>
-<param name="images[1].url">https://lk.tdandrey.ru/upload/products/p2023-10-15/c9f7014e-c444-11e7-80c9-1062ebdf3e34_8ec4bd09-dbff-11ec-8dfa-00155d000a00/5.jpg</param>
-<param name="images[1].name">5.jpg</param>
-<param name="size.width">250</param>
-<param name="size.height">192</param>
-<param name="size.lenght">45</param>
-<param name="size.weight">155</param>
-<param name="packages.count">0</param>
-<param name="categoryes[0][0].id">37</param>
-<param name="categoryes[0][0].parentId">0</param>
-<param name="categoryes[0][0].name">Мебель для гостиной</param>
-<param name="categoryes[0][1].id">73</param>
-<param name="categoryes[0][1].parentId">37</param>
-<param name="categoryes[0][1].name">Стенки</param>
-</offer>
 <offer id="18578" available="true">
 <name>"Жасмин" центральная секция ЖГЦС-1 (1350*2150*450) снято с производства</name>
 <price>9793</price>
@@ -168383,7 +168181,7 @@
 <param name="Остаток СПБ">4</param>
 <param name="Оптовая цена СПБ">4501</param>
 <param name="Розничная цена СПБ">7899</param>
-<param name="Остаток Москва">3</param>
+<param name="Остаток Москва">2</param>
 <param name="Оптовая цена Москва">4501</param>
 <param name="Розничная цена Москва">7899</param>
 <param name="Остаток Пятигорск">0</param>
@@ -168402,7 +168200,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">4</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">3</param>
+<param name="stock.msk.value">2</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">4501</param>
 <param name="price.spb.valueRetail">7899</param>
@@ -223506,7 +223304,7 @@
 <param name="Остаток СПБ">4</param>
 <param name="Оптовая цена СПБ">12236</param>
 <param name="Розничная цена СПБ">21460</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">12236</param>
 <param name="Розничная цена Москва">21460</param>
 <param name="Остаток Пятигорск">0</param>
@@ -223527,7 +223325,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">4</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">12236</param>
 <param name="price.spb.valueRetail">21460</param>
@@ -227661,7 +227459,7 @@
 Шкаф мы можем разместить как в прихожей, так и в спальне.
 Ручки: Пластик.
 Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">3</param>
+<param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">6853</param>
 <param name="Розничная цена СПБ">12024</param>
 <param name="Остаток Москва">3</param>
@@ -227683,7 +227481,7 @@
 Ручки: Пластик.
 Товар поставляется в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">3</param>
+<param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">3</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -250816,7 +250614,7 @@
 <param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">19838</param>
 <param name="Розничная цена СПБ">34786</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">19838</param>
 <param name="Розничная цена Москва">34786</param>
 <param name="Остаток Пятигорск">0</param>
@@ -250837,7 +250635,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">19838</param>
 <param name="price.spb.valueRetail">34786</param>
@@ -265201,7 +264999,7 @@
 <param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">5810</param>
 <param name="Розничная цена СПБ">10195</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">5810</param>
 <param name="Розничная цена Москва">10195</param>
 <param name="Остаток Пятигорск">0</param>
@@ -265229,7 +265027,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">5810</param>
 <param name="price.spb.valueRetail">10195</param>
@@ -265711,7 +265509,7 @@
 Корпус: ЛДСП - Дуб Сонома
 Фасад: ЛДСП - Белый
 Товар поставляется  в разобранном виде.</description>
-<param name="Остаток СПБ">4</param>
+<param name="Остаток СПБ">3</param>
 <param name="Оптовая цена СПБ">3962</param>
 <param name="Розничная цена СПБ">6956</param>
 <param name="Остаток Москва">1</param>
@@ -265729,7 +265527,7 @@
 Фасад: ЛДСП - Белый
 Товар поставляется  в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">4</param>
+<param name="stock.spb.value">3</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -277201,7 +276999,7 @@
 <param name="Остаток СПБ">3</param>
 <param name="Оптовая цена СПБ">7021</param>
 <param name="Розничная цена СПБ">12316</param>
-<param name="Остаток Москва">10</param>
+<param name="Остаток Москва">9</param>
 <param name="Оптовая цена Москва">7021</param>
 <param name="Розничная цена Москва">12316</param>
 <param name="Остаток Пятигорск">0</param>
@@ -277222,7 +277020,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">3</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">10</param>
+<param name="stock.msk.value">9</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">7021</param>
 <param name="price.spb.valueRetail">12316</param>
@@ -277464,7 +277262,7 @@
 <param name="Остаток СПБ">5</param>
 <param name="Оптовая цена СПБ">6174</param>
 <param name="Розничная цена СПБ">10830</param>
-<param name="Остаток Москва">6</param>
+<param name="Остаток Москва">5</param>
 <param name="Оптовая цена Москва">6174</param>
 <param name="Розничная цена Москва">10830</param>
 <param name="Остаток Пятигорск">0</param>
@@ -277485,7 +277283,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">5</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">6</param>
+<param name="stock.msk.value">5</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">6174</param>
 <param name="price.spb.valueRetail">10830</param>
@@ -278703,7 +278501,7 @@
 Опоры: Пластик 20мм
 Задняя стенка: ЛДВП
 Товар продается в разобранном виде.</description>
-<param name="Остаток СПБ">4</param>
+<param name="Остаток СПБ">3</param>
 <param name="Оптовая цена СПБ">6937</param>
 <param name="Розничная цена СПБ">12166</param>
 <param name="Остаток Москва">6</param>
@@ -278727,7 +278525,7 @@
 Задняя стенка: ЛДВП
 Товар продается в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">4</param>
+<param name="stock.spb.value">3</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">6</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -288037,7 +287835,7 @@
 <param name="Остаток СПБ">5</param>
 <param name="Оптовая цена СПБ">8393</param>
 <param name="Розничная цена СПБ">14721</param>
-<param name="Остаток Москва">1</param>
+<param name="Остаток Москва">0</param>
 <param name="Оптовая цена Москва">8393</param>
 <param name="Розничная цена Москва">14721</param>
 <param name="Остаток Пятигорск">0</param>
@@ -288058,7 +287856,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">5</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">1</param>
+<param name="stock.msk.value">0</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">8393</param>
 <param name="price.spb.valueRetail">14721</param>
@@ -288732,7 +288530,7 @@
 <param name="Остаток СПБ">3</param>
 <param name="Оптовая цена СПБ">8197</param>
 <param name="Розничная цена СПБ">14379</param>
-<param name="Остаток Москва">7</param>
+<param name="Остаток Москва">6</param>
 <param name="Оптовая цена Москва">8197</param>
 <param name="Розничная цена Москва">14379</param>
 <param name="Остаток Пятигорск">0</param>
@@ -288750,7 +288548,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">3</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">7</param>
+<param name="stock.msk.value">6</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">8197</param>
 <param name="price.spb.valueRetail">14379</param>
@@ -309114,7 +308912,7 @@
 <param name="Остаток СПБ">0</param>
 <param name="Оптовая цена СПБ">9653</param>
 <param name="Розничная цена СПБ">16934</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">9653</param>
 <param name="Розничная цена Москва">16934</param>
 <param name="Остаток Пятигорск">0</param>
@@ -309128,7 +308926,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">0</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">9653</param>
 <param name="price.spb.valueRetail">16934</param>
@@ -314231,7 +314029,7 @@
 <param name="Остаток СПБ">0</param>
 <param name="Оптовая цена СПБ">23030</param>
 <param name="Розничная цена СПБ">40389</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">23030</param>
 <param name="Розничная цена Москва">40389</param>
 <param name="Остаток Пятигорск">0</param>
@@ -314248,7 +314046,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">0</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">23030</param>
 <param name="price.spb.valueRetail">40389</param>
@@ -324351,7 +324149,7 @@
 Ручка: С-6 
 
 Товар поставляется в разобранном виде.</description>
-<param name="Остаток СПБ">3</param>
+<param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">14266</param>
 <param name="Розничная цена СПБ">25017</param>
 <param name="Остаток Москва">0</param>
@@ -324376,7 +324174,7 @@
 
 Товар поставляется в разобранном виде.</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">3</param>
+<param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">0</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -338066,7 +337864,7 @@
 <param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">4984</param>
 <param name="Розничная цена СПБ">8742</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">4984</param>
 <param name="Розничная цена Москва">8742</param>
 <param name="Остаток Пятигорск">0</param>
@@ -338083,7 +337881,7 @@
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">4984</param>
 <param name="price.spb.valueRetail">8742</param>
@@ -341130,7 +340928,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">3</param>
 <param name="Оптовая цена СПБ">9114</param>
 <param name="Розничная цена СПБ">15982</param>
-<param name="Остаток Москва">8</param>
+<param name="Остаток Москва">7</param>
 <param name="Оптовая цена Москва">9114</param>
 <param name="Розничная цена Москва">15982</param>
 <param name="Остаток Пятигорск">0</param>
@@ -341162,7 +340960,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">3</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">8</param>
+<param name="stock.msk.value">7</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">9114</param>
 <param name="price.spb.valueRetail">15982</param>
@@ -341218,7 +341016,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">5</param>
 <param name="Оптовая цена СПБ">9114</param>
 <param name="Розничная цена СПБ">15982</param>
-<param name="Остаток Москва">10</param>
+<param name="Остаток Москва">9</param>
 <param name="Оптовая цена Москва">9114</param>
 <param name="Розничная цена Москва">15982</param>
 <param name="Остаток Пятигорск">0</param>
@@ -341250,7 +341048,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">5</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">10</param>
+<param name="stock.msk.value">9</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">9114</param>
 <param name="price.spb.valueRetail">15982</param>
@@ -341481,7 +341279,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">2</param>
 <param name="Оптовая цена СПБ">10290</param>
 <param name="Розничная цена СПБ">18044</param>
-<param name="Остаток Москва">2</param>
+<param name="Остаток Москва">1</param>
 <param name="Оптовая цена Москва">10290</param>
 <param name="Розничная цена Москва">18044</param>
 <param name="Остаток Пятигорск">0</param>
@@ -341505,7 +341303,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">2</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">2</param>
+<param name="stock.msk.value">1</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">10290</param>
 <param name="price.spb.valueRetail">18044</param>
@@ -341835,7 +341633,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">4</param>
 <param name="Оптовая цена СПБ">10668</param>
 <param name="Розничная цена СПБ">18712</param>
-<param name="Остаток Москва">4</param>
+<param name="Остаток Москва">3</param>
 <param name="Оптовая цена Москва">10668</param>
 <param name="Розничная цена Москва">18712</param>
 <param name="Остаток Пятигорск">0</param>
@@ -341860,7 +341658,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">4</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">4</param>
+<param name="stock.msk.value">3</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">10668</param>
 <param name="price.spb.valueRetail">18712</param>
@@ -346809,10 +346607,10 @@ Cушилка для посуды в верхний шкаф с наружным
 Сборка стола не универсальная.
 Товар поставляется в разобранном виде.
 Вес 70,3 кг</description>
-<param name="Остаток СПБ">53</param>
+<param name="Остаток СПБ">51</param>
 <param name="Оптовая цена СПБ">6860</param>
 <param name="Розничная цена СПБ">12032</param>
-<param name="Остаток Москва">13</param>
+<param name="Остаток Москва">9</param>
 <param name="Оптовая цена Москва">6860</param>
 <param name="Розничная цена Москва">12032</param>
 <param name="Остаток Пятигорск">0</param>
@@ -346834,9 +346632,9 @@ Cушилка для посуды в верхний шкаф с наружным
 Товар поставляется в разобранном виде.
 Вес 70,3 кг</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">53</param>
+<param name="stock.spb.value">51</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">13</param>
+<param name="stock.msk.value">9</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">6860</param>
 <param name="price.spb.valueRetail">12032</param>
@@ -346905,7 +346703,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">0</param>
 <param name="Оптовая цена СПБ">7280</param>
 <param name="Розничная цена СПБ">12767</param>
-<param name="Остаток Москва">25</param>
+<param name="Остаток Москва">24</param>
 <param name="Оптовая цена Москва">7280</param>
 <param name="Розничная цена Москва">12767</param>
 <param name="Остаток Пятигорск">0</param>
@@ -346929,7 +346727,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">0</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">25</param>
+<param name="stock.msk.value">24</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">7280</param>
 <param name="price.spb.valueRetail">12767</param>
@@ -347088,7 +346886,7 @@ Cушилка для посуды в верхний шкаф с наружным
 Сборка стола не универсальная.
 Товар поставляется в разобранном виде.
 Вес 67,0 кг</description>
-<param name="Остаток СПБ">18</param>
+<param name="Остаток СПБ">17</param>
 <param name="Оптовая цена СПБ">6608</param>
 <param name="Розничная цена СПБ">11590</param>
 <param name="Остаток Москва">0</param>
@@ -347113,7 +346911,7 @@ Cушилка для посуды в верхний шкаф с наружным
 Товар поставляется в разобранном виде.
 Вес 67,0 кг</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">18</param>
+<param name="stock.spb.value">17</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">0</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -347769,7 +347567,7 @@ Cушилка для посуды в верхний шкаф с наружным
 Словно воздушная, мебель коллекции Хелен выполнена в скандинавском стиле и, воплощая простоту и экологичность, выглядит изящно. Она органично впишется в светлые интерьеры комнаты, создавая особый уют и теплую атмосферу своими ровными и спокойными линиями без лишнего декора. Ее гармоничную поверхность не нарушают даже ручки, интегрированные внутри.
 При создании мебели Хелен были использованы исключительно высококачественные материалы и фурнитура, безопасные для вашего здоровья и гарантирующие долговечность службы с сохранением внешнего вида.
 Вес 97,8 кг</description>
-<param name="Остаток СПБ">31</param>
+<param name="Остаток СПБ">29</param>
 <param name="Оптовая цена СПБ">9030</param>
 <param name="Розничная цена СПБ">15840</param>
 <param name="Остаток Москва">0</param>
@@ -347790,7 +347588,7 @@ Cушилка для посуды в верхний шкаф с наружным
 При создании мебели Хелен были использованы исключительно высококачественные материалы и фурнитура, безопасные для вашего здоровья и гарантирующие долговечность службы с сохранением внешнего вида.
 Вес 97,8 кг</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">31</param>
+<param name="stock.spb.value">29</param>
 <param name="stock.msk.name">Москва</param>
 <param name="stock.msk.value">0</param>
 <param name="price.spb.name">Санкт-Петербург</param>
@@ -347842,10 +347640,10 @@ Cушилка для посуды в верхний шкаф с наружным
 Словно воздушная, мебель коллекции Хелен выполнена в скандинавском стиле и, воплощая простоту и экологичность, выглядит изящно. Она органично впишется в светлые интерьеры комнаты, создавая особый уют и теплую атмосферу своими ровными и спокойными линиями без лишнего декора. Ее гармоничную поверхность не нарушают даже ручки, интегрированные внутри.
 При создании мебели Хелен были использованы исключительно высококачественные материалы и фурнитура, безопасные для вашего здоровья и гарантирующие долговечность службы с сохранением внешнего вида.
 Вес 97,8 кг</description>
-<param name="Остаток СПБ">3</param>
+<param name="Остаток СПБ">0</param>
 <param name="Оптовая цена СПБ">9380</param>
 <param name="Розничная цена СПБ">16450</param>
-<param name="Остаток Москва">86</param>
+<param name="Остаток Москва">82</param>
 <param name="Оптовая цена Москва">9380</param>
 <param name="Розничная цена Москва">16450</param>
 <param name="Остаток Пятигорск">0</param>
@@ -347863,9 +347661,9 @@ Cушилка для посуды в верхний шкаф с наружным
 При создании мебели Хелен были использованы исключительно высококачественные материалы и фурнитура, безопасные для вашего здоровья и гарантирующие долговечность службы с сохранением внешнего вида.
 Вес 97,8 кг</param>
 <param name="stock.spb.name">Санкт-Петербург</param>
-<param name="stock.spb.value">3</param>
+<param name="stock.spb.value">0</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">86</param>
+<param name="stock.msk.value">82</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">9380</param>
 <param name="price.spb.valueRetail">16450</param>
@@ -347919,7 +347717,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">0</param>
 <param name="Оптовая цена СПБ">9450</param>
 <param name="Розничная цена СПБ">16575</param>
-<param name="Остаток Москва">86</param>
+<param name="Остаток Москва">76</param>
 <param name="Оптовая цена Москва">9450</param>
 <param name="Розничная цена Москва">16575</param>
 <param name="Остаток Пятигорск">0</param>
@@ -347940,7 +347738,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">0</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">86</param>
+<param name="stock.msk.value">76</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">9450</param>
 <param name="price.spb.valueRetail">16575</param>
@@ -348330,7 +348128,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток Пятигорск">0</param>
 <param name="id">129922</param>
 <param name="name">ЛИБЕРТИ ГС 01 Гостиная (2800х2100х400)</param>
-<param name="name2">Фасад МДФ БЕЛЫЙ ГЛЯНЕЦ/Корпус ДУБ СОНОМА</param>
+<param name="name2">Фасад МДФ БЕЛЫЙ ГЛЯНЕЦ/Корпус ДУБ СОНОМА (СНЯТ С ПРО-ВА)</param>
 <param name="sku">408159</param>
 <param name="vendor.id">1</param>
 <param name="vendor.name">Стендмебель</param>
@@ -350089,7 +349887,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">34</param>
 <param name="Оптовая цена СПБ">7770</param>
 <param name="Розничная цена СПБ">13627</param>
-<param name="Остаток Москва">39</param>
+<param name="Остаток Москва">38</param>
 <param name="Оптовая цена Москва">7770</param>
 <param name="Розничная цена Москва">13627</param>
 <param name="Остаток Пятигорск">0</param>
@@ -350115,7 +349913,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">34</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">39</param>
+<param name="stock.msk.value">38</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">7770</param>
 <param name="price.spb.valueRetail">13627</param>
@@ -355218,7 +355016,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="Остаток СПБ">15</param>
 <param name="Оптовая цена СПБ">7210</param>
 <param name="Розничная цена СПБ">12650</param>
-<param name="Остаток Москва">32</param>
+<param name="Остаток Москва">31</param>
 <param name="Оптовая цена Москва">7210</param>
 <param name="Розничная цена Москва">12650</param>
 <param name="Остаток Пятигорск">0</param>
@@ -355244,7 +355042,7 @@ Cушилка для посуды в верхний шкаф с наружным
 <param name="stock.spb.name">Санкт-Петербург</param>
 <param name="stock.spb.value">15</param>
 <param name="stock.msk.name">Москва</param>
-<param name="stock.msk.value">32</param>
+<param name="stock.msk.value">31</param>
 <param name="price.spb.name">Санкт-Петербург</param>
 <param name="price.spb.valueOpt">7210</param>
 <param name="price.spb.valueRetail">12650</param>
