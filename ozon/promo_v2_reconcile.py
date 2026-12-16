@@ -28,7 +28,7 @@ HUNDRED = Decimal("100")
 def requested_full_reconcile():
     try:
         event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
-        return (event.get("head_commit") or {}).get("message") == "Ozon detach pricing strategies and reconcile promotions 2026-12-16"
+        return (event.get("head_commit") or {}).get("message") == "Ozon restore seven original floors and reconcile 2026-12-16"
     except (OSError, KeyError, ValueError):
         return False
 
@@ -196,6 +196,48 @@ def detach_all_strategies(before, report):
     return after
 
 
+def restore_original_floors(before, report):
+    expected = {1327126295: ("SAMS-532411", "15946"), 1377613647: ("SAMS-700931", "14136"),
+                1380843478: ("SAMS-532011", "16191"), 1381946877: ("SAMS-641256", "13281"),
+                1393881406: ("SAMS-641245", "12451"), 1483291100: ("AF-31380921", "51896"),
+                1791564900: ("AF-31647085", "75926")}
+    report["floor_restoration"] = []
+    for pid, (offer, floor_text) in expected.items():
+        row = before.get(pid)
+        if not row or row.get("offer_id") != offer:
+            raise RuntimeError(f"Original product missing or mismatch {pid}")
+        p = row.get("price") or {}
+        floor = num(floor_text)
+        if num(p.get("min_price")) >= floor:
+            continue
+        # Restore only the seller's original minimum, never lower any price.
+        # Try a minimum-only update first. Preserve existing base and struck price.
+        try:
+            result = api("/v1/product/import/prices", {"prices":[{"offer_id":offer,"min_price":floor_text,"currency_code":"RUB"}]})
+            rr = (result.get("result") or [{}])[0]
+        except RuntimeError as exc:
+            rr = {"errors":[str(exc)]}
+        if not rr.get("updated") or rr.get("errors"):
+            # Known working API shape, only if current base is already safe.
+            base = num(p.get("price"))
+            old = num(p.get("old_price"))
+            if base < floor or old <= base:
+                raise RuntimeError(f"Cannot restore minimum without changing base/struck price: {offer}, {rr}")
+            result = api("/v1/product/import/prices", {"prices":[{"offer_id":offer,"min_price":floor_text,"price":str(base),"old_price":str(old),"currency_code":"RUB","auto_action_enabled":"UNKNOWN"}]})
+            rr = (result.get("result") or [{}])[0]
+        if not rr.get("updated") or rr.get("errors"):
+            raise RuntimeError(f"Restore rejected for {offer}: {rr}")
+        report["floor_restoration"].append({"offer_id":offer,"minimum":floor_text})
+        print("FLOOR_RESTORED",offer,floor_text,flush=True)
+    time.sleep(4)
+    after = load_prices()
+    for pid, (offer, floor_text) in expected.items():
+        if num((after.get(pid, {}).get("price") or {}).get("min_price")) < num(floor_text):
+            raise RuntimeError(f"Original floor not confirmed: {offer}")
+    print("FLOOR_RESTORE_VERIFIED",len(expected),flush=True)
+    return after
+
+
 def main():
     report = {
         "mode": "DRY_RUN" if DRY_RUN else "WRITE",
@@ -225,6 +267,7 @@ def main():
         report["prices_loaded"] = len(price_by_pid)
         if FULL_RECONCILE:
             price_by_pid = detach_all_strategies(price_by_pid, report)
+            price_by_pid = restore_original_floors(price_by_pid, report)
         actions = api("/v1/actions", method="GET").get("result") or []
         participant_rows, current_ap, violations = active_prices_and_bad(actions, price_by_pid)
         initial_memberships = {(int(aid), int(row.get("id") or 0))
@@ -340,6 +383,9 @@ def main():
             refreshed = load_prices()
             final_rows, _, final_bad = active_prices_and_bad(actions, refreshed)
             report["below_min_after"] = len(final_bad)
+            report["minimum_prices_lowered_after_promos"] = [{"product_id": pid, "offer_id": row.get("offer_id"), "before": str(num((row.get("price") or {}).get("min_price"))), "after": str(num((refreshed.get(pid, {}).get("price") or {}).get("min_price")))} for pid, row in price_by_pid.items() if num((row.get("price") or {}).get("min_price")) > 0 and num((refreshed.get(pid, {}).get("price") or {}).get("min_price")) < num((row.get("price") or {}).get("min_price"))]
+            if report["minimum_prices_lowered_after_promos"]:
+                raise RuntimeError("Ozon lowered protected minimum after promo changes")
             report["remaining_below_min_sample"] = [
                 {"action_id": aid, "product_id": pid, "promo": str(num(row.get("action_price"))), "minimum": str(floor)}
                 for aid, pid, floor, row in final_bad[:40]
