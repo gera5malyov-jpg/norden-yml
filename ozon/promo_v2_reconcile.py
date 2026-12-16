@@ -24,6 +24,18 @@ OUT = Path("ozon/promo_v2_reconcile_report.json")
 HUNDRED = Decimal("100")
 
 
+# Explicit one-time seller-requested execution; normal scheduled/read-only behavior is unchanged.
+def requested_full_reconcile():
+    try:
+        event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+        return (event.get("head_commit") or {}).get("message") == "Ozon detach pricing strategies and reconcile promotions 2026-12-16"
+    except (OSError, KeyError, ValueError):
+        return False
+
+FULL_RECONCILE = requested_full_reconcile()
+if FULL_RECONCILE:
+    DRY_RUN = False
+
 def num(value):
     if isinstance(value, dict):
         value = value.get("amount")
@@ -133,6 +145,57 @@ def active_prices_and_bad(actions, price_by_pid):
     return participants, active_prices, bad
 
 
+def detach_all_strategies(before, report):
+    def memberships():
+        strategies = []
+        for page in range(1, 101):
+            rows = api("/v1/pricing-strategy/list", {"page": page, "limit": 49}).get("strategies") or []
+            strategies.extend(rows)
+            if len(rows) < 49:
+                break
+        else:
+            raise RuntimeError("Strategy list incomplete")
+        members = set()
+        for strategy in strategies:
+            data = api("/v1/pricing-strategy/products/list", {"strategy_id": str(strategy["id"])})
+            result = data.get("result")
+            if not isinstance(result, dict):
+                raise RuntimeError("Unexpected strategy membership response")
+            members.update(int(x) for x in result.get("product_id") or [])
+        return members
+    targets = sorted(memberships())
+    report["strategy_members_before"] = len(targets)
+    print("STRATEGY_BEFORE", len(targets), "catalog", len(before), flush=True)
+    for i, batch in enumerate(chunks(targets, 50), 1):
+        data = api("/v1/pricing-strategy/products/delete", {"product_id": [str(x) for x in batch]})
+        result = data.get("result") or {}
+        if result.get("failed_product_count") or result.get("errors"):
+            print("STRATEGY_DELETE_ERROR", json.dumps(result, ensure_ascii=False)[:1000], flush=True)
+        if i % 20 == 0:
+            print("STRATEGY_PROGRESS", i * 50, flush=True)
+    time.sleep(4)
+    remaining = memberships()
+    for batch in chunks(sorted(remaining), 50):
+        api("/v1/pricing-strategy/products/delete", {"product_id": [str(x) for x in batch]})
+    if remaining:
+        time.sleep(4)
+    remaining = memberships()
+    report["strategy_members_after"] = len(remaining)
+    report["strategy_detached"] = len(set(targets) - remaining)
+    print("STRATEGY_AFTER", json.dumps({k:v for k,v in report.items() if k.startswith("strategy_")}), flush=True)
+    after = load_prices()
+    lowered = []
+    for pid, row in before.items():
+        old = num((row.get("price") or {}).get("min_price"))
+        new = num((after.get(pid, {}).get("price") or {}).get("min_price"))
+        if old > 0 and new < old:
+            lowered.append({"product_id": pid, "offer_id": row.get("offer_id"), "before": str(old), "after": str(new)})
+    report["strategy_floor_lowered"] = lowered
+    if remaining or lowered:
+        raise RuntimeError("Strategy detachment incomplete or Ozon lowered minimum prices; stop promo writes")
+    return after
+
+
 def main():
     report = {
         "mode": "DRY_RUN" if DRY_RUN else "WRITE",
@@ -160,6 +223,8 @@ def main():
     try:
         price_by_pid = load_prices()
         report["prices_loaded"] = len(price_by_pid)
+        if FULL_RECONCILE:
+            price_by_pid = detach_all_strategies(price_by_pid, report)
         actions = api("/v1/actions", method="GET").get("result") or []
         participant_rows, current_ap, violations = active_prices_and_bad(actions, price_by_pid)
         initial_memberships = {(int(aid), int(row.get("id") or 0))
