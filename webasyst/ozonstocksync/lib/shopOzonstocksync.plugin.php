@@ -5,6 +5,7 @@ class shopOzonstocksyncPlugin extends shopPlugin
     private $ui_commission_details = array();
     private $ui_missing_causes = array();
     private $ui_live_commission_updated = 0;
+    private $ui_failed_accounts = array();
     private $ui_feature_warning = '';
 
     public function getControls($params = array())
@@ -192,10 +193,20 @@ class shopOzonstocksyncPlugin extends shopPlugin
             $updated = $this->ui_live_commission_updated ? date('d.m.Y H:i', $this->ui_live_commission_updated) : 'ещё не получены';
             $html .= '<div class="ozs-legend">Комиссии: Ozon Seller API rFBS, последняя проверка: ' . $this->e($updated) . ' · эквайринг: ' . $this->formatPercent($acquiring) . '</div>'; 
             if ($this->ui_live_commission_updated && $this->ui_live_commission_updated < time()-86400) {
-                $html .= '<div class="ozs-alert ozs-alert-warning">Сохранённые комиссии старше 24 часов. Для расчёта цен плагин всё равно проверяет ставку через API, а не использует устаревшее значение.</div>';
+                $html .= '<div class="ozs-alert ozs-alert-warning">Сводка старше 24 часов. Обновите комиссии для создания новых карточек. Ставки существующих товаров проверяются через API.</div>';
             }
             $html .= '</div>';
 
+            if ($this->ui_failed_accounts) {
+                $failed = array();
+                foreach ($this->ui_failed_accounts as $index => $code) {
+                    $name = $this->getSettings('account_name' . ((int)$index === 1 ? '' : '_' . (int)$index));
+                    $failed[] = $this->e($name ?: ('Кабинет ' . (int)$index)) . ((int)$code ? ' (HTTP ' . (int)$code . ')' : '');
+                }
+                $html .= '<div class="ozs-alert ozs-alert-warning">В сводку не вошли ' . implode(', ', $failed)
+                    . '. Проверьте доступ к API этих кабинетов. Остальные кабинеты обработаны.</div>';
+            }
+            $html .= '<div class="ozs-legend">При создании карточки берём максимальную подтверждённую ставку типа в основном кабинете за последнюю проверку. Без ставки или при данных старше суток создание откладывается. Для существующих товаров запрашиваем ставку по артикулу. Эквайринг прибавляем один раз.</div>';
             if ($missing_commissions > 0) {
                 $html .= '<div class="ozs-alert ozs-alert-warning">Для ' . (int)$missing_commissions . ' типов нет подтверждённой ставки по сопоставленным артикулам в подключённых кабинетах Ozon. Количество товаров в Webasyst не равно количеству опубликованных предложений Ozon: карточки могут отсутствовать, быть под другим артикулом или API может не возвращать ставку. Расчёт цены таких товаров не использует приблизительную ставку.</div>';
             }
@@ -706,6 +717,7 @@ class shopOzonstocksyncPlugin extends shopPlugin
                     // Old snapshots must never silently be represented as current commissions.
                     if ($this->ui_live_commission_updated > 0) {
                         $this->ui_commission_map = $data['types'];
+                        $this->ui_failed_accounts = is_array($data['failed_accounts'] ?? null) ? $data['failed_accounts'] : array();
                         $this->ui_commission_details = isset($data['by_type']) && is_array($data['by_type']) ? $data['by_type'] : array();
                         $this->ui_missing_causes = isset($data['missing_types']) && is_array($data['missing_types']) ? $data['missing_types'] : array();
                     }
@@ -904,7 +916,8 @@ class shopOzonstocksyncPlugin extends shopPlugin
                         var d=out.data;
                         if(d.status==="success"){
                             clearInterval(ratePoll);ratePoll=null;btn.disabled=false;
-                            notify("Комиссии обновлены: "+(d.result&&d.result.types||0)+" типов. Обновите страницу для просмотра ставок.");
+                            var failed=Object.keys(d.result&&d.result.failed_accounts||{}).length;
+                            notify("Комиссии обновлены для "+(d.result&&d.result.types||0)+" типов. "+(failed?"Пропущено кабинетов "+failed+". ":"")+"Обновите страницу для просмотра ставок.");
                         }else if(d.status==="error"){
                             clearInterval(ratePoll);ratePoll=null;btn.disabled=false;
                             notify("Ошибка обновления: "+(d.error||"проверьте журнал плагина"));

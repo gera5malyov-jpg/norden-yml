@@ -24,9 +24,10 @@ class shopOzonstocksyncPluginSync
     private $settings;
     private $log_file = 'ozonstocksync.log';
     private $account_log_file = null;
-    private $commission_map = null;
+    private $creation_percent = null;
+    private $commission_updated_at = 0;
+    private $special_tiers = null;
     private $live_rfbs_cache = array();
-    private $live_rfbs_observed = array();
 
     public function __construct($settings)
     {
@@ -220,174 +221,65 @@ class shopOzonstocksyncPluginSync
         unset($rows, $tips);
         if (!$by_offer) throw new waException('No product types matched to offers');
 
+        $path = wa()->getDataPath('plugins/ozonstocksync/rfbs_live_rates.json', false, 'shop', true);
+        $previous = is_readable($path) ? json_decode((string)file_get_contents($path), true) : null;
+        // A previous offer is a lookup hint only. Never carry its old rate into a new snapshot.
+        $known = array();
+        foreach (($previous['by_type'] ?? array()) as $offers) {
+            foreach ($offers as $row) {
+                if (isset($row['account'], $row['offer_id'])) $known[(int)$row['account']][(string)$row['offer_id']] = true;
+            }
+        }
+        unset($previous, $offers);
         $summary = array();
         $items_by_type = array();
         $account_stats = array();
+        $failed_accounts = array();
+        $creation_percent = array();
         $total = 0;
         foreach ($accounts as $account) {
-            $cursor = '';
-            $seen_cursor = array();
-            $seen_offer = array();
+            $index = (int)$account['index'];
+            // Only merge a seller after all of its pages have succeeded.
+            try {
+                list($rates, $pages, $bad_ids) = $this->readSellerRates(
+                    $account, $by_offer, $type_diagnostics, $known[$index] ?? array()
+                );
+            } catch (waException $e) {
+                $failed_accounts[$index] = (int)$e->getCode();
+                $this->log('RFBS_ACCOUNT_SKIPPED: index=' . $index . ', reason=' . $e->getMessage());
+                continue;
+            }
+            foreach ($bad_ids as $offer) {
+                $tip = $by_offer[$offer];
+                $type_diagnostics[$tip]['exact_api_errors'] = ($type_diagnostics[$tip]['exact_api_errors'] ?? 0) + 1;
+            }
             $matched = 0;
-            $pages = 0;
-            while (true) {
-                if ($pages >= 1000) throw new waException('Commission API pagination safety limit reached');
-                $response = null;
-                for ($attempt = 1; $attempt <= 3; $attempt++) {
-                    $response = $this->sendToOzon(
-                        self::INFO_PRICES_URL,
-                        array('cursor' => $cursor, 'filter' => array('visibility' => 'ALL'), 'limit' => 1000),
-                        $account['client_id'], $account['api_key']
-                    );
-                    if ($response['ok'] || !$this->shouldRetryOzonResponse($response) || $attempt === 3) break;
-                    sleep(3);
+            foreach ($rates as $offer => $percent) {
+                $tip = $by_offer[$offer];
+                $type_diagnostics[$tip]['ozon_offer_matches']++;
+                if ($percent === null) {
+                    $type_diagnostics[$tip]['invalid_rates']++;
+                    continue;
                 }
-                if (!$response || !$response['ok']) {
-                    throw new waException('Ozon commission API failed: account ' . $account['index']
-                        . ' HTTP ' . ($response ? (int)$response['code'] : 0));
+                $rate = $percent / 100;
+                if (!isset($summary[$tip])) {
+                    $summary[$tip] = array('min'=>$rate, 'max'=>$rate, 'count'=>0, 'rates'=>array());
                 }
-                $decoded = json_decode((string)$response['body'], true);
-                if (!is_array($decoded) || !isset($decoded['items']) || !is_array($decoded['items'])) {
-                    throw new waException('Ozon commission API response invalid: account ' . $account['index']);
+                $summary[$tip]['min'] = min($summary[$tip]['min'], $rate);
+                $summary[$tip]['max'] = max($summary[$tip]['max'], $rate);
+                $summary[$tip]['count']++;
+                $pct = $this->formatRateKey($percent);
+                $summary[$tip]['rates'][$pct] = ($summary[$tip]['rates'][$pct] ?? 0) + 1;
+                $items_by_type[$tip][] = array('offer_id'=>(string)$offer, 'account'=>$index, 'percent'=>$percent);
+                if ($index === self::CREATE_PRIMARY_ACCOUNT_INDEX) {
+                    // New cards have no individual rate yet. Protect the markup when a type has multiple rates.
+                    $creation_percent[$tip] = max($creation_percent[$tip] ?? 0, $percent);
                 }
-                $pages++;
-                foreach ($decoded['items'] as $item) {
-                    if (!is_array($item)) continue;
-                    $offer = isset($item['offer_id']) ? trim((string)$item['offer_id']) : '';
-                    if ($offer === '' || isset($seen_offer[$offer])) continue;
-                    $seen_offer[$offer] = true;
-                    if (!isset($by_offer[$offer]) || $by_offer[$offer] === false) continue;
-                    $tip = $by_offer[$offer];
-                    $type_diagnostics[$tip]['ozon_offer_matches']++;
-                    $fees = isset($item['commissions']) && is_array($item['commissions']) ? $item['commissions'] : array();
-                    $value = isset($fees['sales_percent_rfbs']) ? $fees['sales_percent_rfbs'] : null;
-                    if (!is_numeric($value) || (float)$value <= 0 || (float)$value >= 95) {
-                        $type_diagnostics[$tip]['invalid_rates']++;
-                        continue;
-                    }
-                    $rate = (float)$value / 100;
-                    if (!isset($summary[$tip])) {
-                        $summary[$tip] = array('min' => $rate, 'max' => $rate, 'count' => 0);
-                    }
-                    $summary[$tip]['min'] = min($summary[$tip]['min'], $rate);
-                    $summary[$tip]['max'] = max($summary[$tip]['max'], $rate);
-                    $summary[$tip]['count']++;
-                    // A product type can have several legitimate, exact Ozon commissions.
-                    // Preserve each rate separately instead of showing a misleading min-max.
-                    $pct_key = $this->formatRateKey($rate * 100);
-                    if (!isset($summary[$tip]['rates'])) $summary[$tip]['rates'] = array();
-                    if (!isset($summary[$tip]['rates'][$pct_key])) $summary[$tip]['rates'][$pct_key] = 0;
-                    $summary[$tip]['rates'][$pct_key]++;
-                    $items_by_type[$tip][] = array(
-                        'offer_id' => $offer,
-                        'account' => (int)$account['index'],
-                        'percent' => (float)$pct_key
-                    );
-                    $matched++;
-                }
-                $next = isset($decoded['cursor']) ? trim((string)$decoded['cursor']) : '';
-                if ($next === '') break;
-                if ($next === $cursor || isset($seen_cursor[$next])) {
-                    throw new waException('Ozon commission pagination repeated a cursor');
-                }
-                $seen_cursor[$next] = true;
-                $cursor = $next;
+                $matched++;
             }
-            $account_stats[] = array('index' => (int)$account['index'], 'matched' => $matched, 'pages' => $pages);
+            $account_stats[] = array('index'=>$index, 'matched'=>$matched, 'pages'=>$pages);
             $total += $matched;
-            $this->log('RFBS_INDEPENDENT_ACCOUNT: index=' . $account['index'] . ', pages=' . $pages . ', valid=' . $matched);
-        }
-        // Some existing Ozon offers are discoverable via offer_id while absent from
-        // the unfiltered /v5/product/info/prices cursor pages. Resolve any whole
-        // Webasyst type still missing from the snapshot by an exact, read-only lookup.
-        $missing_keys = array();
-        foreach ($type_diagnostics as $tip => $type_status) {
-            // Limit optional second-pass calls per run to avoid overloading seller API.
-            if (!isset($summary[$tip]) && $type_status['webasyst_skus'] <= 100) $missing_keys[$tip] = true;
-        }
-        if ($missing_keys) {
-            $target_offers = array();
-            foreach ($by_offer as $offer => $tip) {
-                if ($tip !== false && isset($missing_keys[$tip])) $target_offers[$offer] = $offer;
-            }
-            $this->log('RFBS_EXACT_FALLBACK_START: types=' . count($missing_keys) . ', offers=' . count($target_offers));
-            foreach ($accounts as $account_pos => $account) {
-                $extra = 0;
-                foreach (array_chunk(array_values($target_offers), 20) as $batch) {
-                    $response = null;
-                    for ($attempt = 1; $attempt <= 3; $attempt++) {
-                        $response = $this->sendToOzon(
-                            self::INFO_PRICES_URL,
-                            array('cursor' => '', 'filter' => array('offer_id' => $batch, 'visibility' => 'ALL'), 'limit' => 1000),
-                            $account['client_id'], $account['api_key']
-                        );
-                        if ($response['ok'] || !$this->shouldRetryOzonResponse($response) || $attempt === 3) break;
-                        sleep(3);
-                    }
-                    $items = array();
-                    if ($response && $response['ok']) {
-                        $decoded = json_decode((string)$response['body'], true);
-                        if (!is_array($decoded) || !isset($decoded['items']) || !is_array($decoded['items'])) {
-                            throw new waException('Ozon exact rFBS response invalid: account ' . $account['index']);
-                        }
-                        $items = $decoded['items'];
-                    } elseif ($response && (int)$response['code'] === 400) {
-                        // Some offer IDs make a batch invalid. Test individually rather than
-                        // aborting the refresh or silently assigning a guessed commission.
-                        foreach ($batch as $single_offer) {
-                            $single = $this->sendToOzon(
-                                self::INFO_PRICES_URL,
-                                array('cursor' => '', 'filter' => array('offer_id' => array((string)$single_offer), 'visibility' => 'ALL'), 'limit' => 100),
-                                $account['client_id'], $account['api_key']
-                            );
-                            if (!$single['ok']) {
-                                $tip = isset($by_offer[$single_offer]) ? $by_offer[$single_offer] : '';
-                                if (is_string($tip) && isset($type_diagnostics[$tip])) {
-                                    $type_diagnostics[$tip]['exact_api_errors'] =
-                                        (int)(isset($type_diagnostics[$tip]['exact_api_errors']) ? $type_diagnostics[$tip]['exact_api_errors'] : 0) + 1;
-                                }
-                                $this->log('RFBS_EXACT_SKIPPED_API: account=' . $account['index'] . ', http=' . (int)$single['code']);
-                                continue;
-                            }
-                            $decoded = json_decode((string)$single['body'], true);
-                            if (is_array($decoded) && isset($decoded['items']) && is_array($decoded['items'])) {
-                                foreach ($decoded['items'] as $item) $items[] = $item;
-                            }
-                        }
-                    } else {
-                        throw new waException('Ozon exact rFBS lookup failed: account ' . $account['index']
-                            . ', HTTP ' . ($response ? (int)$response['code'] : 0));
-                    }
-                    $requested = array_fill_keys($batch, true);
-                    foreach ($items as $item) {
-                        if (!is_array($item)) continue;
-                        $offer = isset($item['offer_id']) ? trim((string)$item['offer_id']) : '';
-                        if (!isset($requested[$offer]) || !isset($by_offer[$offer]) || $by_offer[$offer] === false) continue;
-                        $tip = $by_offer[$offer];
-                        if (!isset($missing_keys[$tip])) continue;
-                        $type_diagnostics[$tip]['ozon_offer_matches']++;
-                        $commissions = isset($item['commissions']) && is_array($item['commissions']) ? $item['commissions'] : array();
-                        $value = isset($commissions['sales_percent_rfbs']) ? $commissions['sales_percent_rfbs'] : null;
-                        if (!is_numeric($value) || (float)$value <= 0 || (float)$value >= 95) {
-                            $type_diagnostics[$tip]['invalid_rates']++;
-                            continue;
-                        }
-                        $rate = (float)$value / 100;
-                        if (!isset($summary[$tip])) $summary[$tip] = array('min'=>$rate,'max'=>$rate,'count'=>0,'rates'=>array());
-                        $summary[$tip]['min'] = min($summary[$tip]['min'], $rate);
-                        $summary[$tip]['max'] = max($summary[$tip]['max'], $rate);
-                        $summary[$tip]['count']++;
-                        $pct = $this->formatRateKey((float)$value);
-                        if (!isset($summary[$tip]['rates'][$pct])) $summary[$tip]['rates'][$pct] = 0;
-                        $summary[$tip]['rates'][$pct]++;
-                        $items_by_type[$tip][] = array('offer_id'=>$offer,'account'=>(int)$account['index'],'percent'=>(float)$pct);
-                        $total++;
-                        $extra++;
-                    }
-                }
-                if (isset($account_stats[$account_pos])) $account_stats[$account_pos]['matched'] += $extra;
-                $this->log('RFBS_EXACT_FALLBACK_ACCOUNT: index=' . $account['index'] . ', added=' . $extra);
-            }
+            $this->log('RFBS_INDEPENDENT_ACCOUNT: index=' . $index . ', pages=' . $pages . ', valid=' . $matched);
         }
         if (!$total || !$summary) throw new waException('No confirmed live rFBS commissions; old cache preserved');
         $missing_types = array();
@@ -404,10 +296,11 @@ class shopOzonstocksyncPluginSync
         $payload = json_encode(array(
             'updated_at' => time(), 'source' => 'ozon_seller_api', 'types' => $summary,
             'by_type' => $items_by_type, 'missing_types' => $missing_types,
-            'accounts' => $account_stats, 'offers' => $total
+            'accounts' => $account_stats, 'offers' => $total, 'failed_accounts' => $failed_accounts,
+            'primary_seller' => hash('sha256', trim((string)$this->get('client_id'))),
+            'creation_percent' => $creation_percent
         ), JSON_UNESCAPED_UNICODE);
         if ($payload === false) throw new waException('Cannot encode rFBS commission snapshot');
-        $path = wa()->getDataPath('plugins/ozonstocksync/rfbs_live_rates.json', false, 'shop', true);
         $tmp = $path . '.new.' . getmypid();
         if (file_put_contents($tmp, $payload, LOCK_EX) === false || !rename($tmp, $path)) {
             @unlink($tmp);
@@ -421,9 +314,95 @@ class shopOzonstocksyncPluginSync
             }
         }
         return array('updated_at' => time(), 'types' => count($summary),
-                     'offers' => $total, 'accounts' => $account_stats,
+                     'offers' => $total, 'accounts' => $account_stats, 'failed_accounts' => $failed_accounts,
                      'missing_types' => $missing_types,
                      'variable_rate_types' => $variable_types);
+    }
+
+    private function readSellerRates($account, $by_offer, $diagnostics, $known)
+    {
+        $rates = $seen_cursors = $found_types = $bad_ids = array();
+        $cursor = '';
+        $pages = 0;
+        do {
+            if (++$pages > 1000) throw new waException('Commission API pagination safety limit reached');
+            $page = $this->requestRatePage($account, $cursor);
+            foreach ($page['items'] as $item) {
+                $offer = trim((string)($item['offer_id'] ?? ''));
+                if (!isset($by_offer[$offer]) || $by_offer[$offer] === false || isset($rates[$offer])) continue;
+                $percent = $this->rfbsPercent($item);
+                $rates[$offer] = $percent;
+                if ($percent !== null) $found_types[$by_offer[$offer]] = true;
+            }
+            $cursor = trim((string)($page['cursor'] ?? ''));
+            if (isset($seen_cursors[$cursor])) throw new waException('Ozon commission pagination repeated a cursor');
+            $seen_cursors[$cursor] = true;
+        } while ($cursor !== '');
+
+        // The unfiltered Ozon cursor sometimes omits offers. Recheck previously
+        // matched IDs and small missing types by exact offer_id in this same cabinet.
+        $extra = array();
+        foreach ($by_offer as $offer => $tip) {
+            if ($tip === false || isset($rates[$offer])) continue;
+            if (isset($known[$offer]) || (!isset($found_types[$tip]) && $diagnostics[$tip]['webasyst_skus'] <= 100)) {
+                $extra[] = (string)$offer;
+            }
+        }
+        foreach (array_chunk($extra, 100) as $batch) {
+            $items = $this->exactRateItems($account, $batch, $bad_ids);
+            $requested = array_fill_keys($batch, true);
+            foreach ($items as $item) {
+                $offer = trim((string)($item['offer_id'] ?? ''));
+                if (isset($requested[$offer]) && !isset($rates[$offer])) $rates[$offer] = $this->rfbsPercent($item);
+            }
+        }
+        return array($rates, $pages, $bad_ids);
+    }
+
+    private function rfbsPercent($item)
+    {
+        $pct = $item['commissions']['sales_percent_rfbs'] ?? null;
+        return is_numeric($pct) && $pct > 0 && $pct < 95 ? (float)$pct : null;
+    }
+
+    private function requestRatePage($account, $cursor, $offers = array())
+    {
+        $filter = array('visibility'=>'ALL');
+        if ($offers) $filter['offer_id'] = $offers;
+        for ($attempt = 1; $attempt <= 3; $attempt++) {
+            $response = $this->sendToOzon(self::INFO_PRICES_URL,
+                array('cursor'=>$cursor, 'filter'=>$filter, 'limit'=>1000),
+                $account['client_id'], $account['api_key']);
+            if ($response['ok'] || !$this->shouldRetryOzonResponse($response) || $attempt === 3) break;
+            sleep(3);
+        }
+        if (!$response['ok']) {
+            $code = (int)$response['code'];
+            throw new waException('Ozon commission API HTTP ' . $code, $code);
+        }
+        $page = json_decode((string)$response['body'], true);
+        if (!isset($page['items']) || !is_array($page['items'])) throw new waException('Invalid commission API response');
+        return $page;
+    }
+
+    private function exactRateItems($account, $batch, &$bad_ids)
+    {
+        try {
+            $page = $this->requestRatePage($account, '', $batch);
+            return $page['items'];
+        } catch (waException $e) {
+            if ((int)$e->getCode() !== 400) throw $e;
+            // A malformed ID must not suppress all other rates in this batch.
+            if (count($batch) === 1) {
+                $bad_ids[] = $batch[0];
+                return array();
+            }
+            $half = (int)(count($batch) / 2);
+            return array_merge(
+                $this->exactRateItems($account, array_slice($batch, 0, $half), $bad_ids),
+                $this->exactRateItems($account, array_slice($batch, $half), $bad_ids)
+            );
+        }
     }
 
     private function formatRateKey($value)
@@ -644,15 +623,13 @@ class shopOzonstocksyncPluginSync
             // A rate from Ozon applies to this offer and account, not every product with the same type name.
             // The ordinary rFBS rates are flat above 300 RUB. Do not use a stale table as fallback.
             // Special >500000 RUB tariff types need their price-tier rule, so fail closed for now.
-            $legacy = $this->getCommissionForTip($tip);
-            if (is_array($legacy) && isset($legacy['over_500000'])) {
+            if ($this->hasSpecialTier($tip)) {
                 $skipped_no_commission++;
                 $this->log('PRICE_SKIP_SPECIAL_RFBS_TIER: offer_id=' . $offer_id . ', tip_ozon=' . $tip);
                 continue;
             }
             $rate = (float)$live_commissions[$offer_id];
             $commissions = array($rate, $rate, $rate, $rate);
-            $this->recordLiveRfbsRate($tip, $account, $offer_id, $rate);
             $price_data = $this->calculatePrices($cost, $commissions, $tip);
             if (!$price_data) {
                 $skipped_bad_price++;
@@ -911,7 +888,7 @@ class shopOzonstocksyncPluginSync
         $tip = trim((string)$tips[$product_id]);
         $commissions = $this->getCommissionForTip($tip);
         if (!$commissions) {
-            return array('ok' => false, 'error' => 'no_commission_for_tip: ' . $tip);
+            return array('ok' => false, 'error' => 'no_fresh_primary_rfbs_for_tip: ' . $tip);
         }
         $price_data = $this->calculatePrices($cost, $commissions, $tip);
         if (!$price_data) {
@@ -1706,9 +1683,8 @@ class shopOzonstocksyncPluginSync
                 if (!is_array($item)) continue;
                 $offer_id = isset($item['offer_id']) ? trim((string)$item['offer_id']) : '';
                 if (!isset($expected[$offer_id])) continue;
-                $commissions = isset($item['commissions']) && is_array($item['commissions']) ? $item['commissions'] : array();
-                $percent = isset($commissions['sales_percent_rfbs']) ? $commissions['sales_percent_rfbs'] : null;
-                if (!is_numeric($percent) || (float)$percent <= 0 || (float)$percent >= 95) continue;
+                $percent = $this->rfbsPercent($item);
+                if ($percent === null) continue;
                 $rate = (float)$percent / 100;
                 $this->live_rfbs_cache[$client_id . ':' . $offer_id] = $rate;
                 $result[$offer_id] = $rate;
@@ -1718,46 +1694,42 @@ class shopOzonstocksyncPluginSync
         return $result;
     }
 
-    private function recordLiveRfbsRate($tip, $account, $offer_id, $rate)
+    private function hasSpecialTier($tip)
     {
-        $key = $this->normalizeTip($tip);
-        $client_id = isset($account['client_id']) ? (string)$account['client_id'] : '';
-        if ($key === '' || $client_id === '') return;
-        $this->live_rfbs_observed[$key][$client_id . ':' . $offer_id] = $rate;
-    }
-
-    private function saveLiveCommissionSummary()
-    {
-        if (!$this->live_rfbs_observed) return;
-        $types = array();
-        foreach ($this->live_rfbs_observed as $tip => $rates) {
-            if (!$rates) continue;
-            $values = array_values($rates);
-            $types[$tip] = array(
-                'min' => min($values), 'max' => max($values), 'count' => count($values)
-            );
+        // The legacy file is only a list of exceptions, never a source of current prices.
+        if ($this->special_tiers === null) {
+            $this->special_tiers = array();
+            $file = dirname(__FILE__) . '/../config/rfbs_commissions.php';
+            if (!is_readable($file)) throw new waException('Missing Ozon special tier list');
+            $legacy = include $file;
+            foreach ($legacy as $name => $tiers) {
+                if (isset($tiers['over_500000'])) $this->special_tiers[$name] = true;
+            }
         }
-        if (!$types) return;
-        $payload = json_encode(array('updated_at' => time(), 'types' => $types), JSON_UNESCAPED_UNICODE);
-        if ($payload === false) return;
-        $path = wa()->getDataPath('plugins/ozonstocksync/rfbs_live_rates.json', false, 'shop', true);
-        $temp = $path . '.tmp.' . getmypid();
-        if (file_put_contents($temp, $payload, LOCK_EX) === false || !rename($temp, $path)) {
-            @unlink($temp);
-            $this->log('LIVE_RFBS_CACHE_WRITE_ERROR: path=shop/ozonstocksync/rfbs_live_rates.json');
-            return;
-        }
-        $this->log('LIVE_RFBS_CACHE_UPDATED: types=' . count($types));
+        return isset($this->special_tiers[$this->normalizeTip($tip)]);
     }
 
     private function getCommissionForTip($tip)
     {
-        if ($this->commission_map === null) {
-            $file = dirname(__FILE__) . '/../config/rfbs_commissions.php';
-            $this->commission_map = file_exists($file) ? include($file) : array();
+        if ($this->creation_percent === null) {
+            $this->creation_percent = array();
+            $path = wa()->getDataPath('plugins/ozonstocksync/rfbs_live_rates.json', false, 'shop', true);
+            $data = is_readable($path) ? json_decode((string)file_get_contents($path), true) : null;
+            $client = trim((string)$this->get('client_id'));
+            if ($client !== '' && ($data['source'] ?? '') === 'ozon_seller_api'
+                && ($data['primary_seller'] ?? '') === hash('sha256', $client)
+                && !isset($data['failed_accounts'][self::CREATE_PRIMARY_ACCOUNT_INDEX])
+                && is_array($data['creation_percent'] ?? null)) {
+                $this->commission_updated_at = (int)($data['updated_at'] ?? 0);
+                $this->creation_percent = $data['creation_percent'];
+            }
         }
-        $key = $this->normalizeTip($tip);
-        return isset($this->commission_map[$key]) ? $this->commission_map[$key] : null;
+        $age = time() - $this->commission_updated_at;
+        if ($age < 0 || $age > 86400 || $this->hasSpecialTier($tip)) return null;
+        $pct = $this->creation_percent[$this->normalizeTip($tip)] ?? null;
+        if (!is_numeric($pct) || $pct <= 0 || $pct >= 95) return null;
+        // Store/return only the selling commission. calculatePrices adds acquiring once.
+        return array_fill(0, 4, (float)$pct / 100);
     }
 
     private function normalizeTip($value)
