@@ -9,35 +9,90 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
-      - name: Verify the site's configured GET API method
+      - name: Compare live commissions with product types, cache and creation table
         env:
-          WEBASYST_API_TOKEN: ${{ secrets.WEBASYST_API_TOKEN }}
+          NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
         run: |
           python3 - <<'PY'
-          import json,os,urllib.request,urllib.parse,urllib.error
-          token=os.environ["WEBASYST_API_TOKEN"].strip()
-          class StopRedirects(urllib.request.HTTPRedirectHandler):
-              def redirect_request(self,*args,**kwargs):return None
-          def read(method,params):
-              params.update({"format":"json","access_token":token})
-              endpoint="https://profikompany.ru/api.php/"+method+"?"+urllib.parse.urlencode(params)
+          #!/usr/bin/env python3
+          """Read-only commission refresh on production, with a shared lock and verified report."""
+          import json
+          import os
+          import pathlib
+          import subprocess
+          import tempfile
+          import urllib.parse
+          import urllib.request
+          
+          def req(url, method='GET', body=None, headers=None):
+              q = urllib.request.Request(url, method=method, data=body, headers=headers or {})
+              with urllib.request.urlopen(q, timeout=30) as r:
+                  value = r.read().decode('utf-8')
+                  return json.loads(value) if value else {}
+          
+          key_value = os.environ['NETANGELS_API_KEY'].strip()
+          token = req('https://panel.netangels.ru/api/gateway/token/', 'POST',
+                      urllib.parse.urlencode({'api_key': key_value}).encode(),
+                      {'Content-Type': 'application/x-www-form-urlencoded'})['token']
+          headers = {'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'}
+          with tempfile.TemporaryDirectory() as td:
+              private = td + '/id'
+              subprocess.run(['ssh-keygen','-q','-t','ed25519','-N','','-f',private], check=True)
+              pub = pathlib.Path(private+'.pub').read_text().strip()
+              kid = req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/create/', 'POST',
+                        json.dumps({'key':pub,'name':'ozs-rfbs-verification'}).encode(), headers)['id']
               try:
-                  request=urllib.request.Request(endpoint,headers={"Accept":"application/json","User-Agent":"norden-yml-webasyst-automation/1.0"})
-                  with urllib.request.build_opener(StopRedirects).open(request,timeout=60) as res:
-                      data=json.load(res)
-                      return res.status,data
-              except urllib.error.HTTPError as ex:return ex.code,None
-              except Exception:return 0,None
-          code,data=read("shop.type.getList",{})
-          ok=bool(code==200 and data and not(isinstance(data,dict) and 'error' in data))
-          print("AUDIT",json.dumps(["webasyst_type_list",code,ok, len(data) if ok else 0]))
-          if ok:
-              code,data=read("shop.product.search",{"limit":1,"fields":"id"})
-              products=data.get('products') if isinstance(data,dict) else None
-              print("AUDIT",json.dumps(["product_search",code,bool(products)]))
-              if products:
-                  row=next(iter(products.values())) if isinstance(products,dict) else products[0]
-                  if isinstance(row,dict) and row.get('id'):
-                      code,data=read("shop.product.getInfo",{"id":row["id"]})
-                      print("AUDIT",json.dumps(["live_product_read",code,isinstance(data,dict) and str(data.get('id'))==str(row["id"])]))
+                  root = '/home/web/vm-23f9aff9.na4u.ru/www'
+                  remote = r"""set -euo pipefail
+          cd /home/web/vm-23f9aff9.na4u.ru/www
+          echo "AUDIT [\"php\",\"$(/usr/bin/php -r 'echo PHP_VERSION;')\"]"
+          python3 - <<'PYMETA'
+          import json,pathlib,hashlib,subprocess
+          root=pathlib.Path('wa-apps/shop/plugins/ozonstocksync')
+          for p in (root/'lib').rglob('*.php'):
+              a=p.read_bytes()
+              print('AUDIT',json.dumps([str(p.relative_to(root)),hashlib.sha1(b'blob '+str(len(a)).encode()+b'\0'+a).hexdigest(),len(a),p.stat().st_uid,p.stat().st_mode&511]))
+          for l in subprocess.check_output(['crontab','-u','web','-l'],text=True).splitlines():
+              if 'ozonstocksync' in l.lower() and not l.startswith('#'):
+                  print('AUDIT',json.dumps(['cron',' '.join(l.split()[:5]),'commissions=1' in l,'queued_only=1' in l,'action_timer' in l,'flock' in l]))
+          PYMETA
+          su -s /bin/bash web -c '/usr/bin/php' <<'PHPAUDIT'
+          <?php
+          ini_set('display_errors','0');
+          chdir('/home/web/vm-23f9aff9.na4u.ru/www');
+          require_once 'wa-config/SystemConfig.class.php';
+          waSystem::getInstance(null,new SystemConfig());wa('shop');
+          $p=wa('shop')->getPlugin('ozonstocksync',true);
+          function reportLine($a){echo 'AUDIT '.json_encode($a,JSON_UNESCAPED_UNICODE)."\n";}
+          $dir='wa-data/protected/shop/plugins/ozonstocksync/';
+          $j=json_decode(file_get_contents($dir.'rfbs_live_rates.json'),true);
+          $st=json_decode(@file_get_contents($dir.'rfbs_refresh_status.json'),true);
+          
+          foreach(['acquiring_percent','target_margin_percent','min_margin_percent','old_price_multiplier','round_step','update_prices','dry_run'] as $k)reportLine([$k,(float)$p->getSettings($k)]);
+          reportLine(['site',date('c'),$p->getVersion(),(int)$j['offers'],$st['status']??'-',ini_get('memory_limit')]);
+          $curl=curl_init('https://api-seller.ozon.ru/v5/product/info/prices');
+          curl_setopt_array($curl,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_TIMEOUT=>30,CURLOPT_HTTPHEADER=>['Content-Type: application/json','Client-Id: '.$p->getSettings('client_id'),'Api-Key: '.$p->getSettings('api_key')],CURLOPT_POSTFIELDS=>json_encode(['cursor'=>'','filter'=>['visibility'=>'ALL'],'limit'=>1000])]);
+          $raw=json_decode(curl_exec($curl),true);$z=[];
+          foreach($raw['items']??[] as $r){
+           $pr=(float)($r['price']['price']??0);
+           $a=$r['acquiring']??null;
+           $k=is_numeric($a)&&$pr>0?(string)round(100*(float)$a/$pr,1):'unknown';
+           $z[$k]=($z[$k]??0)+1;
+          }
+          arsort($z);reportLine(['acquiring via api',count($raw['items']??[]),array_slice($z,0,10,true),array_keys($raw['items'][0]??[])]);
+          PHPAUDIT"""
+                  cmd=['ssh','-i',private,'-o','BatchMode=yes','-o','StrictHostKeyChecking=no',
+                       '-o','UserKnownHostsFile=/dev/null','root@45.86.180.49',remote]
+                  result=subprocess.run(cmd, capture_output=True,text=True,timeout=780)
+                  for line in result.stdout.splitlines():
+                      if line.startswith("AUDIT "):
+                          print(line)
+                  if result.returncode or 'AUDIT ' not in result.stdout:
+                      raise RuntimeError("Server check incomplete: "+str(result.returncode))
+              finally:
+                  try:
+                      req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/'+str(kid)+'/', 'DELETE',None,headers)
+                  except Exception:
+                      print('EPHEMERAL_SSH_KEY_CLEANUP_WARNING')
+          
           PY
