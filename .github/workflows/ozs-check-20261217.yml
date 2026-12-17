@@ -9,90 +9,127 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
-      - name: Compare live commissions with product types, cache and creation table
-        env:
-          NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: webasyst/ozonstocksync
+          persist-credentials: false
+      - name: Offline regression tests
         run: |
-          python3 - <<'PY'
-          #!/usr/bin/env python3
-          """Read-only commission refresh on production, with a shared lock and verified report."""
-          import json
-          import os
-          import pathlib
-          import subprocess
-          import tempfile
-          import urllib.parse
-          import urllib.request
-          
-          def req(url, method='GET', body=None, headers=None):
-              q = urllib.request.Request(url, method=method, data=body, headers=headers or {})
-              with urllib.request.urlopen(q, timeout=30) as r:
-                  value = r.read().decode('utf-8')
-                  return json.loads(value) if value else {}
-          
-          key_value = os.environ['NETANGELS_API_KEY'].strip()
-          token = req('https://panel.netangels.ru/api/gateway/token/', 'POST',
-                      urllib.parse.urlencode({'api_key': key_value}).encode(),
-                      {'Content-Type': 'application/x-www-form-urlencoded'})['token']
-          headers = {'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'}
-          with tempfile.TemporaryDirectory() as td:
-              private = td + '/id'
-              subprocess.run(['ssh-keygen','-q','-t','ed25519','-N','','-f',private], check=True)
-              pub = pathlib.Path(private+'.pub').read_text().strip()
-              kid = req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/create/', 'POST',
-                        json.dumps({'key':pub,'name':'ozs-rfbs-verification'}).encode(), headers)['id']
-              try:
-                  root = '/home/web/vm-23f9aff9.na4u.ru/www'
-                  remote = r"""set -euo pipefail
-          cd /home/web/vm-23f9aff9.na4u.ru/www
-          echo "AUDIT [\"php\",\"$(/usr/bin/php -r 'echo PHP_VERSION;')\"]"
-          python3 - <<'PYMETA' || echo 'AUDIT ["check cron elsewhere"]'
-          import json,pathlib,hashlib,subprocess
-          root=pathlib.Path('wa-apps/shop/plugins/ozonstocksync')
-          for p in []:
-              a=p.read_bytes()
-              print('AUDIT',json.dumps([str(p.relative_to(root)),hashlib.sha1(b'blob '+str(len(a)).encode()+b'\0'+a).hexdigest(),len(a),p.stat().st_uid,p.stat().st_mode&511]))
-          for l in subprocess.run(['/usr/bin/crontab','-u','web','-l'],stdout=subprocess.PIPE,universal_newlines=True).stdout.splitlines():
-              if 'ozonstocksync' in l.lower() and not l.startswith('#'):
-                  print('AUDIT',json.dumps(['cron',' '.join(l.split()[:5]),'commissions=1' in l,'queued_only=1' in l,'action_timer' in l,'flock' in l]))
-          PYMETA
-          su -s /bin/bash web -c '/usr/bin/php' <<'PHPAUDIT'
+          mkdir -p tests
+          cat >tests/ozonstocksync_commissions.php <<'PHPT'
           <?php
-          ini_set('display_errors','0');
-          chdir('/home/web/vm-23f9aff9.na4u.ru/www');
-          require_once 'wa-config/SystemConfig.class.php';
-          waSystem::getInstance(null,new SystemConfig());wa('shop');
-          $p=wa('shop')->getPlugin('ozonstocksync',true);
-          function reportLine($a){echo 'AUDIT '.json_encode($a,JSON_UNESCAPED_UNICODE)."\n";}
-          $dir='wa-data/protected/shop/plugins/ozonstocksync/';
-          $j=json_decode(file_get_contents($dir.'rfbs_live_rates.json'),true);
-          $st=json_decode(@file_get_contents($dir.'rfbs_refresh_status.json'),true);
-          
-          foreach(['acquiring_percent','target_margin_percent','min_margin_percent','old_price_multiplier','round_step','update_prices','dry_run'] as $k)reportLine([$k,(float)$p->getSettings($k)]);
-          reportLine(['site',date('c'),$p->getVersion(),(int)$j['offers'],$st['status']??'-',ini_get('memory_limit')]);
-          $curl=curl_init('https://api-seller.ozon.ru/v5/product/info/prices');
-          curl_setopt_array($curl,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_TIMEOUT=>30,CURLOPT_HTTPHEADER=>['Content-Type: application/json','Client-Id: '.$p->getSettings('client_id'),'Api-Key: '.$p->getSettings('api_key')],CURLOPT_POSTFIELDS=>json_encode(['cursor'=>'','filter'=>['visibility'=>'ALL'],'limit'=>1000])]);
-          $raw=json_decode(curl_exec($curl),true);$z=[];
-          foreach($raw['items']??[] as $r){
-           $pr=(float)($r['price']['price']??0);
-           $a=$r['acquiring']??null;
-           $k=is_numeric($a)&&$pr>0?(string)round(100*(float)$a/$pr,1):'unknown';
-           $z[$k]=($z[$k]??0)+1;
+          // Run with php -n tests/ozonstocksync_commissions.php. Never use real credentials or cURL.
+          if (PHP_SAPI !== 'cli' || extension_loaded('curl')) throw new RuntimeException("Use PHP CLI with -n (no cURL extension)");
+          if (!function_exists('curl_init')) {
+              define('CURLOPT_POST', 1);
+              define('CURLOPT_RETURNTRANSFER', 2);
+              define('CURLOPT_HTTPHEADER', 3);
+              define('CURLOPT_POSTFIELDS', 4);
+              define('CURLOPT_CONNECTTIMEOUT', 5);
+              define('CURLOPT_TIMEOUT', 6);
+              define('CURLINFO_HTTP_CODE', 7);
+              function curl_init($url) {
+                  check($url === 'https://api-seller.ozon.ru/v5/product/info/prices', 'read-only endpoint');
+                  return (object)array('status'=>200);
+              }
+              function curl_setopt_array($ch, $opts) { $ch->opts = $opts; }
+              function curl_getinfo($ch, $key) { return $ch->status; }
+              function curl_error($ch) { return ''; }
+              function curl_close($ch) {}
+              function curl_exec($ch) {
+                  global $fail, $calls;
+                  $id = substr($ch->opts[CURLOPT_HTTPHEADER][1], strlen('Client-Id: '));
+                  $p = json_decode($ch->opts[CURLOPT_POSTFIELDS], true);
+                  $exact = $p['filter']['offer_id'] ?? array();
+                  $calls[] = array($id, $exact);
+                  if (in_array($id, $fail, true) && !empty($p['cursor'])) {
+                      $ch->status = 403;
+                      return '{}';
+                  }
+                  $items = array();
+                  $rates = array('chair'=>51, 'safe1'=>47, 'safe2'=>50, '12345'=>52);
+                  foreach ($rates as $offer=>$pct) {
+                      if ($exact ? !in_array((string)$offer, $exact, true) : ($offer === 12345 || !empty($p['cursor']))) continue;
+                      $items[] = array('offer_id'=>(string)$offer, 'acquiring'=>100,
+                          'commissions'=>array('sales_percent_rfbs'=>$id==='first' ? $pct : 60));
+                  }
+                  return json_encode(array('items'=>$items,'cursor'=>$exact || !empty($p['cursor']) ? '' : 'next'));
+              }
           }
-          arsort($z);reportLine(['acquiring via api',count($raw['items']??[]),array_slice($z,0,10,true),array_keys($raw['items'][0]??[])]);
-          PHPAUDIT"""
-                  cmd=['ssh','-i',private,'-o','BatchMode=yes','-o','StrictHostKeyChecking=no',
-                       '-o','UserKnownHostsFile=/dev/null','root@45.86.180.49',remote]
-                  result=subprocess.run(cmd, capture_output=True,text=True,timeout=780)
-                  for line in result.stdout.splitlines():
-                      if line.startswith("AUDIT "):
-                          print(line)
-                  if result.returncode or 'AUDIT ' not in result.stdout:
-                      raise RuntimeError("Server check incomplete: "+str(result.returncode))
-              finally:
-                  try:
-                      req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/'+str(kid)+'/', 'DELETE',None,headers)
-                  except Exception:
-                      print('EPHEMERAL_SSH_KEY_CLEANUP_WARNING')
+          class waException extends Exception {}
+          class waLog { public static function log($line, $file) {} }
+          class waModel {
+              public $sql;
+              public function query($sql, $args=array()) { $this->sql=$sql; return $this; }
+              public function fetchAssoc() { return array('id'=>1,'type'=>'varchar'); }
+              public function fetchAll() {
+                  if (strpos($this->sql, 'SELECT DISTINCT s.product_id')===0) {
+                      return array(array('product_id'=>1,'sku'=>'chair'),array('product_id'=>2,'sku'=>'safe1'),
+                          array('product_id'=>2,'sku'=>'safe2'),array('product_id'=>1,'sku'=>'12345'));
+                  }
+                  if (strpos($this->sql, 'SHOW COLUMNS FROM shop_product_features')===0) {
+                      return array(array('Field'=>'product_id'),array('Field'=>'feature_id'),array('Field'=>'value_varchar'));
+                  }
+                  if (strpos($this->sql, ' FROM shop_product_features WHERE ')!==false) {
+                      return array(array('product_id'=>1,'value_varchar'=>'офисное кресло'),array('product_id'=>2,'value_varchar'=>'сейф'));
+                  }
+                  throw new RuntimeException('Unexpected SQL: '.$this->sql);
+              }
+              public function getDataPath($path) { return $GLOBALS['tmp'].'/'.basename($path); }
+          }
+          function wa() { return new waModel(); }
+          function check($ok, $what) { if (!$ok) throw new RuntimeException('FAIL: '.$what); }
+          function invoke($obj, $method, ...$args) {
+              $ref = new ReflectionMethod($obj,$method);
+              if (PHP_VERSION_ID < 80100) $ref->setAccessible(true);
+              return $ref->invokeArgs($obj,$args);
+          }
+          require dirname(__DIR__).'/webasyst/ozonstocksync/lib/classes/shopOzonstocksyncPluginSync.class.php';
+          $tmp = sys_get_temp_dir().'/ozs-test-'.bin2hex(random_bytes(6));
+          mkdir($tmp,0700);
+          $path = $tmp.'/rfbs_live_rates.json';
+          register_shutdown_function(function() use ($path,$tmp) { if (is_file($path)) unlink($path); rmdir($tmp); });
+          $settings = array('client_id'=>'first','client_id_2'=>'broken','client_id_3'=>'other',
+              'api_key'=>'fake','api_key_2'=>'fake','api_key_3'=>'fake',
+              'mappings'=>'m;1;1','mappings_2'=>'m;2;2','mappings_3'=>'m;3;3',
+              'acquiring_percent'=>2,'target_margin_percent'=>21,'min_margin_percent'=>18,'round_step'=>5);
+          $sync = new shopOzonstocksyncPluginSync($settings);
+          $rates = array_fill(0,4,0.51);
+          $prices = invoke($sync,'calculatePrices',10000,$rates,'офисное кресло');
+          check($prices['price']===25745 && $prices['min_price']===25110,'51% plus 2% exactly once');
+          $zero = new shopOzonstocksyncPluginSync(array('acquiring_percent'=>0)+$settings);
+          check(invoke($zero,'calculatePrices',10000,$rates)['price']===24695,'configured zero respected');
+          check(invoke($sync,'calculatePrices',1000,$rates)['price']===3195,'low-cost markup retained');
+          echo "PASS price and minimum with acquiring\n";
+          $calls = array();
+          $fail = array('broken');
+          file_put_contents($path,json_encode(array('by_type'=>array('офисное кресло'=>array(
+              array('account'=>1,'offer_id'=>'12345','percent'=>54))))));
+          $result = $sync->refreshCommissions();
+          $cache = json_decode(file_get_contents($path),true);
+          check($result['offers']===7 && $result['types']===2,'first and third only, plus exact numeric SKU');
+          check(count($result['failed_accounts'])===1 && $result['failed_accounts'][2]===403,'failed cabinet visible');
+          check($cache['types']['офисное кресло']['count']===3,'no partial rows from broken cabinet');
+          check(invoke($sync,'getCommissionForTip','офисное кресло')===array_fill(0,4,0.52),'confirmed maximum for primary');
+          check(invoke($sync,'getCommissionForTip','сейф')===array_fill(0,4,0.50),'variable rate, no cross-seller contamination');
+          check(!invoke($sync,'getCommissionForTip','стул'),'no static fallback');
+          $live=invoke($sync,'fetchLiveRfbsRates',array('safe1','safe2'),array('name'=>'one','client_id'=>'first','api_key'=>'fake'));
+          check($live['safe1']===0.47 && $live['safe2']===0.50,'live price per offer');
+          echo "PASS separate sellers, exact recheck, per-offer and creation rates\n";
+          $other=new shopOzonstocksyncPluginSync(array('client_id'=>'swapped')+$settings);
+          check(!invoke($other,'getCommissionForTip','сейф'),'changed primary identity');
+          $old = file_get_contents($path);
+          $fail = array('first','other','broken');
+          try { $sync->refreshCommissions(); throw new RuntimeException('expected refresh failure'); }
+          catch (waException $e) { check(file_get_contents($path)===$old,'preserve snapshot if all fail'); }
+          $cache['updated_at']=time()-86401;
+          file_put_contents($path,json_encode($cache));
+          check(!invoke(new shopOzonstocksyncPluginSync($settings),'getCommissionForTip','сейф'),'stale snapshot rejected');
+          $fail=array('first','broken');
+          $other=new shopOzonstocksyncPluginSync($settings);
+          $other->refreshCommissions();
+          check(!invoke($other,'getCommissionForTip','сейф'),'secondary only must not supply primary rates');
+          echo "PASS snapshot protections\n";
           
-          PY
+          PHPT
+          php -n tests/ozonstocksync_commissions.php
