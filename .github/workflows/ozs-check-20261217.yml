@@ -1,0 +1,30 @@
+name: Ozon commission comparison
+on:
+  push:
+    branches: [audit/ozs-20261217]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare cached and current rates
+        env:
+          NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          src=pathlib.Path('scripts/run_ozs_commissions_once.py').read_text()
+          php="<?php\nini_set('display_errors','0');\nchdir('/home/web/vm-23f9aff9.na4u.ru/www');\nrequire_once 'wa-config/SystemConfig.class.php';\nwaSystem::getInstance(null,new SystemConfig());wa('shop');\n$p=wa('shop')->getPlugin('ozonstocksync',true);\nfunction reportLine($a){echo 'AUDIT '.json_encode($a,JSON_UNESCAPED_UNICODE).\"\\n\";}\n$dir='wa-data/protected/shop/plugins/ozonstocksync/';\n$j=json_decode(file_get_contents($dir.'rfbs_live_rates.json'),true);\n$st=json_decode(@file_get_contents($dir.'rfbs_refresh_status.json'),true);\nreportLine([$p->getVersion(),date('c'),date('c',$j['updated_at']??0),$st['status']??'-',$j['offers']??0,count($j['types']??[]),$j['missing_types']??[], $p->getSettings('acquiring_percent')]);\n$idx=[];\nforeach($j['by_type']??[] as $type=>$rows)foreach($rows as $r)$idx[$r['account']][(string)$r['offer_id']]=[$type,$r['percent']];\nforeach($idx as $i=>$rows){\n$s=$i==1?'':'_'.$i;\n$id=$p->getSettings('client_id'.$s);$key=$p->getSettings('api_key'.$s);\n$rates=[];$diff=[];$cnt=0;$bad=0;$errors=[];\nforeach(array_chunk(array_map('strval',array_keys($rows)),500) as $batch){\n$c=curl_init('https://api-seller.ozon.ru/v5/product/info/prices');\ncurl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_TIMEOUT=>35,CURLOPT_HTTPHEADER=>['Content-Type: application/json','Client-Id: '.$id,'Api-Key: '.$key],CURLOPT_POSTFIELDS=>json_encode(['cursor'=>'','filter'=>['offer_id'=>$batch,'visibility'=>'ALL'],'limit'=>1000])]);\n$x=json_decode(curl_exec($c),true);$http=curl_getinfo($c,CURLINFO_HTTP_CODE);curl_close($c);\nif($http!=200){$errors[]=$http;continue;}\nforeach($x['items']??[] as $r){\n$o=$r['offer_id'];if(!isset($rows[$o]))continue;\n[$t,$old]=$rows[$o];$v=$r['commissions']['sales_percent_rfbs']??null;\nif(!is_numeric($v)||$v<=0){$bad++;continue;}\n$cnt++;$k=(string)$v;$rates[$t][$k]=($rates[$t][$k]??0)+1;\nif(abs($v-$old)>0.00001){$q=$t.' '.$old.'->'.$v;$diff[$q]=($diff[$q]??0)+1;}\nunset($rows[$o]);\n}\nusleep(300000);\n}\nreportLine([$i,$cnt,count($rows),$bad,$errors,$diff,$rates]);\n}\n"
+          remote="su -s /bin/bash web -c '/usr/bin/php' <<'PHP'\n"+php+"\nPHP"
+          src=src[:src.index('        remote =')]+'        remote = '+repr(remote)+'\n'+src[src.index("        cmd="):]
+          src=src[:src.index('        data=result.stdout')] + """        for line in result.stdout.splitlines():
+                      if line.startswith('AUDIT '):print(line)
+                  if result.returncode or 'AUDIT ' not in result.stdout:raise RuntimeError('No valid result '+str(result.returncode))
+          """ + src[src.index('    finally:'):]
+          exec(compile(src,'audit','exec'))
+          PY
