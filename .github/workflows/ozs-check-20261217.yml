@@ -32,6 +32,12 @@ jobs:
           ok=bool(code==200 and data and not(isinstance(data,dict) and 'error' in data))
           print("AUDIT",json.dumps(["webasyst_type_list",code,ok, len(data) if ok else 0]))
           if ok:
-              code,data=read("shop.product.get",{"id":1216436})
-              print("AUDIT",json.dumps(["product_read",code,isinstance(data,dict) and str(data.get('id'))=='1216436']))
+              code,data=read("shop.product.search",{"limit":1,"fields":"id"})
+              products=data.get('products') if isinstance(data,dict) else None
+              print("AUDIT",json.dumps(["product_search",code,bool(products)]))
+              if products:
+                  row=next(iter(products.values())) if isinstance(products,dict) else products[0]
+                  if isinstance(row,dict) and row.get('id'):
+                      code,data=read("shop.product.get",{"id":row["id"]})
+                      print("AUDIT",json.dumps(["live_product_read",code,isinstance(data,dict) and str(data.get('id'))==str(row["id"])]))
           PY
