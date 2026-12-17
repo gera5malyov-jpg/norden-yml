@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
-      - name: Read price rules and current prices
+      - name: Calculate price-only differences for the configured Megapolis sets
         env:
           NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
         run: |
@@ -45,6 +45,7 @@ jobs:
                   root = '/home/web/vm-23f9aff9.na4u.ru/www'
                   remote = r"""set -eu
           cd /home/web/vm-23f9aff9.na4u.ru/www
+          /usr/bin/crontab -u web -l | grep 'ozonstocksyncPluginSync' | grep -v 'commissions=1' | grep -oE '/tmp/[a-zA-Z0-9._-]+\.lock' | sed -E 's#^(.+)$#AUDIT ["sync_lock","\1"]#' || true
           su -s /bin/bash web -c '/usr/bin/php' <<'PHPAUDIT'
           <?php
           ini_set('display_errors','0');
@@ -87,7 +88,85 @@ jobs:
            guard($res['ok'] && is_array($j['items']??null),'Ozon info prices '.(int)$res['code']);
            return $j;
           }
-          $j=fetchPrices(['visibility'=>'ALL']);$r=$j['items'][0];audit(['keys',array_keys($r['price']??[]),array_keys($r)]);
+          
+          function getCurrent($offers){
+           $seen=[];
+           foreach(array_chunk(array_map('strval',$offers),300) as $batch){
+            $j=fetchPrices(['visibility'=>'ALL','offer_id'=>$batch]);$expect=array_fill_keys($batch,true);
+            foreach($j['items'] as $r){
+             $o=(string)$r['offer_id'];if(!isset($expect[$o]))continue;
+             $p=$r['price']??[];
+             $seen[$o]=['price'=>$p['price']??null,'old_price'=>$p['old_price']??null,'min_price'=>$p['min_price']??null,'currency_code'=>$p['currency_code']??null,'percent'=>$r['commissions']['sales_percent_rfbs']??null];
+            }
+            usleep(220000);
+           }
+           return $seen;
+          }
+          function differences($cur,$dest){
+           $diff=[];
+           foreach(['price','min_price','old_price'] as $key){
+            if(!isset($cur[$key])||!is_numeric($cur[$key])||abs((float)$cur[$key]-(float)$dest[$key])>0.00001)$diff[]=$key;
+           }
+           return $diff;
+          }
+          function bump(&$arr,$key){$arr[$key]=($arr[$key]??0)+1;}
+          function readRows(){
+           global $ids,$m,$only,$costKey,$sync;
+           $rows=$m->query("SELECT DISTINCT s.id AS sku_id,s.product_id,s.sku,s.".$costKey." AS cost FROM shop_product_skus s INNER JOIN shop_set_products sp ON sp.product_id=s.product_id WHERE sp.set_id IN (s:sets) AND s.sku IS NOT NULL AND s.sku<>'' ".($only?" AND s.available=1 AND s.status=1":""),['sets'=>array_values($ids)])->fetchAll();
+           $pids=[];$sku=[];
+           foreach($rows as $r){$o=trim((string)$r['sku']);if($o==='')continue;
+            $pids[(int)$r['product_id']]=(int)$r['product_id'];
+            if(array_key_exists($o,$sku))$sku[$o]=false;else $sku[$o]=$r;
+           }
+           $tips=[];
+           foreach(array_chunk(array_values($pids),250) as $batch)$tips+=useMethod($sync,'loadTipOzonValues',$batch);
+           foreach($sku as $o=>$r)if($r!==false)$sku[$o]['tip']=trim((string)($tips[$r['product_id']]??''));
+           return $sku;
+          }
+          function candidate($o,$r,$v,&$reason){
+           global $sync;
+           $reason='';
+           if(!$r){$reason='duplicate_or_missing';return null;}
+           if((float)$r['cost']<=0){$reason='no_cost';return null;}
+           if($r['tip']===''){$reason='no_type';return null;}
+           if(!$v){$reason='no_offer_in_ozon';return null;}
+           if(($v['currency_code']??'')!=='RUB'){$reason='not_RUB';return null;}
+           if(!is_numeric($v['percent'])||$v['percent']<=0||$v['percent']>=95||useMethod($sync,'hasSpecialTier',$r['tip'])){$reason='no_rate';return null;}
+           $rate=(float)$v['percent']/100;
+           $calc=useMethod($sync,'calculatePrices',(float)$r['cost'],array_fill(0,4,$rate),$r['tip']);
+           if(!$calc||$calc['price']<=0||$calc['min_price']<=0||$calc['old_price']<=$calc['price']||$calc['min_price']>$calc['price']||$calc['min_price']*(1-$rate-0.02)+0.00001<(float)$r['cost']*1.18){$reason='bad_formula';return null;}
+           return ['offer_id'=>(string)$o,'price'=>(string)$calc['price'],'min_price'=>(string)$calc['min_price'],'old_price'=>(string)$calc['old_price'],'currency_code'=>'RUB'];
+          }
+          function fingerprint($v){return implode('/',[(float)$v['price'],(float)$v['min_price'],(float)$v['old_price']]);}
+          function makePlan(){
+           global $sync,$previous;
+           $sku=readRows();$live=getCurrent(array_keys($sku));$skip=[];$delta=[];$custom=[];$changes=[];$ok=0;$down=0;$up=0;$extremes=[];$rates=[];$all=[];$old=[];
+           foreach($sku as $o=>$r){
+            $v=$live[$o]??null;
+            $row=candidate($o,$r,$v,$reason);
+            if(!$row){bump($skip,$reason);continue;}
+            $all[$o]=$row;
+            $old[$o]=$v;
+            $tip=$r['tip'];$markup=useMethod($sync,'getTargetMarkupPercentForTip',$tip);
+            if($markup!=21)bump($custom,$tip.' '.$markup);
+            bump($rates,(string)$v['percent']);
+            $diff=differences($v,$row);
+            if(!$diff){$ok++;continue;}
+            $changes[$o]=$row;
+            bump($delta,implode('+',$diff));
+            if(in_array('price',$diff,true)){
+             $ratio=$v['price']>0?$row['price']/$v['price']:0;
+             if($ratio<1)$down++;else $up++;
+             if($ratio<0.7||$ratio>1.3)$extremes[]=[$tip,(float)$r['cost'],(float)$v['price'],(float)$row['price'],$v['percent']];
+            }
+           }
+           audit(['plan',count($sku),count($live),count($all),$ok,count($changes),$skip,$delta,$up,$down,$rates]);
+           audit(['custom',$custom,'extremes',count($extremes),array_slice($extremes,0,8)]);
+           audit(['coverage',count(array_intersect_key($sku,$previous)),count(array_diff_key($previous,$sku)),count(array_diff_key($all,$previous))]);
+           return [$all,$old,$changes];
+          }
+          list($all,$old,$changes)=makePlan();
+          audit(['preview_ok',count($all)]);
           PHPAUDIT"""
                   cmd=['ssh','-i',private,'-o','BatchMode=yes','-o','StrictHostKeyChecking=accept-new',
                        '-o','UserKnownHostsFile=/dev/null','root@45.86.180.49',remote]
