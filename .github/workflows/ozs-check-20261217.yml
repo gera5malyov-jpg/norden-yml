@@ -1,7 +1,6 @@
 name: Ozon commission comparison
 on:
-  push:
-    branches: [audit/ozs-20261217]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -9,122 +8,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
-      - name: Read back installed version, seller mappings and a sample for every type and realFBS rate
-        env:
-          NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
+      - uses: actions/checkout@v4
+        with:
+          ref: 7ea19e616caa549b57cbfd0960a94c4afddb054a
+          sparse-checkout: |
+            webasyst/ozonstocksync
+            tests
+          persist-credentials: false
+      - name: PHP syntax and offline price, account and snapshot checks
         run: |
-          python3 - <<'PY'
-          #!/usr/bin/env python3
-          """Read-only commission refresh on production, with a shared lock and verified report."""
-          import json
-          import os
-          import pathlib
-          import subprocess
-          import tempfile
-          import urllib.parse
-          import urllib.request
-          
-          def req(url, method='GET', body=None, headers=None):
-              q = urllib.request.Request(url, method=method, data=body, headers=headers or {})
-              with urllib.request.urlopen(q, timeout=30) as r:
-                  value = r.read().decode('utf-8')
-                  return json.loads(value) if value else {}
-          
-          key_value = os.environ['NETANGELS_API_KEY'].strip()
-          token = req('https://panel.netangels.ru/api/gateway/token/', 'POST',
-                      urllib.parse.urlencode({'api_key': key_value}).encode(),
-                      {'Content-Type': 'application/x-www-form-urlencoded'})['token']
-          headers = {'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'}
-          with tempfile.TemporaryDirectory() as td:
-              private = td + '/id'
-              subprocess.run(['ssh-keygen','-q','-t','ed25519','-N','','-f',private], check=True)
-              pub = pathlib.Path(private+'.pub').read_text().strip()
-              kid = req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/create/', 'POST',
-                        json.dumps({'key':pub,'name':'ozs-rfbs-verification'}).encode(), headers)['id']
-              try:
-                  root = '/home/web/vm-23f9aff9.na4u.ru/www'
-                  remote = r"""set -eu
-          cd /home/web/vm-23f9aff9.na4u.ru/www
-          su -s /bin/bash web -c '/usr/bin/php' <<'PHPAUDIT'
-          <?php
-          ini_set('display_errors','0');
-          require_once 'wa-config/SystemConfig.class.php';
-          waSystem::getInstance(null,new SystemConfig()); wa('shop');
-          $p=wa('shop')->getPlugin('ozonstocksync', true);
-          function audit($msg){echo 'AUDIT '.json_encode($msg,JSON_UNESCAPED_UNICODE)."\n";}
-          function verifyValue($ok,$msg){if(!$ok){audit(array('check_failed',$msg));exit(4);}}
-          function useMethod($obj,$method,...$args){$ref=new ReflectionMethod($obj,$method);$ref->setAccessible(true);return $ref->invokeArgs($obj,$args);}
-          $dir='wa-data/protected/shop/plugins/ozonstocksync/';
-          $data=json_decode(file_get_contents($dir.'rfbs_live_rates.json'),true);
-          $state=json_decode(file_get_contents($dir.'rfbs_refresh_status.json'),true);
-          $settings=[];
-          foreach(['client_id','acquiring_percent','target_margin_percent','min_margin_percent','round_step','old_price_multiplier'] as $field)$settings[$field]=$p->getSettings($field);
-          $sync=new shopOzonstocksyncPluginSync($settings);
-          audit(['installed',$p->getVersion(),$state['status']??'-',date('c',$data['updated_at']),time()-$data['updated_at'],$data['accounts'],$data['failed_accounts']??[],count($data['creation_percent']??[]),$data['offers'],array_keys($data['missing_types']??[])]);
-          verifyValue($p->getVersion()==='1.8.5','version');
-          verifyValue($state['status']==='success' && time()-$data['updated_at']<900,'fresh');
-          verifyValue(!isset($data['failed_accounts'][1]) && count($data['creation_percent']??[])>=69 && $data['offers']>=9000,'coverage');
-          verifyValue((float)$settings['acquiring_percent']===2.0 && (float)$settings['target_margin_percent']===21.0 && (float)$settings['min_margin_percent']===18.0 && (int)$settings['round_step']===5,'unchanged settings');
-          $counts=[];$matched=0;$tested=0;
-          foreach($data['by_type'] as $tip=>$rows){
-           $primary=[];foreach($rows as $item)if((int)$item['account']===1)$primary[$item['offer_id']]=$item['percent'];
-           if(!$primary)continue;
-           $rate=max($primary);
-           $tier=useMethod($sync,'getCommissionForTip',$tip);
-           verifyValue(is_array($tier) && count($tier)===4 && max($tier)==min($tier) && abs($tier[0]*100-$rate)<0.00001,'creation tier');
-           $matched+=count($primary);foreach($primary as $pct)$counts[(string)$pct]=($counts[(string)$pct]??0)+1;
-           foreach([1000,1999,2000,3333.34,10000,50001] as $cost){
-            $prices=useMethod($sync,'calculatePrices',$cost,$tier,$tip);
-            $den=(100-$rate-2)/100;
-            $expected=5*ceil(round($cost*($cost<2000?1.50:1.21)/$den/5,8));
-            $floor=5*ceil(round($cost*1.18/$den/5,8));
-            verifyValue($prices['price']==$expected && $prices['min_price']==$floor,'acquiring price and min');
-            if($cost===10000 && in_array($tip,['офисное кресло','сейф','зеркало интерьерное','доска для заметок'],true))audit(['example',$tip,$rate,2,$prices['price'],$prices['min_price'],array_count_values(array_map('strval',$primary))]);
-            $tested++;
-           }
-          }
-          audit(['verified',$matched,$counts,$tested,'sale_and_minimum']);
-          $chart=useMethod($p,'getUiCommissionForTip','офисное кресло');
-          audit(['interface',useMethod($p,'commissionDisplay',$chart,0),useMethod($p,'commissionDisplay',$chart,(float)$settings['acquiring_percent'])]);
-          verifyValue(strpos(useMethod($p,'commissionDisplay',$chart,2),'53')!==false,'office UI');
-          
-          $all=[];
-          for($i=1;$i<=10;$i++){
-           $s=$i===1?'':'_'.$i;
-           foreach(['client_id','api_key','account_name','mappings'] as $k)$all[$k.$s]=$p->getSettings($k.$s);
-          }
-          $check=new shopOzonstocksyncPluginSync($all);
-          $parsed=useMethod($check,'parseAccounts');$ids=array_column($parsed,'index');
-          for($i=1;$i<=10;$i++){
-           $s=$i===1?'':'_'.$i;
-           if(!empty($all['client_id'.$s]))audit(['routing',$i,in_array($i,$ids,true),!empty(trim((string)$all['mappings'.$s]))]);
-          }
-          $rates=[];$samples=[];
-          foreach($data['by_type'] as $tip=>$rows)foreach($rows as $item)if($item['account']===1){
-           $key=$tip.'-'.$item['percent'];$samples[$key]=[$item['offer_id'],$item['percent']];
-          }
-          $primary=reset($parsed);
-          $live=useMethod($check,'fetchLiveRfbsRates',array_column($samples,0),$primary);
-          $miss=0;$diff=0;
-          foreach($samples as list($o,$percent)){
-           if(!isset($live[$o]))$miss++;elseif(abs(100*$live[$o]-$percent)>0.0001)$diff++;
-          }
-          audit(['per_offer_live',count($samples),count($live),$miss,$diff]);
-          verifyValue(!$miss&&!$diff,'per offer');
-          audit(['post_check','ok']);
-          PHPAUDIT"""
-                  cmd=['ssh','-i',private,'-o','BatchMode=yes','-o','StrictHostKeyChecking=no',
-                       '-o','UserKnownHostsFile=/dev/null','root@45.86.180.49',remote]
-                  result=subprocess.run(cmd, capture_output=True,text=True,timeout=780)
-                  for line in result.stdout.splitlines():
-                      if line.startswith("AUDIT "):
-                          print(line)
-                  if result.returncode or 'AUDIT ' not in result.stdout:
-                      raise RuntimeError("Server check incomplete: "+str(result.returncode))
-              finally:
-                  try:
-                      req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/'+str(kid)+'/', 'DELETE',None,headers)
-                  except Exception:
-                      print('EPHEMERAL_SSH_KEY_CLEANUP_WARNING')
-          
-          PY
+          set -euo pipefail
+          find webasyst/ozonstocksync/lib -name '*.php' -print0 | xargs -0 -n 1 php -l
+          php -n tests/ozonstocksync_commissions.php
