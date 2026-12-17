@@ -38,6 +38,6 @@ jobs:
               if products:
                   row=next(iter(products.values())) if isinstance(products,dict) else products[0]
                   if isinstance(row,dict) and row.get('id'):
-                      code,data=read("shop.product.get",{"id":row["id"]})
+                      code,data=read("shop.product.getInfo",{"id":row["id"]})
                       print("AUDIT",json.dumps(["live_product_read",code,isinstance(data,dict) and str(data.get('id'))==str(row["id"])]))
           PY
