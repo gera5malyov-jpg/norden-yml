@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-17T19:22:57.867707+00:00",
+  "generated_at": "2026-12-17T23:59:37.443340+00:00",
   "public_yml": "https://price.tetchair.ru/feeds/tetchair-msk-yml.xml",
   "offers": 1186,
   "categories": 121,
@@ -13,23 +13,15 @@
   "direct_lookup_errors": 160,
   "direct_lookup_error_sample": [
     {
+      "code": "19662",
+      "error": "wholesale_not_found"
+    },
+    {
       "code": "26041",
       "error": "wholesale_not_found"
     },
     {
       "code": "19594",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "21551",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "21552",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "19662",
       "error": "wholesale_not_found"
     },
     {
@@ -41,6 +33,14 @@
       "error": "wholesale_not_found"
     },
     {
+      "code": "21551",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "21552",
+      "error": "wholesale_not_found"
+    },
+    {
       "code": "19663",
       "error": "wholesale_not_found"
     },
@@ -49,15 +49,11 @@
       "error": "wholesale_not_found"
     },
     {
-      "code": "19670",
-      "error": "wholesale_not_found"
-    },
-    {
       "code": "19668",
       "error": "wholesale_not_found"
     },
     {
-      "code": "19664",
+      "code": "19667",
       "error": "wholesale_not_found"
     },
     {
@@ -69,11 +65,19 @@
       "error": "wholesale_not_found"
     },
     {
+      "code": "19664",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "19670",
+      "error": "wholesale_not_found"
+    },
+    {
       "code": "19666",
       "error": "wholesale_not_found"
     },
     {
-      "code": "19667",
+      "code": "20220",
       "error": "wholesale_not_found"
     },
     {
@@ -81,15 +85,15 @@
       "error": "wholesale_not_found"
     },
     {
-      "code": "19800",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "20047",
+      "code": "20222",
       "error": "wholesale_not_found"
     },
     {
       "code": "20221",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "20047",
       "error": "wholesale_not_found"
     },
     {
@@ -101,11 +105,7 @@
       "error": "wholesale_not_found"
     },
     {
-      "code": "20222",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "20220",
+      "code": "19800",
       "error": "wholesale_not_found"
     },
     {
@@ -117,15 +117,19 @@
       "error": "wholesale_not_found"
     },
     {
-      "code": "20245",
-      "error": "wholesale_not_found"
-    },
-    {
       "code": "20246",
       "error": "wholesale_not_found"
     },
     {
       "code": "21372",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "20245",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "21375",
       "error": "wholesale_not_found"
     },
     {
@@ -137,35 +141,7 @@
       "error": "wholesale_not_found"
     },
     {
-      "code": "21375",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "21376",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "21656",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "21837",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "21834",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "24364",
-      "error": "wholesale_not_found"
-    },
-    {
       "code": "24363",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "24365",
       "error": "wholesale_not_found"
     },
     {
@@ -173,31 +149,27 @@
       "error": "wholesale_not_found"
     },
     {
-      "code": "24421",
+      "code": "24365",
       "error": "wholesale_not_found"
     },
     {
-      "code": "24422",
+      "code": "21837",
       "error": "wholesale_not_found"
     },
     {
-      "code": "24424",
+      "code": "24364",
       "error": "wholesale_not_found"
     },
     {
-      "code": "24423",
+      "code": "21834",
       "error": "wholesale_not_found"
     },
     {
-      "code": "24425",
+      "code": "21656",
       "error": "wholesale_not_found"
     },
     {
-      "code": "24427",
-      "error": "wholesale_not_found"
-    },
-    {
-      "code": "24426",
+      "code": "21376",
       "error": "wholesale_not_found"
     },
     {
@@ -205,11 +177,39 @@
       "error": "wholesale_not_found"
     },
     {
+      "code": "24424",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "24421",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "24426",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "24422",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "24425",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "24423",
+      "error": "wholesale_not_found"
+    },
+    {
+      "code": "24427",
+      "error": "wholesale_not_found"
+    },
+    {
       "code": "24495",
       "error": "wholesale_not_found"
     },
     {
-      "code": "24496",
+      "code": "24498",
       "error": "wholesale_not_found"
     }
   ],
