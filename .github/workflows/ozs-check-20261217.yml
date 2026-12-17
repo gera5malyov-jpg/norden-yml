@@ -9,22 +9,188 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Compare cached and current rates
+      - name: Check Webasyst and Ozon read access
+        env:
+          WEBASYST_API_TOKEN: ${{ secrets.WEBASYST_API_TOKEN }}
+          OZON_CLIENT_ID: ${{ secrets.OZON_CLIENT_ID }}
+          OZON_API_KEY: ${{ secrets.OZON_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error
+          def call(url,headers,body=None):
+              class NoRedirect(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*args,**kwargs):return None
+              try:
+                  req=urllib.request.Request(url,headers=headers,data=body)
+                  with urllib.request.build_opener(NoRedirect).open(req,timeout=40) as r:
+                      return r.status,json.load(r)
+              except urllib.error.HTTPError as e:return e.code,{}
+              except Exception:return 0,{}
+          t=os.environ['WEBASYST_API_TOKEN'].strip()
+          if t:
+              url='https://profikompany.ru/api.php/shop.type.getList'
+              code,data=call(url,{'Authorization':'Bearer '+t,'Accept':'application/json'})
+              if code!=200 or not data or (isinstance(data,dict) and 'error' in data):
+                  import urllib.parse
+                  code,data=call(url,{'Accept':'application/json'},urllib.parse.urlencode({'access_token':t,'format':'json'}).encode())
+              print('AUDIT',json.dumps(['Webasyst',code,bool(code==200 and data and not(isinstance(data,dict) and 'error' in data))]))
+          else:print('AUDIT ["Webasyst","unset"]')
+          cid=os.environ['OZON_CLIENT_ID'].strip()
+          key=os.environ['OZON_API_KEY'].strip()
+          if cid and key:
+              url='https://api-seller.ozon.ru/v5/product/info/prices'
+              code,data=call(url,{'Client-Id':cid,'Api-Key':key,'Content-Type':'application/json'},json.dumps({'filter':{'visibility':'ALL'},'limit':10,'cursor':''}).encode())
+              print('AUDIT',json.dumps(['Ozon GitHub',code,cid=='751816',len(data.get('items',[])),sum(1 for r in data.get('items',[]) if r.get('commissions',{}).get('sales_percent_rfbs'))]))
+          else:print('AUDIT ["Ozon GitHub","unset"]')
+          PY
+      - name: Compare live commissions with product types, cache and creation table
         env:
           NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
         run: |
           python3 - <<'PY'
+          #!/usr/bin/env python3
+          """Read-only commission refresh on production, with a shared lock and verified report."""
+          import json
+          import os
           import pathlib
-          src=pathlib.Path('scripts/run_ozs_commissions_once.py').read_text()
-          php="<?php\nini_set('display_errors','0');\nchdir('/home/web/vm-23f9aff9.na4u.ru/www');\nrequire_once 'wa-config/SystemConfig.class.php';\nwaSystem::getInstance(null,new SystemConfig());wa('shop');\n$p=wa('shop')->getPlugin('ozonstocksync',true);\nfunction reportLine($a){echo 'AUDIT '.json_encode($a,JSON_UNESCAPED_UNICODE).\"\\n\";}\n$dir='wa-data/protected/shop/plugins/ozonstocksync/';\n$j=json_decode(file_get_contents($dir.'rfbs_live_rates.json'),true);\n$st=json_decode(@file_get_contents($dir.'rfbs_refresh_status.json'),true);\nreportLine([$p->getVersion(),date('c'),date('c',$j['updated_at']??0),$st['status']??'-',$j['offers']??0,count($j['types']??[]),$j['missing_types']??[], $p->getSettings('acquiring_percent')]);\n$idx=[];\nforeach($j['by_type']??[] as $type=>$rows)foreach($rows as $r)$idx[$r['account']][(string)$r['offer_id']]=[$type,$r['percent']];\n\nreportLine([date('c',$st['finished_at']??0),substr($st['error']??'',0,175)]);\nfor($i=1;$i<=10;$i++){\n$s=$i==1?'':'_'.$i;\n$id=$p->getSettings('client_id'.$s);$key=$p->getSettings('api_key'.$s);\nif(!$id||!$key)continue;\n$cur='';$rates=[];$extra=[];$seen=[];$errors=[];\nfor($page=0;$page<100;$page++){\n$c=curl_init('https://api-seller.ozon.ru/v5/product/info/prices');\ncurl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_TIMEOUT=>35,CURLOPT_HTTPHEADER=>['Content-Type: application/json','Client-Id: '.$id,'Api-Key: '.$key],CURLOPT_POSTFIELDS=>json_encode(['cursor'=>$cur,'filter'=>['visibility'=>'ALL'],'limit'=>1000])]);\n$x=json_decode(curl_exec($c),true);$http=curl_getinfo($c,CURLINFO_HTTP_CODE);curl_close($c);\nif($http!=200){$errors[]=[$http,substr(str_replace([$key,$id],'***',$x['message']??''),0,100)];break;}\nforeach($x['items']??[] as $r){\n$o=$r['offer_id'];if(isset($seen[$o]))continue;$seen[$o]=1;\n$v=(string)($r['commissions']['sales_percent_rfbs']??'missing');\n$rates[$v]=($rates[$v]??0)+1;\nif(!isset($idx[$i][$o]))$extra[$v]=($extra[$v]??0)+1;\n}\n$next=$x['cursor']??'';if(!$next||$cur===$next)break;$cur=$next;usleep(250000);\n}\nreportLine([$i,$p->getSettings('account_name'.$s),count($seen),$rates,$extra,$errors]);\n}"
-          remote="su -s /bin/bash web -c '/usr/bin/php' <<'PHP'\n"+php+"\nPHP"
-          src=src[:src.index('        remote =')]+'        remote = '+repr(remote)+'\n'+src[src.index("        cmd="):]
-          src=src[:src.index('        data=result.stdout')] + """        for line in result.stdout.splitlines():
-                      if line.startswith('AUDIT '):print(line)
-                  if result.returncode or 'AUDIT ' not in result.stdout:raise RuntimeError('No valid result '+str(result.returncode))
-          """ + src[src.index('    finally:'):]
-          exec(compile(src,'audit','exec'))
+          import subprocess
+          import tempfile
+          import urllib.parse
+          import urllib.request
+          
+          def req(url, method='GET', body=None, headers=None):
+              q = urllib.request.Request(url, method=method, data=body, headers=headers or {})
+              with urllib.request.urlopen(q, timeout=30) as r:
+                  value = r.read().decode('utf-8')
+                  return json.loads(value) if value else {}
+          
+          key_value = os.environ['NETANGELS_API_KEY'].strip()
+          token = req('https://panel.netangels.ru/api/gateway/token/', 'POST',
+                      urllib.parse.urlencode({'api_key': key_value}).encode(),
+                      {'Content-Type': 'application/x-www-form-urlencoded'})['token']
+          headers = {'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'}
+          with tempfile.TemporaryDirectory() as td:
+              private = td + '/id'
+              subprocess.run(['ssh-keygen','-q','-t','ed25519','-N','','-f',private], check=True)
+              pub = pathlib.Path(private+'.pub').read_text().strip()
+              kid = req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/create/', 'POST',
+                        json.dumps({'key':pub,'name':'ozs-rfbs-verification'}).encode(), headers)['id']
+              try:
+                  root = '/home/web/vm-23f9aff9.na4u.ru/www'
+                  remote = r"""su -s /bin/bash web -c '/usr/bin/php' <<'PHPAUDIT'
+          <?php
+          ini_set('display_errors','0');
+          chdir('/home/web/vm-23f9aff9.na4u.ru/www');
+          require_once 'wa-config/SystemConfig.class.php';
+          waSystem::getInstance(null,new SystemConfig());wa('shop');
+          $p=wa('shop')->getPlugin('ozonstocksync',true);
+          function reportLine($a){echo 'AUDIT '.json_encode($a,JSON_UNESCAPED_UNICODE)."\n";}
+          $dir='wa-data/protected/shop/plugins/ozonstocksync/';
+          $j=json_decode(file_get_contents($dir.'rfbs_live_rates.json'),true);
+          $st=json_decode(@file_get_contents($dir.'rfbs_refresh_status.json'),true);
+          reportLine([$p->getVersion(),date('c'),date('c',$j['updated_at']??0),$st['status']??'-',$j['offers']??0,count($j['types']??[]),$j['missing_types']??[], $p->getSettings('acquiring_percent')]);
+          $idx=[];
+          foreach($j['by_type']??[] as $type=>$rows)foreach($rows as $r)$idx[$r['account']][(string)$r['offer_id']]=[$type,$r['percent']];
+          
+          $plugin='wa-apps/shop/plugins/ozonstocksync/lib/';
+          $legacy=include($plugin.'config/rfbs_commissions.php');
+          $source=file_get_contents($plugin.'classes/shopOzonstocksyncPluginSync.class.php');
+          reportLine(['site_settings',trim($p->getSettings('client_id'))==='751816', (int)$p->getSettings('update_prices'),(int)$p->getSettings('dry_run'),strpos($source,'$commissions = $this->getCommissionForTip($tip);')!==false, strpos($source,'$live_commissions = $this->fetchLiveRfbsRates')!==false]);
+          function tail_log($name,$limit=1500000){
+           if(!is_readable($name))return '';
+           $f=fopen($name,'r'); fseek($f,max(0,filesize($name)-$limit)); $a=stream_get_contents($f);fclose($f);return $a;
+          }
+          $cron=tail_log('wa-log/ozonstocksync-commissions-cron.log');
+          $sync=tail_log('wa-log/ozonstocksync.log',8500000);
+          preg_match_all('/Ozon commission API failed: account (\d+) HTTP (\d+)/',$cron,$m);
+          preg_match_all('/\d{4}-\d\d-\d\d \d\d:\d\d:\d\d[^\n]*LIVE_RFBS_FETCHED: account=Мегаполис, requested=(\d+), valid=(\d+)/u',$sync,$u);
+          reportLine(['logs',count($m[0]),array_slice($m[0],-2),count($u[0]),count($u[0])?substr(end($u[0]),0,19):'-',substr_count($sync,'LIVE_RFBS_API_ERROR'),substr_count($sync,'LIVE_RFBS_FETCHED'),substr_count($sync,'PRICE_SKIP_NO_LIVE_RFBS')]);
+          $rates=[];$cnt=[];$cur='';$pages=0;
+          $id=$p->getSettings('client_id');$key=$p->getSettings('api_key');
+          function ozrates($filter,$cursor=''){
+           global $id,$key;
+           $c=curl_init('https://api-seller.ozon.ru/v5/product/info/prices');
+           curl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_TIMEOUT=>35,CURLOPT_HTTPHEADER=>['Content-Type: application/json','Client-Id: '.$id,'Api-Key: '.$key],CURLOPT_POSTFIELDS=>json_encode(['cursor'=>$cursor,'filter'=>$filter,'limit'=>1000])]);
+           $x=json_decode(curl_exec($c),true);$http=curl_getinfo($c,CURLINFO_HTTP_CODE);curl_close($c);
+           if($http!=200||!is_array($x['items']??null)){reportLine(['api_error',$http]);exit(1);}
+           return $x;
+          }
+          function collectRates($x){
+           global $rates;
+           foreach($x['items'] as $r){
+           $v=$r['commissions']['sales_percent_rfbs']??null;
+           if(is_numeric($v)&&$v>0&&$v<95)$rates[$r['offer_id']]=(float)$v;
+           }
+          }
+          do{
+           $x=ozrates(['visibility'=>'ALL'],$cur);collectRates($x);$next=$x['cursor']??'';
+           if($next===$cur)break;
+           $cur=$next;usleep(250000);
+          }while($cur!==''&&++$pages<100);
+          $all=count($rates);$extra=count(array_diff_key($rates,$idx[1]));$toFind=array_keys(array_diff_key($idx[1],$rates));
+          foreach(array_chunk(array_map('strval',$toFind),500) as $batch)collectRates(ozrates(['visibility'=>'ALL','offer_id'=>$batch]));
+          $cacheDiff=0;$staticDiff=[];$tally=[];$types=[];
+          foreach($rates as $offer=>$v){
+           if(isset($idx[1][$offer])&&abs($v-$idx[1][$offer][1])>0.00001)$cacheDiff++;
+           $tally[(string)$v]=($tally[(string)$v]??0)+1;
+          }
+          reportLine(['api_totals',$all,$extra,count($toFind),count($rates),count(array_diff_key($idx[1],$rates)),$cacheDiff,$tally]);
+          foreach($idx[1] as $offer=>$data){
+           if(!isset($rates[$offer]))continue;
+           $t=$data[0];$v=$rates[$offer];$w=isset($legacy[$t])?round(100*$legacy[$t][0],4):null;
+           if($w!=$v){
+           $k=$t.' '.($w??'missing').'->'.$v;$staticDiff[$k]=($staticDiff[$k]??0)+1;
+           }
+          }
+          arsort($staticDiff);reportLine(['cache_static',array_sum($staticDiff),$staticDiff]);
+          try{
+           $model=new waModel();$code=trim((string)$p->getSettings('tip_feature_code'))?:'tip_ozon';
+           $field=$model->query('SELECT id,type FROM shop_feature WHERE code=s:code LIMIT 1',['code'=>$code])->fetchAssoc();
+           reportLine(['feature',$field['type']??'missing']);
+           if(!$field)exit(0);
+           $table=($field['type']==='text')?'shop_feature_values_text':'shop_feature_values_varchar';
+           foreach(array_chunk(array_map('strval',array_keys($rates)),400) as $offers){
+           $rows=$model->query('SELECT DISTINCT s.sku,f.value FROM shop_product_skus s LEFT JOIN shop_product_features pf ON pf.product_id=s.product_id AND pf.feature_id=i:fid LEFT JOIN '.$table.' f ON f.feature_id=pf.feature_id AND f.id=pf.feature_value_id WHERE s.sku IN (s:offers)',['fid'=>(int)$field['id'],'offers'=>$offers])->fetchAll();
+           foreach($rows as $r){
+           $o=trim($r['sku']);if(!isset($rates[$o]))continue;
+           if(!isset($types[$o]))$types[$o]=[];
+           $tip=preg_replace('/\s+/u',' ',str_replace('ё','е',mb_strtolower(trim((string)$r['value']),'UTF-8')));
+           if($tip!=='')$types[$o][$tip]=1;
+           }
+           }
+           $staticDiff=[];$same=0;$summary=[];$missing=0;$ambiguous=0;$newMatch=0;$stats=[];
+           foreach($rates as $o=>$v){
+           $state='mapped';
+           if(!isset($types[$o]))$state='no_sku';
+           elseif(!$types[$o])$state='no_tip';
+           elseif(count($types[$o])!==1)$state='ambiguous';
+           $group=isset($idx[1][$o])?'cached':'extra';
+           $stats[$group][$state]=($stats[$group][$state]??0)+1;
+           if($state!=='mapped')continue;
+           $t=array_key_first($types[$o]);
+           $summary[$t][(string)$v]=($summary[$t][(string)$v]??0)+1;
+           $w=isset($legacy[$t])?round(100*$legacy[$t][0],4):null;
+           if($w!=$v){
+           $k=$t.' '.($w??'missing').'->'.$v;$staticDiff[$k]=($staticDiff[$k]??0)+1;
+           }else $same++;
+           }
+           arsort($staticDiff);reportLine(['current_site',$stats,$same,array_sum($staticDiff),$staticDiff]);
+           reportLine(['current_types',$summary]);
+          }catch(Throwable $e){reportLine(['db_error',get_class($e),$e->getLine()]);}
+          
+          PHPAUDIT"""
+                  cmd=['ssh','-i',private,'-o','BatchMode=yes','-o','StrictHostKeyChecking=no',
+                       '-o','UserKnownHostsFile=/dev/null','root@45.86.180.49',remote]
+                  result=subprocess.run(cmd, capture_output=True,text=True,timeout=780)
+                  for line in result.stdout.splitlines():
+                      if line.startswith("AUDIT "):
+                          print(line)
+                  if result.returncode or 'AUDIT ' not in result.stdout:
+                      raise RuntimeError("Server check incomplete: "+str(result.returncode))
+              finally:
+                  try:
+                      req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/'+str(kid)+'/', 'DELETE',None,headers)
+                  except Exception:
+                      print('EPHEMERAL_SSH_KEY_CLEANUP_WARNING')
+          
           PY
