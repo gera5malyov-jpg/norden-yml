@@ -1,6 +1,6 @@
 {
   "status": "УСПЕШНО",
-  "started_at": "2026-12-03T05:31:23+00:00",
+  "started_at": "2026-12-17T11:53:10+00:00",
   "dry_run": false,
   "source": "https://yourroom.ru/",
   "supplier": "ВашаКомната",
@@ -20,25 +20,209 @@
   "missing_rule": "если URL исчез из полного sitemap — остаток 0",
   "description_rule": "упоминания ВашаКомната/Вашакомната.РФ/yourroom.ru удаляются",
   "photo_rule": "используются только изображения без водяного знака; сначала ищется чистый оригинал, затем пробуется программное удаление; без пригодного фото карточка не создается",
-  "sitemap_urls": 555,
-  "product_pages_requested": 555,
-  "product_cards_parsed": 555,
-  "created": 16,
-  "updated": 520,
-  "zeroed_missing": 18,
-  "skipped_no_clean_photo": 19,
+  "sitemap_urls": 557,
+  "product_pages_requested": 557,
+  "product_cards_parsed": 557,
+  "created": 0,
+  "updated": 526,
+  "zeroed_missing": 28,
+  "skipped_no_clean_photo": 31,
   "skipped_no_price": 0,
-  "price_updates": 536,
+  "price_updates": 526,
   "stock_updates": 554,
-  "images_clean_original": 162,
-  "images_clean_alternate": 1901,
+  "images_clean_original": 155,
+  "images_clean_alternate": 1898,
   "images_watermark_removed": 12,
   "images_rejected_watermark_or_error": 88,
-  "images_uploaded": 78,
-  "image_upload_errors": 83,
+  "images_uploaded": 63,
+  "image_upload_errors": 129,
   "parse_errors": [],
   "errors": [],
   "warnings": [
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
     {
       "stage": "kit_image_upload",
       "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
@@ -988,44 +1172,6 @@
         "clean_original",
         "clean_original",
         "clean_original"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-garmoniya-1-parizh",
-      "name": "Диван выкатной \"Гармония-1\" 1,4*1,9 м - Город коричневый (микровелюр)",
-      "customer_price": "24650",
-      "old_price": "27390",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1650x970x900 мм",
-        "Вес": "122 кг",
-        "Объем": "1 м³",
-        "Съемный чехол": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Ширина спального места": "1400",
-        "Длина спального места": "1900",
-        "Срок гарантии, месяцев": "12 месяцев",
-        "Страна-производитель": "Россия",
-        "Цвет": "Город коричневый (микровелюр)"
-      },
-      "description_preview": "Диван выкатной Гармония-1 – это прекрасное сочетание изысканного дизайна и надежной функциональности. Он станет самой уютной и удобной частью любого интерьера. Основные цвета – теплый коричневый, который добавляет комфорта и уюта в домашнюю обстановку. Материал обивки дивана ткань, великолепный микровелюр – это настоящая находка для ценителей современных тенденций. Такой выбор не просто украшает диван, но и существенно продлевает срок его эксплуатации. Наполнитель – зависимый пружинный блок - эт",
-      "source_images": 8,
-      "clean_images": 8,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_original",
-        "clean_original",
-        "clean_original",
-        "clean_original",
-        "clean_alternate",
-        "clean_original",
-        "clean_alternate"
       ]
     },
     {
@@ -2362,34 +2508,6 @@
         "clean_alternate",
         "clean_alternate",
         "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/tumba-podvesnaya-tm-004-granzh-grafit-soft-matovyj",
-      "name": "Тумба подвесная \"ГРАНЖ\" ТМ-004 - Серый Шифер / Графит Софт матовый",
-      "customer_price": "6158",
-      "old_price": "9470",
-      "manufacturer": "МК Стиль",
-      "category_path": [
-        "Гостиные",
-        "ТВ-тумбы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1202x416x350 мм",
-        "Вес": "31 кг",
-        "Объем": "0.07 м³",
-        "Материал каркаса": "ЛДСП",
-        "Высота ТВ ниши": "2200",
-        "Страна-производитель": "Россия",
-        "Цвет": "Серый Шифер / Графит Софт матовый"
-      },
-      "description_preview": "Навес мебели в стоимость сборки не входит. Описание: Тумба подвесная на регулируемых навесах. Внутреннее пространство поделено перегородкой на два равных отделения. Накладной фасад МДФ с фрезеровкой. Без ручки. Открывание/закрывание при помощи отталкивателя — путём нажатия на фасад. Откидная створка на секретерных газ-лифтах. Не имеет видимых снаружи крепежей. Цветовая гамма: - Корпус - Белый (Шагрень) / Фасад МДФ - матовая Белый Софт - Корпус - Серый Шифер / Фасад МДФ - матовая Графит Софт - Кр",
-      "source_images": 3,
-      "clean_images": 3,
-      "clean_modes": [
-        "clean_original",
-        "clean_original",
-        "clean_original"
       ]
     },
     {
@@ -5554,37 +5672,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/shkaf-boston-shk-400-2",
-      "name": "Шкаф \"Бостон\" ШК-400 СЛ - Дуб крафт серый / Бетонный камень",
-      "customer_price": "6990",
-      "old_price": "9990",
-      "manufacturer": "Интерьер-Центр",
-      "category_path": [
-        "Распашные шкафы",
-        "Однодверные шкафы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "400x500x2120 мм",
-        "Вес": "51.2 кг",
-        "Объем": "0.09 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "ЛДСП",
-        "Тип петель": "Без доводчиков",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Шкаф станет элементом прихожей Бостон или дополнит самостоятельный интерьер - Ручка пластик",
-      "source_images": 4,
-      "clean_images": 4,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/tumba-prikrovatnaya-verona-msp-1-dub-zolotoj--kamen-tjomnyj-2-2-2-2-2-2-2-2-2",
       "name": "Тумба прикроватная \"Презент\" (МСП-1) СЛ - Дуб золотой / Камень тёмный",
       "customer_price": "2490",
@@ -7362,8 +7449,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-2-stvorchatyj-shk-2-vega-dub-kraft-seryj--belyj-2",
       "name": "Шкаф \"Вега\" ШК-2 СЛ - Дуб крафт серый / Белый",
-      "customer_price": "7490",
-      "old_price": "9990",
+      "customer_price": "6990",
+      "old_price": "9320",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -8570,8 +8657,8 @@
     {
       "source_url": "https://yourroom.ru/products/matras-debyut-2-h-17-sm-800kh2000-mm",
       "name": "Матрас \"Нова\" блок независимых пружин h 17 см - 800х2000 мм",
-      "customer_price": "7964",
-      "old_price": "7964",
+      "customer_price": "8362",
+      "old_price": "8362",
       "manufacturer": "Мелодия Сна",
       "category_path": [
         "Матрасы, наматрасники",
@@ -10759,246 +10846,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-mikrovelyur-14195-m-siti-mikrovelyur",
-      "name": "Диван выкатной Микровелюр 1,4*1,95 м - Сити (микровелюр)",
-      "customer_price": "18530",
-      "old_price": "26470",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1640x900x950 мм",
-        "Вес": "62 кг",
-        "Объем": "0.25 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пенополиуретан (ППУ)",
-        "Ширина спального места": "1400",
-        "Длина спального места": "1950",
-        "Высота посадочного места, мм": "450",
-        "Нужна ли сборка": "Нет",
-        "Срок гарантии, месяцев": "12",
-        "Страна-производитель": "Россия",
-        "Цвет": "Сити (микровелюр)"
-      },
-      "description_preview": "Внимание! Цвет дивана зависит от партии, может отличаться от представленного на фото. Данный диван сочетает привлекательный внешний вид и функциональность. Параметры изделия: ширина 1640 мм, высота 950 мм, глубина 900 мм позволяют разместить мебель в помещении разной площади. Простой выкатной механизм трансформации обеспечивает легкое раскладывание изделия. Образуемое спальное место имеет размеры 1400х1950 мм. Диван также оснащен ящиком для белья. Надежный каркас из дерева гарантирует долгий сро",
-      "source_images": 8,
-      "clean_images": 8,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/evrosofa-izumrud-seryj-mramor-velyur",
-      "name": "Еврософа \"Изумруд\" - Серый мрамор (велюр)",
-      "customer_price": "29750",
-      "old_price": "29750",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "2200x1000x940 мм",
-        "Вес": "162 кг",
-        "Объем": "2.07 м³",
-        "Съемный чехол": "Нет",
-        "Механизм трансформации": "Шаговый",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "140",
-        "Ширина спального места": "1400",
-        "Длина спального места": "1900",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Серый мрамор (велюр)"
-      },
-      "description_preview": "Диван \"Изумруд\" обладает современным стилем и прекрасно впишется в любой интерьер. Благодаря широкой цветовой гамме тканей. Основные характеристики: - Наполнение: зависимый пружинный блок - Спальное место: Удобное пространство размером 140×190 см идеально подойдет для комфортного отдыха - Материал каркаса: ЛДСП + фанера - Шаговый механизм: Легкое и плавное раскладывание благодаря продуманному механизму трансформации. - Ящик для белья: Практичный элемент для хранения постельных принадлежностей. -",
-      "source_images": 4,
-      "clean_images": 4,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/evrosofa-karat-bezhevyj-velyur-sankt-peterburg-mikrovelyur--korichnevyj-velyur",
-      "name": "Еврософа \"Карат\" - Бежевый (велюр), Санкт-Петербург (микровелюр) / Коричневый (велюр)",
-      "customer_price": "28050",
-      "old_price": "28050",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "2300x950x750 мм",
-        "Вес": "162 кг",
-        "Объем": "1.64 м³",
-        "Съемный чехол": "Нет",
-        "Механизм трансформации": "Шаговый",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "140",
-        "Ширина спального места": "1400",
-        "Длина спального места": "2000",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Диван \"Карат\" обладает современным стилем и прекрасно впишется в любой интерьер. Благодаря широкой цветовой гамме тканей. Основные характеристики: - Наполнение: зависимый пружинный блок - Спальное место: Удобное пространство размером 140×200 см идеально подойдет для комфортного отдыха - Материал каркаса: ЛДСП + фанера - Шаговый механизм: Легкое и плавное раскладывание благодаря продуманному механизму трансформации. - Ящик для белья: Практичный элемент для хранения постельных принадлежностей. - Ш",
-      "source_images": 7,
-      "clean_images": 7,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-montana-12-seryj-mramor-velyur",
-      "name": "Диван выкатной \"Монтана\" 1,2 - Серый мрамор (велюр)",
-      "customer_price": "34850",
-      "old_price": "34850",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1450x900x950 мм",
-        "Вес": "82 кг",
-        "Объем": "1.24 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "120",
-        "Ширина спального места": "1200",
-        "Длина спального места": "2000",
-        "Ширина посадочного места, мм": "1200",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Серый мрамор (велюр)"
-      },
-      "description_preview": "Диван-кровать выкатной \"Монтана\", удобный и практичный, подходит для ежедневной эксплуатации как диван и как кровать при раскладывании спального места. Данная модель экономит пространство и подойдет для небольших помещений. В основании дивана \"блок зависимых пружин\". Диван оснащен выкатным механизмом. Чтобы разложить диван, необходимо свободное пространство впереди. Сама трансформация не сложная: необходимо потянуть на себя сиденье и отступить на несколько шагов. Скрытые в спинке сегменты выкатя",
-      "source_images": 7,
-      "clean_images": 7,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-montana-14-korichnevyj-mramor-velyur",
-      "name": "Диван выкатной \"Монтана\" 1,4 - Коричневый мрамор (велюр)",
-      "customer_price": "35700",
-      "old_price": "35700",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1650x900x950 мм",
-        "Вес": "92 кг",
-        "Объем": "1.41 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "140",
-        "Ширина спального места": "1400",
-        "Длина спального места": "2000",
-        "Ширина посадочного места, мм": "1400",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Коричневый мрамор (велюр)"
-      },
-      "description_preview": "Диван-кровать выкатной \"Монтана\", удобный и практичный, подходит для ежедневной эксплуатации как диван и как кровать при раскладывании спального места. Данная модель экономит пространство и подойдет для небольших помещений. В основании дивана \"блок зависимых пружин\". Диван оснащен выкатным механизмом. Чтобы разложить диван, необходимо свободное пространство впереди. Сама трансформация не сложная: необходимо потянуть на себя сиденье и отступить на несколько шагов. Скрытые в спинке сегменты выкатя",
-      "source_images": 7,
-      "clean_images": 6,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-garmoniya-5-140-seryj-velyur",
-      "name": "Диван выкатной \"Гармония-5\" 140 - Серый (велюр)",
-      "customer_price": "29750",
-      "old_price": "29750",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1660x1000x920 мм",
-        "Вес": "122 кг",
-        "Объем": "1.53 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "140",
-        "Ширина спального места": "1400",
-        "Длина спального места": "1900",
-        "Ширина посадочного места, мм": "1400",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Серый (велюр)"
-      },
-      "description_preview": "Диван выкатной \"Гармония 5\" - это практичное и стильное решение для вашей гостиной. Благодаря компактным размерам, диван не займёт много места в комнате и гармонично впишется в любой интерьер. Механизм трансформации (раскладывания) позволяет использовать диван как комфортное спальное место. Под сиденьем дивана расположен вместительный бельевой ящик - это удобно для хранения постельного белья и других вещей. Диван \"Гармония 5\" станет не только элементом декора, но и функциональным решением для ва",
-      "source_images": 5,
-      "clean_images": 5,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_original",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-avis-08-m-s-antresolyu-dub-endgrejn--grafit",
       "name": "Шкаф двухдверный \"Авис\" 0,8 м с антресолью - Дуб эндгрейн / Графит",
       "customer_price": "21258",
@@ -12387,12 +12234,13 @@
         "Цвет": "Горький шоколад (велюр) / Черный муар (конус)"
       },
       "description_preview": "Состав комплекта Поворотный стул \"Кантри-360\" Горький шоколад (велюр) / Черный муар (конус) В комплекте 4 шт Габариты ШхГхВ (мм) 500 x 420 x 880 Комплект стульев – 4 шт. Интерьерный поворотный стул «КАНТРИ-360°» создан для максимального комфорта и формирования стильного интерьера в любых помещениях. Создать дополнительные удобства для людей, работающих за письменным или компьютерным столом, призван крутящийся стул. Он позволяет совершать сидящему человеку вращение вокруг своей оси на 360°. Этим ",
-      "source_images": 5,
-      "clean_images": 4,
+      "source_images": 6,
+      "clean_images": 5,
       "clean_modes": [
         "clean_alternate",
         "clean_alternate",
         "clean_original",
+        "clean_alternate",
         "clean_alternate"
       ]
     },
@@ -12464,7 +12312,8 @@
         "Вес": "83 кг",
         "Объем": "0.19 м³",
         "Количество в комплекте, шт": "4",
-        "Страна-производитель": "Россия"
+        "Страна-производитель": "Россия",
+        "Цвет": "Шоколад (велюр) / Черный муар (конус)"
       },
       "description_preview": "Состав комплекта Стул \"Мальта\" Шоколад (велюр) / Черный муар (конус) В комплекте 4 шт Габариты ШхГхВ (мм) 530 x 500 x 850 Комплект стульев – 4 шт. Стул мягкий \"МАЛЬТА\" просто находка для кухни. Стул прекрасно подойдет для спальни и гостиной, компактный размер и удобная мягкая спинка позволит разместить его в детской комнате. Удобная форма сиденья, прочный металлический каркас, особенностью дизайна является декоративная ромбовидная строчка на спинке, которая смотрится очень эффектно. Лаконичный д",
       "source_images": 6,
@@ -16249,42 +16098,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-mikrovelyur-14195-m-sankt-peterburg-mikrovelyur",
-      "name": "Диван выкатной Микровелюр 1,4*1,95 м - Санкт-Петербург (микровелюр)",
-      "customer_price": "18530",
-      "old_price": "26470",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1640x900x950 мм",
-        "Вес": "62 кг",
-        "Объем": "0.25 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пенополиуретан (ППУ)",
-        "Ширина спального места": "1400",
-        "Длина спального места": "1950",
-        "Высота посадочного места, мм": "450",
-        "Нужна ли сборка": "Нет",
-        "Срок гарантии, месяцев": "12",
-        "Страна-производитель": "Россия",
-        "Цвет": "Санкт-Петербург (микровелюр)"
-      },
-      "description_preview": "Внимание! Цвет дивана зависит от партии, может отличаться от представленного на фото. Данный диван сочетает привлекательный внешний вид и функциональность. Параметры изделия: ширина 1640 мм, высота 950 мм, глубина 900 мм позволяют разместить мебель в помещении разной площади. Простой выкатной механизм трансформации обеспечивает легкое раскладывание изделия. Образуемое спальное место имеет размеры 1400х1950 мм. Диван также оснащен ящиком для белья. Надежный каркас из дерева гарантирует долгий сро",
-      "source_images": 3,
-      "clean_images": 3,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-keln-20-m-marengo-soft",
       "name": "Модульная кухня \"Кельн\" 2,0 м - Маренго софт",
       "customer_price": "41915",
@@ -18035,11 +17848,435 @@
         "clean_alternate",
         "clean_alternate"
       ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/antresol-dvukhdvernaya-venturo-kashemir",
+      "name": "Антресоль двухдверная \"Вентуро\" - Кашемир",
+      "customer_price": "2800",
+      "old_price": "3110",
+      "manufacturer": "МК Стиль",
+      "category_path": [
+        "Распашные шкафы",
+        "Антресоли для шкафов"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "900x509x541 мм",
+        "Вес": "31 кг",
+        "Объем": "0.04 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "24",
+        "Страна-производитель": "Россия",
+        "Цвет": "Кашемир"
+      },
+      "description_preview": "Антресоль для шкафа Вентуро – это элегантное и функциональное решение для оптимизации пространства в вашем доме. Она предназначена для установки над шкафом, создавая дополнительное место для хранения вещей, которые используются не ежедневно. Это могут быть сезонная одежда, постельные принадлежности, коробки с обувью или другие предметы, которым не нашлось места в основном шкафу. Конструкция антресоли продумана до мелочей. Она выполнена из качественных материалов, обеспечивающих прочность и долго",
+      "source_images": 5,
+      "clean_images": 5,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-milena-2",
+      "name": "Еврософа \"Милена-2\" выкатной - Коричневый / Огурцы (велюр)",
+      "customer_price": "27390",
+      "old_price": "30430",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Милена-2\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 215х95х80 см Механизм трансформации: выкатной Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты ",
+      "source_images": 6,
+      "clean_images": 6,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_original",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-siti",
+      "name": "Еврософа \"Сити\" шаговый - Серый (велюр мрамор)",
+      "customer_price": "28875",
+      "old_price": "32080",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Шаговый",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Сити\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 215х95х80 см Механизм трансформации: шаговый Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты обивк",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-stil-6",
+      "name": "Еврософа \"Стиль-6\" шаговый - Серый (рогожка)",
+      "customer_price": "23925",
+      "old_price": "26580",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1900x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Шаговый",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Стиль-6\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Общие габариты (ШхГхВ): 190х95х80 см Механизм трансформации: шаговый Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты обивки. Велюр, рогожка, микров",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-milena-korichnevyj--flok-kub-rogozhka-2",
+      "name": "Еврософа \"Милена\" шаговый - Коричневый / Флок \"Куб\" (рогожка)",
+      "customer_price": "28215",
+      "old_price": "31350",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Шаговый",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Коричневый / Флок \"Куб\" (рогожка)"
+      },
+      "description_preview": "Еврософа \"Милена\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 225х98х80 см Механизм трансформации: Шаговый Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты оби",
+      "source_images": 7,
+      "clean_images": 7,
+      "clean_modes": [
+        "clean_original",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-milena-seryj--flok-kub-rogozhka-2",
+      "name": "Еврософа \"Милена\" шаговый - Серый / Флок \"Куб\" (рогожка)",
+      "customer_price": "28215",
+      "old_price": "31350",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Шаговый",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Серый / Флок \"Куб\" (рогожка)"
+      },
+      "description_preview": "Еврософа \"Милена\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 225х98х80 см Механизм трансформации: Шаговый. Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты об",
+      "source_images": 6,
+      "clean_images": 6,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-amsterdam-3-2",
+      "name": "Еврософа \"Амстердам-3\" выкатной - Серый (велюр) / Вензель (флок на рогожке)",
+      "customer_price": "27390",
+      "old_price": "30430",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Амстердам\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 215х95х80 см Механизм трансформации: выкатной Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты",
+      "source_images": 5,
+      "clean_images": 5,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-stil-seryj-rogozhka-2",
+      "name": "Еврософа \"Стиль\" выкатной - Серый (рогожка)",
+      "customer_price": "23100",
+      "old_price": "25670",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1900x900x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Серый (рогожка)"
+      },
+      "description_preview": "Еврософа \"Стиль\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Общие габариты (ШхГхВ): 190х90х80 см Механизм трансформации: выкатной Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты обивки. Велюр, рогожка, микрове",
+      "source_images": 4,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-stil-6-2",
+      "name": "Еврософа \"Стиль-6\" выкатной - Серый (рогожка)",
+      "customer_price": "23100",
+      "old_price": "25670",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1900x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Стиль-6\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Общие габариты (ШхГхВ): 190х95х80 см Механизм трансформации: выкатной Наполнение: Пружинный блок (Боннель) в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты обивки. Велюр, рогожка, микро",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-uglovaya-barselona-vykatnoj-bezhevyj--bezhevye-rozy-velyur-ugol-pravyj-g",
+      "name": "Еврософа угловая \"Барселона\" выкатной - Бежевый / Бежевые розы (велюр), угол правый \"Г\"",
+      "customer_price": "33000",
+      "old_price": "36670",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Угловые диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2200x1000x850 мм",
+        "Вес": "100 кг",
+        "Объем": "1.8 м³",
+        "Как определяется угол": "Стоя",
+        "Съемный чехол": "Нет",
+        "Декоративные подушки (подушки думки)": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Длина спального места": "2000",
+        "Ширина спального места": "1400",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Бежевый / Бежевые розы (велюр), угол правый \"Г\""
+      },
+      "description_preview": "Угловая еврософа \"Барселона\" сочетает лаконичный современный дизайн и функциональность для ежедневного сна и отдыха. Угловой модуль образует удобную зону для отдыха сидя или полулежа, а мягкие приспинные подушки в комплекте обеспечивают комфортную поддержку спины. Механизм трансформации: Выкатной Наполнитель: Пружинный блок Ящик для белья: Есть Ширина подлокотников: 10 см Спальное место: 140х200 см Габариты: 220х100х85 см",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-uglovaya-barselona-vykatnoj-bezhevyj--bezhevye-rozy-velyur-ugol-levyj-7",
+      "name": "Еврософа угловая \"Барселона\" выкатной - Бежевый / Бежевые розы (велюр), угол левый \"7\"",
+      "customer_price": "33000",
+      "old_price": "36670",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Угловые диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2200x1000x850 мм",
+        "Вес": "100 кг",
+        "Объем": "1.8 м³",
+        "Как определяется угол": "Стоя",
+        "Съемный чехол": "Нет",
+        "Декоративные подушки (подушки думки)": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Длина спального места": "2000",
+        "Ширина спального места": "1400",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Бежевый / Бежевые розы (велюр), угол левый \"7\""
+      },
+      "description_preview": "Угловая еврософа \"Барселона\" сочетает лаконичный современный дизайн и функциональность для ежедневного сна и отдыха. Угловой модуль образует удобную зону для отдыха сидя или полулежа, а мягкие приспинные подушки в комплекте обеспечивают комфортную поддержку спины. Механизм трансформации: Выкатной Наполнитель: Пружинный блок Ящик для белья: Есть Ширина подлокотников: 10 см Спальное место: 140х200 см Габариты: 220х100х85 см",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-trasformer-stambul-2-vykatnoj-seryj-velyur-ugol-pravyj-g",
+      "name": "Еврософа-трасформер \"Стамбул-2\" выкатной - Серый (велюр), угол правый \"Г\"",
+      "customer_price": "36300",
+      "old_price": "40330",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Угловые диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2250x950x800 мм",
+        "Вес": "125 кг",
+        "Объем": "1.8 м³",
+        "Как определяется угол": "Стоя",
+        "Съемный чехол": "Нет",
+        "Декоративные подушки (подушки думки)": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Пружинный блок",
+        "Жесткость": "Средняя",
+        "Длина спального места": "2000",
+        "Ширина спального места": "1400",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Серый (велюр), угол правый \"Г\""
+      },
+      "description_preview": "Угловая еврософа-трансформер \"Стамбул-2\" объединяет в себе современный дизайн и продуманную эргономику для комфортного отдыха днем и полноценного сна ночью. Механизм трансформации: Выкатной Наполнитель: Пружинный блок Ящик для белья: Есть Ширина подлокотников: 12 см Спальное место: 140х200 см Габариты: 225х95х80 см",
+      "source_images": 1,
+      "clean_images": 1,
+      "clean_modes": [
+        "clean_alternate"
+      ]
     }
   ],
   "complete": true,
-  "days_since_last_success": 27.6,
-  "sitemap_urls_total": 7903,
+  "days_since_last_success": 14.18,
+  "sitemap_urls_total": 7905,
   "warehouse_id": "019a5ab3-c024-706c-8b63-9059588d3d76",
-  "finished_at": "2026-12-03T07:27:12+00:00"
+  "finished_at": "2026-12-17T14:06:51+00:00"
 }
