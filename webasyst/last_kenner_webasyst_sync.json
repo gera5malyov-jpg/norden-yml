@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-19T10:39:02.330815+00:00",
+  "started_at": "2026-12-20T10:39:30.374232+00:00",
   "source": "Yandex KIT only",
   "routing_characteristic": "Webasyst=334",
   "type_name": "kennermebel-334",
@@ -15,10 +15,10 @@
   "webasyst_duplicate_skus": 0,
   "processed": 88,
   "created": 0,
-  "updated_prices_stock": 3,
+  "updated_prices_stock": 6,
   "summaries_updated_from_kit": 0,
   "kit_variants_without_images": 1,
-  "unchanged": 85,
+  "unchanged": 82,
   "features_created": 0,
   "feature_values_written": 0,
   "file_urls_resolved": 1426,
@@ -489,13 +489,13 @@
   "sample_new": [],
   "sample_updates": [
     {
-      "sku": "334-320844",
+      "sku": "334-320833",
       "fields": [
         "stock"
       ],
-      "price": "26280.00",
-      "compare_price": "26280.00",
-      "stock": 130,
+      "price": "20180.00",
+      "compare_price": "20180.00",
+      "stock": 102,
       "images_in_summary": 16
     },
     {
@@ -505,8 +505,38 @@
       ],
       "price": "17340.00",
       "compare_price": "17340.00",
-      "stock": 90,
+      "stock": 84,
       "images_in_summary": 16
+    },
+    {
+      "sku": "334-320854",
+      "fields": [
+        "stock"
+      ],
+      "price": "17340.00",
+      "compare_price": "17340.00",
+      "stock": 65,
+      "images_in_summary": 16
+    },
+    {
+      "sku": "334-322001",
+      "fields": [
+        "stock"
+      ],
+      "price": "35070.00",
+      "compare_price": "35070.00",
+      "stock": 6,
+      "images_in_summary": 13
+    },
+    {
+      "sku": "334-322381",
+      "fields": [
+        "stock"
+      ],
+      "price": "12240.00",
+      "compare_price": "12240.00",
+      "stock": 14,
+      "images_in_summary": 11
     },
     {
       "sku": "334-323459",
@@ -515,13 +545,13 @@
       ],
       "price": "32770.00",
       "compare_price": "32770.00",
-      "stock": 15,
+      "stock": 12,
       "images_in_summary": 13
     }
   ],
   "complete": false,
   "webasyst_routing_feature_code": "kenner_f93046718124",
   "webasyst_334_products": 88,
-  "finished_at": "2026-12-19T11:43:38.773537+00:00",
+  "finished_at": "2026-12-20T11:38:28.929728+00:00",
   "status": "degraded"
 }
