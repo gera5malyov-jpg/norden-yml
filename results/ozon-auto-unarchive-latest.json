@@ -1,17 +1,21 @@
 {
-  "started_at_utc": "2026-12-20T05:04:02.896744+00:00",
+  "started_at_utc": "2026-12-21T05:36:23.852024+00:00",
   "mode": "is_autoarchived_true_only",
   "max_restore_per_run": 100,
-  "archived_total_reported": 5420,
-  "archived_items_inspected": 4961,
-  "autoarchive_candidates_seen": 100,
-  "manual_or_other_archive_skipped": 4861,
+  "archived_total_reported": null,
+  "archived_items_inspected": 0,
+  "autoarchive_candidates_seen": 0,
+  "manual_or_other_archive_skipped": 0,
   "missing_info_skipped": 0,
-  "restored_count": 100,
+  "restored_count": 0,
   "failed_count": 0,
   "failures_by_reason": {},
-  "limit_hit": "local_daily_safety_cap",
+  "limit_hit": null,
   "complete_for_this_run": false,
-  "outcome": "run_cap_reached",
-  "finished_at_utc": "2026-12-20T05:05:35.480961+00:00"
+  "outcome": "fatal_error",
+  "fatal_error": {
+    "type": "OzonAPIError",
+    "message": "Ozon API error on /v3/product/list: HTTP 403: {\"code\":7, \"message\":\"Api-key has expired, generate a new one\"}"
+  },
+  "finished_at_utc": "2026-12-21T05:36:24.941264+00:00"
 }
