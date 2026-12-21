@@ -1,0 +1,70 @@
+name: Ozon Stock Sync - one-time price update 2026-12-21
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ozs-price-sync-once-20261221.yml'
+permissions:
+  contents: read
+jobs:
+  price-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    env:
+      NETANGELS_API_KEY: ${{ secrets.NETANGELS_API_KEY }}
+    steps:
+      - name: Run existing production plugin price sync (no stock override writes)
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, tempfile, urllib.parse, urllib.request
+          def req(url, method='GET', body=None, headers=None):
+              r=urllib.request.Request(url,method=method,data=body,headers=headers or {})
+              with urllib.request.urlopen(r,timeout=30) as resp:
+                  raw=resp.read().decode('utf-8')
+                  return json.loads(raw) if raw else {}
+          secret=os.environ['NETANGELS_API_KEY'].strip()
+          token=req('https://panel.netangels.ru/api/gateway/token/','POST',
+                    urllib.parse.urlencode({'api_key':secret}).encode(),
+                    {'Content-Type':'application/x-www-form-urlencoded'})['token']
+          headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'}
+          with tempfile.TemporaryDirectory() as td:
+              key=td+'/id'
+              known=td+'/known_hosts'
+              pathlib.Path(known).write_text('45.86.180.49 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAYM1LSArCdLMS2cTmzcyWrucnoJltmuVUvfFHmQBAsL\n')
+              subprocess.run(['ssh-keygen','-q','-t','ed25519','-N','','-f',key],check=True)
+              pub=pathlib.Path(key+'.pub').read_text().strip()
+              kid=req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/create/','POST',
+                      json.dumps({'key':pub,'name':'ozs-price-sync-20261221-'+os.environ['GITHUB_RUN_ID']}).encode(),headers)['id']
+              try:
+                  remote=r"""set -euo pipefail
+          ROOT=/home/web/vm-23f9aff9.na4u.ru/www
+          cd "$ROOT"
+          test -f wa-apps/shop/plugins/ozonstocksync/lib/cli/shopOzonstocksyncPluginSync.cli.php
+          /usr/bin/php -l wa-apps/shop/plugins/ozonstocksync/lib/cli/shopOzonstocksyncPluginSync.cli.php
+          su -s /bin/bash web -c '/usr/bin/php' <<'PHP'
+          <?php
+          require 'wa-config/SystemConfig.class.php';
+          waSystem::getInstance(null,new SystemConfig()); wa('shop');
+          $p=wa('shop')->getPlugin('ozonstocksync',true);
+          $a=(float)$p->getSettings('acquiring_percent');
+          echo "PLUGIN_VERSION=".$p->getVersion()."\nACQUIRING_PERCENT=".$a."\n";
+          if(abs($a-2)>0.0001)exit(21);
+          PHP
+          echo PRICE_SYNC_ATTEMPT
+          set +e
+          su -s /bin/bash web -c 'flock -n -E 75 /tmp/ozonstocksync.lock /usr/bin/timeout 150m /usr/bin/php cli.php shop ozonstocksyncPluginSync dry=0 stocks=0 prices=1'
+          rc=$?
+          set -e
+          echo "PRICE_SYNC_EXIT=$rc"
+          if [ "$rc" = 75 ]; then echo EXISTING_SYNC_LOCKED; fi
+          exit "$rc"
+          """
+                  result=subprocess.run(['ssh','-i',key,'-o','BatchMode=yes','-o','StrictHostKeyChecking=yes',
+                           '-o','UserKnownHostsFile='+known,'-o','ConnectTimeout=15','root@45.86.180.49','bash -se'],
+                           input=remote,text=True,timeout=9200)
+                  if result.returncode: raise SystemExit(result.returncode)
+              finally:
+                  req('https://api-ms.netangels.ru/api/v1/cloud/vms/44780/ssh/'+str(kid)+'/','DELETE',None,headers)
+          PY
