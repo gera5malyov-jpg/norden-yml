@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-22T10:43:25.744586+00:00",
+  "started_at": "2026-12-23T10:49:15.485639+00:00",
   "status": "ЗАВЕРШЕНО С ОШИБКАМИ",
   "mode": "daily",
   "dry_run": false,
@@ -20,9 +20,14 @@
   },
   "warnings": [
     {
-      "sku": "AND-150129",
+      "sku": "AND-150355",
       "stage": "image",
-      "message": "KIT HTTP 400: {\"code\":\"LIMIT_EXCEEDED\",\"message\":\"Превышено максимальное количество файлов. Максимум — 300000.\",\"trace_id\":\"6610793f7471e6583a53c638ce726cbb\"}"
+      "message": "KIT HTTP 400: {\"code\":\"LIMIT_EXCEEDED\",\"message\":\"Превышено максимальное количество файлов. Максимум — 300000.\",\"trace_id\":\"08d69824adbecf64b6003247efbf943e\"}"
+    },
+    {
+      "sku": "AND-150357",
+      "stage": "image",
+      "message": "KIT HTTP 400: {\"code\":\"LIMIT_EXCEEDED\",\"message\":\"Превышено максимальное количество файлов. Максимум — 300000.\",\"trace_id\":\"cd791cd82f441d46a6821cc1ac2a7173\"}"
     }
   ],
   "errors": [
@@ -7833,11 +7838,6 @@
     },
     {
       "sku": "070373",
-      "stage": "daily_new",
-      "message": "В KIT несколько характеристик 'Ширина, см'"
-    },
-    {
-      "sku": "070377",
       "stage": "daily_new",
       "message": "В KIT несколько характеристик 'Ширина, см'"
     },
@@ -17630,12 +17630,137 @@
       "sku": "150282",
       "stage": "daily_new",
       "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150284",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150291",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150292",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150293",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150294",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150295",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150300",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150301",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150325",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150332",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150342",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150343",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Вес, кг'"
+    },
+    {
+      "sku": "150344",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Вес, кг'"
+    },
+    {
+      "sku": "150359",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150360",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150363",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150364",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150365",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150366",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150369",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150385",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150398",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150402",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150404",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150443",
+      "stage": "daily_new",
+      "message": "В KIT несколько характеристик 'Ширина, см'"
     }
   ],
-  "images_uploaded": 0,
-  "image_errors": 1,
-  "source_count_total": 110681,
-  "source_unique_sku": 110304,
+  "images_uploaded": 4,
+  "image_errors": 2,
+  "source_count_total": 110679,
+  "source_unique_sku": 110302,
   "source_pages": 23,
   "source_duplicates": [
     "343536",
@@ -22690,12 +22815,12 @@
     ]
   },
   "kit_updates": {
-    "price_updates": 8334,
-    "stock_updates": 16674,
+    "price_updates": 8437,
+    "stock_updates": 16880,
     "missing_zeroed": 3,
     "mapped_without_price": 0
   },
   "daily_new_created": 100,
-  "mapped_total": 8440,
-  "finished_at": "2026-12-22T15:34:58.694242+00:00"
+  "mapped_total": 8542,
+  "finished_at": "2026-12-23T15:28:03.574358+00:00"
 }
