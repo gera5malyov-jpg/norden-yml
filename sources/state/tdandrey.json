@@ -1,8 +1,8 @@
 {
   "api_format": "json",
   "api_product_count": 110678,
-  "changed_count": 34,
-  "checked_at_utc": "2026-12-23T22:58:42+00:00",
+  "changed_count": 4,
+  "checked_at_utc": "2026-12-24T06:06:43+00:00",
   "detected_stock_field_paths": [
     "stock.msk.value",
     "stock.ptg.value",
@@ -1711,7 +1711,7 @@
     "13364": "ce19dd761e241b8917ccbe595663e048d7da36f1b2793d25336e61fb6832a825",
     "13365": "d77b6c9217a9ecb152a781719ba1815d84a7079ec647e8baee1183071a5ef2d9",
     "13366": "4177b2a5540f8deaf8d6267cd629c38dc6e1d3bddcf22b6a70e658c326f890ed",
-    "13367": "00d73609e6bcb2f22b5a2174c91ec235f543c62091443a489f9aeb5395503123",
+    "13367": "458acc93097df56f72f4e4ba843de4f52b8666733a7702972d020093439e2a93",
     "13368": "701d4d86a06ff995937b15f0199d516583f88c74730312ae4aea1bbd0c9d05f7",
     "13369": "3b01b6e5351d5e07bf46f7bb7a4ef32ac2e84aa0e92ac6ad917f104c2faecb70",
     "13370": "252e9b1d058087390329e73b98b7ab31804d98e981e3e8746fdd124987b41098",
@@ -4482,7 +4482,7 @@
     "30074": "2eb84b6efe5199db6fdb32b64c3c4ebfbe0f3cfa566c4d6128b51c38716661a2",
     "30087": "ebe3fa2656fac5a6f268f9ca967ca572533edd7755ad721e87d21533dfd8e18a",
     "30113": "13f19d491bf1f2b62b06c442179c350bdc0b450aba41fcd40e1797f5fd9694fe",
-    "30114": "0557a875439c261ab3f5b5b1254b4eab0fd06bb1c8b5118dcda2f9bab6cfd26a",
+    "30114": "319b090a5e0725a74d6ac6dd13790753a74307771443a9b717c59dd5d9acfbc4",
     "30115": "24790644f0ea3ee83f5fe730df7033f6e1c0ce45c14fc4647725ee6f7ef63f87",
     "30116": "535207d1bf91445bdba2a1bc1c3846fe4ed043be120248623d6e709562e6ca5a",
     "30117": "f2158ed5a1e9d459df2ce11478978d5719e408d015927a9430974393e85984c1",
@@ -4899,7 +4899,7 @@
     "37892": "a1abdd69c1a2d1708eca6f617064f92c893e3fcf17cb5d7b2b1ea0c85fb4adf9",
     "379": "127c105d1b993ae2481b1d8680a6d81d2d867b23dbd7c6419825b998472125eb",
     "3797": "9c6e9a2a5ba7163242580a9964972ef323093b7e699b604dbb154d392886ce67",
-    "38": "ccd84a2545166568ed7ceff0f8c336ee3a634b7926d5542c31c24d548f6bc9d9",
+    "38": "bdec585dd12266bb71ae124850e49d7fcb7dee31bec6e4d434b41a888d40021f",
     "3806": "8a3eabf2761a40e2765a0ca7b803d5eeaa5e5362ee840dfd416f4128da3747e3",
     "3807": "141f1606ab4eea1f24848e68c332d9faa8768c7534d35f809deb1d33c2bfd803",
     "38070": "77f85638bb536be50b0b8e12ee53cc2bb2a66aaf4ef256b8058da795ff2cb0c0",
@@ -6359,7 +6359,7 @@
     "60231": "03421d85b24793466fc2eaf56891302607c7a1c35999bc20693a9795a6a9e49f",
     "60232": "6b84a0fd57247179f7499c5c81d07e078353bff6de0b89b30baaabb0d2985cc6",
     "60233": "20aa33523212d64edfd849f37d72cb4b11beaf53b2a9ad7d433953c01d237ce8",
-    "60234": "aa5a9573bf80ef484cd4c3a232db2d84e011bf26d63038104b280868adbf5f1c",
+    "60234": "dd0f179506aa55c43c6286fa7e7f58c80de102e1436ada7c5e48ec1e67803434",
     "60235": "ea319c4643592cade7fc4b126c0ca72a579f62aec0b3a294fe7c655d46121843",
     "60236": "04f4184d21dad83f8b223f06118fd9e43916750e566364c8bdc315b8bd3e772e",
     "60237": "22c9d61d6bfce3c2aefd239ff993ebb92f6dbefb0aef4cbd6b15f534ef509ddb",
@@ -7455,12 +7455,8 @@
     "9999": "4276b93ea03534859578602a91a6f9b7a3c60de2fab505537b6671d0ae01c803"
   },
   "out_of_stock_all_warehouses_filtered_count": 103238,
-  "removed_from_in_stock_count": 3,
-  "removed_from_in_stock_offer_keys": [
-    "34656",
-    "34666",
-    "52226"
-  ],
+  "removed_from_in_stock_count": 0,
+  "removed_from_in_stock_offer_keys": [],
   "source_url": "https://lk.tdandrey.ru/partner-export/v1/a163560406b5776bda46922e46cf300ce492",
   "tombstones": {
     "10174": {
@@ -7978,12 +7974,8 @@
       "name": "Пятигорск"
     }
   ],
-  "zero_on_all_warehouses_count": 3,
-  "zero_on_all_warehouses_offer_keys": [
-    "34656",
-    "34666",
-    "52226"
-  ],
+  "zero_on_all_warehouses_count": 0,
+  "zero_on_all_warehouses_offer_keys": [],
   "zero_stock_count": 124,
   "zero_stock_offer_keys": [
     "10174",
