@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-24T10:53:02.805167+00:00",
+  "started_at": "2026-12-25T11:01:37.491548+00:00",
   "status": "ЗАВЕРШЕНО С ОШИБКАМИ",
   "mode": "daily",
   "dry_run": false,
@@ -18,13 +18,7 @@
     "purchase_selection": "максимальная valueOpt среди МСК/СПб с остатком >0; если оба остатка 0 — максимальная положительная valueOpt МСК/СПб",
     "missing": "если ранее сопоставленный товар исчез из выгрузки -> остатки 0; цены сохраняются"
   },
-  "warnings": [
-    {
-      "sku": "AND-150464",
-      "stage": "image",
-      "message": "KIT HTTP 400: {\"code\":\"LIMIT_EXCEEDED\",\"message\":\"Превышено максимальное количество файлов. Максимум — 300000.\",\"trace_id\":\"99f356b457199b87ef593b7d46d18a98\"}"
-    }
-  ],
+  "warnings": [],
   "errors": [
     {
       "sku": "000001",
@@ -18005,10 +17999,30 @@
       "sku": "150619",
       "stage": "daily_new",
       "message": "В KIT несколько характеристик 'Ширина, см'"
+    },
+    {
+      "sku": "150689",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150697",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150707",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
+    },
+    {
+      "sku": "150708",
+      "stage": "daily_new",
+      "message": "Нет положительной закупочной цены; новую карточку KIT пока не создаём"
     }
   ],
   "images_uploaded": 0,
-  "image_errors": 1,
+  "image_errors": 0,
   "source_count_total": 110678,
   "source_unique_sku": 110301,
   "source_pages": 23,
@@ -18037,9 +18051,9 @@
   ],
   "webasyst": {
     "type_id": "126",
-    "products_in_type": 11617,
-    "matched": 6574,
-    "price_updates": 6574,
+    "products_in_type": 11621,
+    "matched": 6578,
+    "price_updates": 6578,
     "missing_zeroed": 2362,
     "errors": [
       {
@@ -23065,12 +23079,12 @@
     ]
   },
   "kit_updates": {
-    "price_updates": 8539,
-    "stock_updates": 17084,
+    "price_updates": 8643,
+    "stock_updates": 17292,
     "missing_zeroed": 3,
     "mapped_without_price": 0
   },
   "daily_new_created": 100,
-  "mapped_total": 8646,
-  "finished_at": "2026-12-24T15:31:21.401384+00:00"
+  "mapped_total": 8746,
+  "finished_at": "2026-12-25T14:46:53.856553+00:00"
 }
