@@ -1,8 +1,8 @@
 {
   "api_format": "json",
   "api_product_count": 110678,
-  "changed_count": 13,
-  "checked_at_utc": "2026-12-25T22:57:34+00:00",
+  "changed_count": 2,
+  "checked_at_utc": "2026-12-26T05:55:37+00:00",
   "detected_stock_field_paths": [
     "stock.msk.value",
     "stock.ptg.value",
@@ -325,7 +325,7 @@
     "10871": "6fd969f0c04d346888247cf5bed3a70c5f5aa14ec21586f8a8c68af45debd0b8",
     "10872": "caa513bedf09a9bcde091c2b336b681e5cea873974ad5e180c99b681b177a19b",
     "10874": "82070010a61b3993210770a94539abd12eea0b11b1de98d74b5fbb3bd7ad092d",
-    "10876": "1388c5f213b2c8c2e60a4ecbdd7af44e1093962340f1b04c87098535cc15e7e0",
+    "10876": "88fc6767fd9ec0322cdebd5c21de3067c52e7119adbaf21beea6ed49309537a3",
     "108763": "371054f3cd532c979772bda2debb11c26525febacf65ba4d30981be88822edcf",
     "108779": "308564484482ec87214fe21fe6aa5f18b7cf69ccc3ff9df0f048e14406ab63b3",
     "10878": "50bd8b73ae60c6b0ca060154e1bcd58ffc9af6490cfa0a257566086bccefa83a",
@@ -2803,7 +2803,7 @@
     "18858": "8a36da7de3749ca2c41b8bc6b0ef5073dbea1981b93b1be22648a6f3a0a3980b",
     "18859": "3625d1c01522c61d80ff0f93823a81ef9354a4967b2628306f5ac133a4d9f8b4",
     "18860": "19031dff1a8d51570252af87d85322a97725725ac5c502550dd04a13d3d9fbe4",
-    "18861": "17371d641f5565d4df6f944f113ee0258a7da1dac992eed84a3efa0626c8ee11",
+    "18861": "bf9efda1f3ce078d969826348282ac0b70f6adac5512691f0725bb1ca4fbd7e4",
     "18864": "64062f348500bdb6711ff972a54d38333fc84255c41e522b0f10fe71bfc81d7f",
     "18865": "cb93b82c14b3c432711fbee084cbd431acf6294e185c6cb63e9660653d74fa13",
     "18866": "1c197c44c7ef1cb9d4b2ccd70ae8d52d0f4b7be5d354a28c2f5ff26863caec32",
@@ -7474,13 +7474,8 @@
     "9999": "4276b93ea03534859578602a91a6f9b7a3c60de2fab505537b6671d0ae01c803"
   },
   "out_of_stock_all_warehouses_filtered_count": 103219,
-  "removed_from_in_stock_count": 4,
-  "removed_from_in_stock_offer_keys": [
-    "29109",
-    "30207",
-    "31036",
-    "52409"
-  ],
+  "removed_from_in_stock_count": 0,
+  "removed_from_in_stock_offer_keys": [],
   "source_url": "https://lk.tdandrey.ru/partner-export/v1/a163560406b5776bda46922e46cf300ce492",
   "tombstones": {
     "10174": {
@@ -7998,13 +7993,8 @@
       "name": "Пятигорск"
     }
   ],
-  "zero_on_all_warehouses_count": 4,
-  "zero_on_all_warehouses_offer_keys": [
-    "29109",
-    "30207",
-    "31036",
-    "52409"
-  ],
+  "zero_on_all_warehouses_count": 0,
+  "zero_on_all_warehouses_offer_keys": [],
   "zero_stock_count": 124,
   "zero_stock_offer_keys": [
     "10174",
