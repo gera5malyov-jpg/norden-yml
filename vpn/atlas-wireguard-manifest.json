@@ -12,8 +12,10 @@
     "VPNTYPE-CHI1.conf",
     "VPNTYPE-DUB1.conf",
     "VPNTYPE-FRA2.conf",
+    "VPNTYPE-HEL1.conf",
     "VPNTYPE-HON2.conf",
     "VPNTYPE-IZM1.conf",
+    "VPNTYPE-LON1.conf",
     "VPNTYPE-MIN1.conf",
     "VPNTYPE-MOS1.conf",
     "VPNTYPE-MOS3.conf",
@@ -22,7 +24,8 @@
     "VPNTYPE-SIN1.conf",
     "VPNTYPE-STO1.conf",
     "VPNTYPE-TEL1.conf",
-    "VPNTYPE-TEL3.conf"
+    "VPNTYPE-TEL3.conf",
+    "VPNTYPE-WAR1.conf"
   ],
   "sha256": {
     "VPNTYPE-ALM1.conf": "9419e9efe96bede6c43ab0d5a332f5583733c36554a5707f0d690f5833b16514",
@@ -30,20 +33,23 @@
     "VPNTYPE-AMS5.conf": "b23b376851def90f42f164f64bb5a4467e3fefd11a817de51732ff0f126a0e12",
     "VPNTYPE-AST1.conf": "e32bb2cf75649ccd7b2af03b218f6b0170728180e43cd63af1312f339edffa0c",
     "VPNTYPE-ATL2.conf": "0870400af7d6721598bad1f2104df19484196a43700d17180a486cb3d2f1aca7",
-    "VPNTYPE-CHI1.conf": "b510438d8ace34c8b5d490fa7386afc66714d2781ef4c092d1c143b78bdeb1d2",
+    "VPNTYPE-CHI1.conf": "8298993f9b8d208ee6d20a82b0f5c98b0d1982e8a5d3aec4ea441103d3cb71e5",
     "VPNTYPE-DUB1.conf": "996227ed30fd451ee6682699c5aa9648e2dba3723e543e1f6b2b802f4d4aa2b3",
     "VPNTYPE-FRA2.conf": "28ad39e423dacc717b2bda4257e82f7596b4da31694a27057f217b3254d8c2ca",
-    "VPNTYPE-HON2.conf": "4b03963511a405d17f65285b4c9cb8afe965d310f93ee58e75ebc2ad42124480",
+    "VPNTYPE-HEL1.conf": "6b0991b88e6614dcb4b3a84d2f95ae08b9845b27d48d40af7701ae24926b1cf3",
+    "VPNTYPE-HON2.conf": "09d7d0429dc03f83a5b477f53e7459ca9062eed0b214cbee90b0f87145d099c4",
     "VPNTYPE-IZM1.conf": "3bab2f32de4c70386596caf9f1f0125f94bd09084234da931b8104c23c3911c1",
+    "VPNTYPE-LON1.conf": "13d37e9171ebe9ec78c242901d6a0c525b684266583a909bad6a102166a8b974",
     "VPNTYPE-MIN1.conf": "bfe5f13bc84bbb8592f17a48115e2e899e006085882a3c4bfab6ab41e4aae0e5",
-    "VPNTYPE-MOS1.conf": "640715b035f02b5f8dfa3b4ca1ebeece8b890835eb3db0e4159eb24e6901dd12",
+    "VPNTYPE-MOS1.conf": "9b75a97791b1fadc63e24da83fa3ad8987b9eb5f2369875a85435e9ac74db48b",
     "VPNTYPE-MOS3.conf": "97b15834a109499b1bd9456fe58f87959e2acc16c93ccda274b6acf60c574d65",
     "VPNTYPE-PAR1.conf": "83376b89734d159e6817c754b80a01a9f7739807bdb8cf77caf822d6384d0fb8",
     "VPNTYPE-PRA1.conf": "98be3615928408fecdff2965a60a2f0a1b06fc5a9c1cca844f30e764daad7a86",
     "VPNTYPE-SIN1.conf": "cf50b08e6a28fa14ce09ec5875aeaa78a6c0e48b957008177e502e90218398d3",
     "VPNTYPE-STO1.conf": "27dd8ecf06bcf9463c3c18430ac313a0b64e5144de948d0ce48bfb56612a0549",
     "VPNTYPE-TEL1.conf": "c33a42bee7313a8646ea6982700681ff4d451d91906423ff59c99daac60df84e",
-    "VPNTYPE-TEL3.conf": "55c65c80b3582402f0add6a48acf90a907fff46f06608b09c78f2ba6c3556108"
+    "VPNTYPE-TEL3.conf": "55c65c80b3582402f0add6a48acf90a907fff46f06608b09c78f2ba6c3556108",
+    "VPNTYPE-WAR1.conf": "d9d2c0e8f90b24bd03e1b59b620e8a573b168f6837cba8364e7b2c1520713db7"
   },
   "labels": {
     "VPNTYPE-ALM1.conf": "🇰🇿 Казахстан Алматы 100 Мбит/с WireGuard",
@@ -54,8 +60,10 @@
     "VPNTYPE-CHI1.conf": "🇺🇸 США Чикаго 100 Мбит/с WireGuard",
     "VPNTYPE-DUB1.conf": "🇦🇪 ОАЭ Дубай 100 Мбит/с WireGuard",
     "VPNTYPE-FRA2.conf": "🇩🇪 Германия Франкфурт 2 100 Мбит/с WireGuard",
+    "VPNTYPE-HEL1.conf": "🇫🇮 Финляндия Хельсинки 100 Мбит/с WireGuard",
     "VPNTYPE-HON2.conf": "🇭🇰 Гонконг Гонконг 2 100 Мбит/с WireGuard",
     "VPNTYPE-IZM1.conf": "🇹🇷 Турция Измир 100 Мбит/с WireGuard",
+    "VPNTYPE-LON1.conf": "🇬🇧 Британия Лондон 100 Мбит/с WireGuard",
     "VPNTYPE-MIN1.conf": "🇧🇾 Беларусь Минск 100 Мбит/с WireGuard",
     "VPNTYPE-MOS1.conf": "🇷🇺 Россия Москва 100 Мбит/с WireGuard",
     "VPNTYPE-MOS3.conf": "🇷🇺 Россия Москва 3 100 Мбит/с WireGuard",
@@ -64,12 +72,19 @@
     "VPNTYPE-SIN1.conf": "🇸🇬 Сингапур Сингапур 100 Мбит/с WireGuard",
     "VPNTYPE-STO1.conf": "🇸🇪 Швеция Стокгольм 100 Мбит/с WireGuard",
     "VPNTYPE-TEL1.conf": "🇮🇱 Израиль Тель-Авив 100 Мбит/с WireGuard",
-    "VPNTYPE-TEL3.conf": "🇮🇱 Израиль Тель-Авив 3 100 Мбит/с WireGuard"
+    "VPNTYPE-TEL3.conf": "🇮🇱 Израиль Тель-Авив 3 100 Мбит/с WireGuard",
+    "VPNTYPE-WAR1.conf": "🇵🇱 Польша Варшава 100 Мбит/с WireGuard"
   },
-  "updated_at": "2026-12-23T13:39:07.302760+00:00",
-  "added_on_last_scan": [],
+  "updated_at": "2026-12-26T12:54:19.798402+00:00",
+  "added_on_last_scan": [
+    "VPNTYPE-HEL1.conf",
+    "VPNTYPE-LON1.conf",
+    "VPNTYPE-WAR1.conf"
+  ],
   "removed_on_last_scan": [],
   "updated_on_last_scan": [
-    "VPNTYPE-TEL3.conf"
+    "VPNTYPE-CHI1.conf",
+    "VPNTYPE-HON2.conf",
+    "VPNTYPE-MOS1.conf"
   ]
 }
