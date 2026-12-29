@@ -2,9 +2,9 @@
   "status": "ok",
   "feed_url_requested": "http://deephouse.pro/upload/cutcat.xml",
   "feed_url_effective": "http://deephouse.pro/upload/cutcat.xml",
-  "source_products": 875,
+  "source_products": 860,
   "source_categories": 7,
-  "stock_exact_products": 875,
+  "stock_exact_products": 860,
   "stock_boolean_products": 0,
   "stock_missing_products": 0,
   "price_missing_products": 0,
@@ -145,14 +145,14 @@
       "pictures_count": 11
     }
   ],
-  "processed": 875,
+  "processed": 860,
   "created": 0,
-  "updated_existing": 875,
+  "updated_existing": 860,
   "duplicate_variants_archived": 0,
   "images_uploaded": 0,
-  "image_errors": 343,
-  "price_updates": 875,
-  "stock_updates": 1750,
+  "image_errors": 341,
+  "price_updates": 860,
+  "stock_updates": 1720,
   "errors": [],
   "warnings": [
     "DEEP-62926: image failed https://deephouse.ru/upload/iblock/0ce/95f8vbp3ysyfp6ufwy5gkn9yf8rm3kwd.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
@@ -209,8 +209,6 @@
     "DEEP-66922+64454: image failed https://deephouse.ru/upload/iblock/e89/pk9xad0u71p1i1ufo3435v17qqjlug5d.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-66922+64454: image failed https://deephouse.ru/upload/iblock/c77/r84ytma6svnesajpfzreskmnqowtxgvh.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-66922+64090: image failed https://deephouse.ru/upload/iblock/901/l64kdyhy7esyotti01qjywz8tjow0squ.png: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
-    "DEEP-62917: image failed https://deephouse.ru/upload/iblock/403/4zj4sqwwq4zxcp4ni9ctgjb3k4pd0sh1.png: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
-    "DEEP-62917: image failed https://deephouse.ru/upload/iblock/2e2/rihf1blg82sxhhp8f5q8yfjr9dbrqznl.png: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-64293: image failed https://deephouse.ru/upload/iblock/d0d/gw0n7j9ictk6ui6ych0vqut0i6fwqk2w/stulbonnbezhevayatkannozhkimetallpodderevo.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-64293: image failed https://deephouse.ru/upload/iblock/216/0dionnji86ks7ofgbolwmm61w3os52i5/IMG_9636.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-64293: image failed https://deephouse.ru/upload/iblock/ced/0uh4wh5p7dl4rcn0zd63m56cx8okyr42/IMG_9638.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
@@ -454,7 +452,9 @@
     "DEEP-61455: image failed https://deephouse.ru/upload/iblock/749/t6nljygqzzy66t1gp2edhwlqzqylc6fl/IMG_6989.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-61455: image failed https://deephouse.ru/upload/iblock/e9c/ef9npl2danxurlvzpy3c3clstg7fv1af/IMG_6990.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
     "DEEP-61455: image failed https://deephouse.ru/upload/iblock/527/3kd2e42jnw6ngwbth2m4k1zm0y3p434f/IMG_6984.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
-    "DEEP-61455: image failed https://deephouse.ru/upload/iblock/192/d3ay22p56v4noxmk2fixy7pc43133sod/IMG_6985.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    "DEEP-61455: image failed https://deephouse.ru/upload/iblock/192/d3ay22p56v4noxmk2fixy7pc43133sod/IMG_6985.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
+    "DEEP-61455: image failed https://deephouse.ru/upload/iblock/558/k1fsrox6y3vwwnwv0ivsrpsq2wtkgrll/IMG_4238.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files",
+    "DEEP-61455: image failed https://deephouse.ru/upload/iblock/1ce/u7susa19ihyyap7yz9bgqoa2yffe831b/IMG_4239.jpg: 400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
   ],
   "complete": true
 }
