@@ -1,6 +1,6 @@
 {
   "status": "УСПЕШНО",
-  "started_at": "2026-11-17T14:50:26+00:00",
+  "started_at": "2026-12-29T13:54:17+00:00",
   "dry_run": false,
   "source": "https://yourroom.ru/",
   "supplier": "ВашаКомната",
@@ -20,25 +20,253 @@
   "missing_rule": "если URL исчез из полного sitemap — остаток 0",
   "description_rule": "упоминания ВашаКомната/Вашакомната.РФ/yourroom.ru удаляются",
   "photo_rule": "используются только изображения без водяного знака; сначала ищется чистый оригинал, затем пробуется программное удаление; без пригодного фото карточка не создается",
-  "sitemap_urls": 551,
-  "product_pages_requested": 551,
-  "product_cards_parsed": 551,
-  "created": 8,
-  "updated": 538,
-  "zeroed_missing": 15,
-  "skipped_no_clean_photo": 5,
+  "sitemap_urls": 564,
+  "product_pages_requested": 564,
+  "product_cards_parsed": 564,
+  "created": 4,
+  "updated": 539,
+  "zeroed_missing": 22,
+  "skipped_no_clean_photo": 21,
   "skipped_no_price": 0,
-  "price_updates": 546,
-  "stock_updates": 561,
-  "images_clean_original": 188,
-  "images_clean_alternate": 1682,
+  "price_updates": 543,
+  "stock_updates": 565,
+  "images_clean_original": 189,
+  "images_clean_alternate": 1714,
   "images_watermark_removed": 13,
-  "images_rejected_watermark_or_error": 38,
-  "images_uploaded": 85,
-  "image_upload_errors": 35,
+  "images_rejected_watermark_or_error": 35,
+  "images_uploaded": 78,
+  "image_upload_errors": 92,
   "parse_errors": [],
   "errors": [],
   "warnings": [
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
+    {
+      "stage": "kit_image_upload",
+      "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
+    },
     {
       "stage": "kit_image_upload",
       "message": "400 Client Error: Bad Request for url: https://api.kit.yandex.net/v1/files"
@@ -233,8 +461,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-qmarta-15-shk-700q",
       "name": "Шкаф \"Марта-15\" ШК-700 0,7 м - Венге / Белфорт",
-      "customer_price": "11513",
-      "old_price": "23030",
+      "customer_price": "12481",
+      "old_price": "24960",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -993,8 +1221,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-2-stvorchatyj-shk-2-ronda-uluchshennaya-furnitura-venge",
       "name": "Шкаф 2-створчатый ШК-2 \"РОНДА\" (Улучшенная фурнитура) - венге/дуб белфорд",
-      "customer_price": "10622",
-      "old_price": "15170",
+      "customer_price": "11740",
+      "old_price": "16770",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -1027,8 +1255,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-3-stvorchatyj-shk-3-ronda-uluchshennaya-furnitura-venge",
       "name": "Шкаф трехдверный \"РОНДА\" ШК-3 (Улучшенная фурнитура) - венге/дуб белфорд",
-      "customer_price": "20625",
-      "old_price": "29460",
+      "customer_price": "23046",
+      "old_price": "32920",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -1218,8 +1446,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-kjoln-16x24-m-soft-smok",
       "name": "Модульная угловая кухня \"Кёльн\" 1,6x2,4 м (Н) - Софт маренго",
-      "customer_price": "64705",
-      "old_price": "84030",
+      "customer_price": "64882",
+      "old_price": "84260",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -1657,41 +1885,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/gostinaya-floramgs-7-vengebelyj-glyanets",
-      "name": "Гостиная \"Флора\" (МГС 7) исп.1 - Дуб Венге / Белый глянец",
-      "customer_price": "42789",
-      "old_price": "61130",
-      "manufacturer": "СВ-Мебель - Просто хорошая мебель",
-      "category_path": [
-        "Гостиные",
-        "Стенки в гостиную"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "2800x385x1966 мм",
-        "Вес": "145.8 кг",
-        "Объем": "0.23 м³",
-        "Размер ТВ ниши": "1200x758 мм",
-        "Ширина ТВ ниши": "1200",
-        "Высота ТВ ниши": "758",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "24 месяца",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Корпус: ЛДСП «Дуб Венге». Фасад: МДФ «Белый глянец». Стеклостворка: составная МДФ «Белый глянец» + прозрачное стекло 4 мм. Ручки: Ручка-скоба SV-49 (128 мм) Черный глянец. Опоры: Цоколь Направляющие ящиков: Роликовые Стандарт (Без возможности установки доводчиков). Петли створок: Стандарт. (Без доводчиков). Габаритные размеры изделия (ШхВхГ) 2800х1966х386 мм Размеры ниши под ТВ (ШхВхГ) 1200х758х300 мм. Конструктивно изделие представляет собой тумбу шириной 2000 мм с надстройкой в правой части и ",
-      "source_images": 8,
-      "clean_images": 8,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/tumba-dlya-obuvi-eva-tm-022-belyj",
       "name": "Тумба для обуви \"ЭВА\" ТМ-022 - Белый (Гладкий)",
       "customer_price": "3352",
@@ -1986,8 +2179,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-24-m",
       "name": "Модульная кухня \"Норд\" 2,4 м - софт латте/орех канадский",
-      "customer_price": "44374",
-      "old_price": "59170",
+      "customer_price": "46807",
+      "old_price": "62410",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2023,8 +2216,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-24-m-s",
       "name": "Модульная кухня \"Норд\" 2,4 м - софт латте/камень беж",
-      "customer_price": "44374",
-      "old_price": "55470",
+      "customer_price": "46807",
+      "old_price": "58510",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2167,8 +2360,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-14-m-n-soft-kakaokamen-bezh",
       "name": "Модульная кухня \"Норд\" 1,4 м Н - софт латте/камень беж",
-      "customer_price": "36770",
-      "old_price": "47750",
+      "customer_price": "38642",
+      "old_price": "50180",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2713,8 +2906,8 @@
     {
       "source_url": "https://yourroom.ru/products/kukhnya-nord-16-m-kamen-bezh",
       "name": "Кухня \"Норд\" 1,6 м - софт пломбир/камень беж",
-      "customer_price": "33392",
-      "old_price": "41740",
+      "customer_price": "34357",
+      "old_price": "42950",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -2752,8 +2945,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-spalnya-ronda-11",
       "name": "Модульная спальня \"Ронда\" №11 - Белое дерево",
-      "customer_price": "35660",
-      "old_price": "71320",
+      "customer_price": "39145",
+      "old_price": "78290",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Спальни",
@@ -3714,8 +3907,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-boston-km-800",
       "name": "Комод \"Бостон\" КМ-800 - Дуб крафт серый / Бетонный камень",
-      "customer_price": "6695",
-      "old_price": "9560",
+      "customer_price": "7430",
+      "old_price": "10610",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Комоды"
@@ -4156,8 +4349,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-4-kh-stvorchatyj-shk-4-ronda-uluchshennaya-furnitura",
       "name": "Шкаф 4-х створчатый ШК-4 \"РОНДА\" (Улучшенная фурнитура) - венге/дуб белфорд",
-      "customer_price": "27610",
-      "old_price": "57520",
+      "customer_price": "29940",
+      "old_price": "62380",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -5558,8 +5751,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-bruklin-20-m-klen-skandinavskij",
       "name": "Модульная кухня \"Бруклин\" 2,0 м - Клен скандинавский",
-      "customer_price": "31175",
-      "old_price": "40490",
+      "customer_price": "31668",
+      "old_price": "41130",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -5623,44 +5816,6 @@
       "source_images": 5,
       "clean_images": 3,
       "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/evro-sofa-topaz-forest-korichnevyj-mikrovelyur",
-      "name": "Евро-софа \"Топаз\" - Коричневый (велюр)",
-      "customer_price": "28900",
-      "old_price": "34000",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "2300x1050x940 мм",
-        "Вес": "102 кг",
-        "Объем": "1.5 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Шаговый",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Ширина спального места": "1400",
-        "Длина спального места": "2000",
-        "Ширина посадочного места, мм": "1400",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "12",
-        "Страна-производитель": "Россия",
-        "Цвет": "Коричневый (велюр)"
-      },
-      "description_preview": "Евро-софа «Топаз» – отличает элегантный вид и практичность. Оптимальное сочетание невысокой цены и качества. Габариты изделия: ширина 2300 мм, софа подойдет как для небольшой гостиной, так и для большого интерьерного пространства. Удобный шаговый механизм трансформации обеспечивает легкое раскладывание изделия. Разложенное спальное место имеет размеры 1400х2000 мм. Под спальным местом располагается вместительный ящик для хранения постельного белья. Надежный каркас из дерева гарантирует долгий ср",
-      "source_images": 5,
-      "clean_images": 5,
-      "clean_modes": [
-        "clean_original",
-        "clean_alternate",
         "clean_alternate",
         "clean_alternate",
         "clean_alternate"
@@ -5800,6 +5955,35 @@
       ]
     },
     {
+      "source_url": "https://yourroom.ru/products/170811175053170811180542170811181314170811181401",
+      "name": "Матрас Классик h12 см СЛ - 800х2000 мм",
+      "customer_price": "2490",
+      "old_price": "4530",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x2000x120 мм",
+        "Вес": "31 кг",
+        "Объем": "0.19 м³",
+        "Срок гарантии, месяцев": "12 месяцев",
+        "Ширина спального места": "800",
+        "Длина спального места": "2000",
+        "Материал чехла": "Текстиль",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Высота изделия - 120 мм. Жесткость - средняя. Максимальный вес на 1 спальное место - 90 кг. Состав: Ткань жаккард стег. на 100 г синтепона, ППУ 1 см, фетр, пруж. блок боннель, фетр, ППУ 1 см. без ппу отбортовки, усиление пружинного блока по углам.",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
       "source_url": "https://yourroom.ru/products/160830170903180320120346180321155607190610143238",
       "name": "Наматрасник аквастоп СЛ - 800х1900 мм",
       "customer_price": "1290",
@@ -5851,34 +6035,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/tumba-nord-to-800-dub-sonoma-2-2",
-      "name": "Тумба \"Норд\" ТО-800 СЛ - Дуб сонома",
-      "customer_price": "1990",
-      "old_price": "2840",
-      "manufacturer": "Интерьер-Центр",
-      "category_path": [
-        "Мебель для прихожей",
-        "Обувницы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "800x431x400 мм",
-        "Вес": "31 кг",
-        "Объем": "0.03 м³",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Тумба напольная станет элементом сквозной коллекции Норд или дополнит самостоятельный интерьер. - Ножки прямоугольные, Н-20 мм",
-      "source_images": 6,
-      "clean_images": 4,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-kastillo-tjomnyj-ekonom-h26-mm-uglovaya-850850-mm-2",
       "name": "Столешница \"ЭКОНОМ\" Кастилло тёмный (h26 мм) СЛ - угловая 850*850 мм",
       "customer_price": "8490",
@@ -5913,7 +6069,7 @@
       ],
       "characteristics": {
         "Габариты (ШхГхВ)": "400x450x600 мм",
-        "Вес": "26 кг",
+        "Вес": "31 кг",
         "Объем": "0.05 м³",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "36",
@@ -6458,8 +6614,8 @@
     {
       "source_url": "https://yourroom.ru/products/komod-km-002-uluchshennaya-furnitura-vengedub-belford",
       "name": "Комод с ящиками КМ-002 (Улучшенная фурнитура) - венге/дуб белфорд",
-      "customer_price": "6224",
-      "old_price": "13530",
+      "customer_price": "6544",
+      "old_price": "14230",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Комоды"
@@ -6957,9 +7113,11 @@
         "Страна-производитель": "Россия"
       },
       "description_preview": "",
-      "source_images": 0,
-      "clean_images": 0,
-      "clean_modes": []
+      "source_images": 1,
+      "clean_images": 1,
+      "clean_modes": [
+        "clean_alternate"
+      ]
     },
     {
       "source_url": "https://yourroom.ru/products/stoleshnitsa-chjornaya-sakhara-premium-h38-mm-1300-mm",
@@ -7163,8 +7321,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-1-stvorchatyj-shk-1-ronda-uluchshennaya-furnitura-dub-kraft-seryj--belyj",
       "name": "Шкаф 1-створчатый ШК-1 \"РОНДА\" (Улучшенная фурнитура) - Дуб крафт серый / Белый",
-      "customer_price": "7661",
-      "old_price": "9580",
+      "customer_price": "8236",
+      "old_price": "10300",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -7195,8 +7353,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-3-stvorchatyj-shk-3-ronda-uluchshennaya-furnitura-dub-kraft-seryj--belyj",
       "name": "Шкаф трехдверный \"РОНДА\" ШК-3 (Улучшенная фурнитура) - Дуб крафт серый / Белый",
-      "customer_price": "19774",
-      "old_price": "28250",
+      "customer_price": "21825",
+      "old_price": "31180",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -7228,8 +7386,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-2-stvorchatyj-shk-2-vega-s-zerkalom-uluchshennaya-furnitura-dub-kraft-seryj--belyj",
       "name": "Шкаф двухдверный \"Вега\" ШК-2 с зеркалом (Улучшенная фурнитура) - Дуб крафт серый / Белый",
-      "customer_price": "11161",
-      "old_price": "13950",
+      "customer_price": "11582",
+      "old_price": "14480",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -7527,8 +7685,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-oliva-20-m-belyj-metallik",
       "name": "Модульная кухня \"Олива\" 2,0 м - Белый металлик",
-      "customer_price": "34022",
-      "old_price": "44180",
+      "customer_price": "34189",
+      "old_price": "44400",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -7654,8 +7812,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-almeriya-shk-400-seryj-grafit-ldsp--barkhat-seryj-mdf",
       "name": "Шкаф \"Альмерия\" ШК-400 - Серый графит (ЛДСП) / Бархат серый (МДФ)",
-      "customer_price": "11632",
-      "old_price": "17900",
+      "customer_price": "11622",
+      "old_price": "17880",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Распашные шкафы",
@@ -7755,8 +7913,8 @@
     {
       "source_url": "https://yourroom.ru/products/kompyuternyj-stol-sk-17-yasen-shimo-temnyjyasen-shimo-svetlyj-2-2-2",
       "name": "Компьютерный стол \"СК-17\" СЛ - ясень шимо темный/ясень шимо светлый",
-      "customer_price": "6790",
-      "old_price": "11320",
+      "customer_price": "5990",
+      "old_price": "9980",
       "manufacturer": "Регион 058",
       "category_path": [
         "Столы",
@@ -8064,7 +8222,7 @@
         "Угловые шкафы"
       ],
       "characteristics": {
-        "Габариты (ШхГхВ)": "870x870x2200 мм",
+        "Габариты (ШхГхВ)": "870x870x2600 мм",
         "Вес": "132 кг",
         "Объем": "1.67 м³",
         "Материал каркаса": "ЛСДП; ЛДСП",
@@ -8552,7 +8710,7 @@
     {
       "source_url": "https://yourroom.ru/products/matras-debyut-1-1200kh2000-mm",
       "name": "Матрас \"Соул\" Боннель h 19 см - 1200х2000 мм",
-      "customer_price": "7892",
+      "customer_price": "8688",
       "old_price": "10552",
       "manufacturer": "Мелодия Сна",
       "category_path": [
@@ -9169,69 +9327,6 @@
       "source_images": 2,
       "clean_images": 2,
       "clean_modes": [
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/stellazh-rich-szh-002-dub-kraft-zolotoj--pastelnyj-zelenyj--sumerechnyj-goluboj",
-      "name": "Стеллаж \"RICH\" СЖ-002 - Дуб Крафт золотой / Пастельный зеленый / Сумеречный голубой",
-      "customer_price": "8617",
-      "old_price": "11490",
-      "manufacturer": "МК Стиль",
-      "category_path": [
-        "Распашные шкафы",
-        "Стеллажи"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "510x464x1306 мм",
-        "Вес": "44 кг",
-        "Объем": "0.09 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "ЛДСП",
-        "Тип сборки": "Универсальная",
-        "Тип петель": "Без доводчиков",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "24",
-        "Страна-производитель": "Россия",
-        "Цвет": "Дуб Крафт золотой / Пастельный зеленый / Сумеречный голубой"
-      },
-      "description_preview": "Стеллаж СЖ-002 имеет распашную створку из ЛДСП 16 мм. В створке произведена фрезеровка, заменяющая ручку. Длина фрезеровки 280 мм. Фасад внутренний. За створкой стеллажа ниша, разделенная полкой на две равные части по 187 мм высотой. Верхняя часть СЖ-002 разделена на 2 ниши, одинаковые по габаритам (Д. 476 х В.389 х Г.458) В одну нишу устанавливают короб из ЛДСП 16 мм (Д.474 х В.387 х Г.458) в цветовой гамме фасадов. Короб имеет заднюю стенку ЛДСП 16 мм и крепится к корпусу при помощи стяжки меж",
-      "source_images": 3,
-      "clean_images": 2,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/shkaf-uglovoj-rich-shk-003-dub-kraft-zolotoj--pastelnyj-zelenyj--sumerechnyj-goluboj",
-      "name": "Шкаф угловой \"RICH\" ШК-003 - Дуб Крафт золотой / Пастельный зеленый / Сумеречный голубой",
-      "customer_price": "17383",
-      "old_price": "24830",
-      "manufacturer": "МК Стиль",
-      "category_path": [
-        "Распашные шкафы",
-        "Угловые шкафы"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "904x904x2011 мм",
-        "Вес": "98 кг",
-        "Объем": "0.19 м³",
-        "Материал каркаса": "ЛДСП",
-        "Материал фасада": "ЛДСП",
-        "Тип сборки": "Универсальная",
-        "Тип петель": "Без доводчиков",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "24",
-        "Страна-производитель": "Россия",
-        "Цвет": "Дуб Крафт золотой / Пастельный зеленый / Сумеречный голубой"
-      },
-      "description_preview": "«Безопасность» и «Комфорт» - эти слова сразу приходят на ум, когда речь заходит о модульной детской Rich. Шкаф ШК-003 имеет распашную створку из ЛДСП 16 мм двух цветов. Фасады соединены между собой забивным соединителем фасадов Cuba d.5 мм, длина 70 мм. В верхних створках произведена фрезеровка, заменяющая ручку. Длина фрезеровки 308 мм. Створка внутренняя. Корпус шкафа ЛДСП 16мм в кромке 2,0 по видимой стороне в цвет корпуса, кромка скрытых частей изделия 0,4 мм, задние стенки ЛХДФ 3,2 мм. Внут",
-      "source_images": 4,
-      "clean_images": 3,
-      "clean_modes": [
-        "clean_alternate",
         "clean_alternate",
         "clean_alternate"
       ]
@@ -10439,48 +10534,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/divan-vykatnoj-garmoniya-4-120-siti-mikrovelyur--seryj-velyur",
-      "name": "Диван выкатной \"Гармония-4\" (пиковка) 120 - Сити (микровелюр) / Серый (велюр)",
-      "customer_price": "28560",
-      "old_price": "28560",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "1450x1070x920 мм",
-        "Вес": "97 кг",
-        "Объем": "1.43 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Нет",
-        "Механизм трансформации": "Выкатной",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "120",
-        "Ширина спального места": "1200",
-        "Длина спального места": "1900",
-        "Высота посадочного места, мм": "510",
-        "Ширина посадочного места, мм": "1200",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "18",
-        "Страна-производитель": "Россия",
-        "Цвет": "Сити (микровелюр) / Серый (велюр)"
-      },
-      "description_preview": "Выкатной диван \"Гармония 4\" - это удобный и функциональный элемент интерьера вашей гостиной. Благодаря своим компактным размерам, он легко разместится даже в небольшой комнате. Выкатной механизм позволяет быстро превратить диван в комфортное спальное место. Под съемным сидением расположен просторный ящик для хранения постельных принадлежностей, что обеспечивает дополнительное удобство в эксплуатации. Ширина подлокотника 125 мм. Спальное место: 1200*1900 мм. Наполнение: пружинный блок + ППУ. Накл",
-      "source_images": 6,
-      "clean_images": 6,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/stol-obedennyj-temp-03-raskladnoj-2-2",
       "name": "Стол обеденный \"Темп-03\" раскладной - Каспий светло-серый / Хром",
       "customer_price": "8556",
@@ -11069,8 +11122,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-nord-line-20-m-g-2",
       "name": "Модульная кухня \"Норд Line\" 2,0 м (стекло) СЛ - софт маренго/софт пломбир СЛ",
-      "customer_price": "41769",
-      "old_price": "52210",
+      "customer_price": "45911",
+      "old_price": "57390",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -12794,7 +12847,7 @@
       ],
       "characteristics": {
         "Габариты (ШхГхВ)": "380x396x435 мм",
-        "Вес": "4.08 кг",
+        "Вес": "31 кг",
         "Объем": "0.01 м³",
         "Материал каркаса": "Массив",
         "Материал ножек": "Массив",
@@ -13302,8 +13355,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-oskar-2-15-m",
       "name": "Шкаф-купе \"Оскар-2\" 1,5 м - Белый / Белый глянец",
-      "customer_price": "27962",
-      "old_price": "34950",
+      "customer_price": "37474",
+      "old_price": "46840",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -13362,43 +13415,6 @@
       "clean_modes": [
         "clean_alternate",
         "clean_alternate",
-        "clean_alternate",
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
-      "source_url": "https://yourroom.ru/products/divan-rubin-ogurtsy--seryj-velyur",
-      "name": "Диван \"Рубин\" - Огурцы / Серый (велюр)",
-      "customer_price": "27200",
-      "old_price": "36270",
-      "manufacturer": "Леноблпром",
-      "category_path": [
-        "Мягкая мебель",
-        "Диваны"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "2300x950x900 мм",
-        "Вес": "102 кг",
-        "Объем": "1.5 м³",
-        "Съемный чехол": "Нет",
-        "Декоративные подушки (подушки думки)": "Да",
-        "Механизм трансформации": "Шаговый",
-        "Материал каркаса": "Дерево",
-        "Наполнение": "Пружинный блок",
-        "Жесткость": "Средняя",
-        "Максимально допустимая нагрузка на 1 сп. место, кг": "140",
-        "Ширина спального места": "1400",
-        "Длина спального места": "2000",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "12",
-        "Страна-производитель": "Россия",
-        "Цвет": "Огурцы / Серый (велюр)"
-      },
-      "description_preview": "Диван «Рубин» – совмещает в себе привлекательный внешний вид и практичность. Имеет глубокую комфортную посадку, мягкие подлокотники и высокую спинку. Габариты изделия : ширина 2300 мм, высота 900 мм, глубина 950 мм позволяют установить мебель в помещении любой площади. Под сиденьем располагается вместительный ящик для хранения постельного белья. Удобный шаговый механизм трансформации обеспечивает быстрое раскладывание изделия. Образуемое спальное место имеет размеры 1400х2000 мм. Внутренний напо",
-      "source_images": 3,
-      "clean_images": 3,
-      "clean_modes": [
         "clean_alternate",
         "clean_alternate",
         "clean_alternate"
@@ -13850,7 +13866,7 @@
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
         "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -13879,7 +13895,7 @@
         "Объем": "0.21 м³",
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -13967,7 +13983,7 @@
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
         "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -13998,7 +14014,7 @@
         "Материал каркаса": "ЛДСП",
         "Материал фасада": "ЛДСП",
         "Тип петель": "Без доводчиков",
-        "Тип направляющих ящиков": "Роликовые",
+        "Тип направляющих ящиков": "Шариковые",
         "Нужна ли сборка": "Да",
         "Срок гарантии, месяцев": "12",
         "Страна-производитель": "Россия",
@@ -14267,8 +14283,8 @@
     {
       "source_url": "https://yourroom.ru/products/shkaf-kupe-bergen-shk-1000-seryj-grafit",
       "name": "Шкаф-купе \"Берген\" ШК-1000 - Серый графит",
-      "customer_price": "17543",
-      "old_price": "19490",
+      "customer_price": "19415",
+      "old_price": "21570",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Шкафы-купе"
@@ -15573,33 +15589,6 @@
       ]
     },
     {
-      "source_url": "https://yourroom.ru/products/stoleshnitsa-chernyj-tunis-38-mm-sl-2",
-      "name": "Столешница \"Дуб вотан\" № 111 глянец 38 мм СЛ - 3000 мм СЛ",
-      "customer_price": "6273",
-      "old_price": "8960",
-      "manufacturer": "Европа",
-      "category_path": [
-        "Мебель для кухни",
-        "Мойки, планки, аксессуары для кухни",
-        "Столешницы для кухни"
-      ],
-      "characteristics": {
-        "Габариты (ШхГхВ)": "3000x600x38 мм",
-        "Вес": "31 кг",
-        "Объем": "0.21 м³",
-        "Нужна ли сборка": "Да",
-        "Срок гарантии, месяцев": "12",
-        "Страна-производитель": "Россия"
-      },
-      "description_preview": "Столешницы толщины 38 мм изготавливаются из ВЛДСП (древесно-стружечной плиты повышенной влагостойкости). Столешницы облицованы декоративным пластиком HPL, который выдерживают большую нагрузку, гигиеничен, легко очищается и является экологически чистым материалом.",
-      "source_images": 2,
-      "clean_images": 2,
-      "clean_modes": [
-        "clean_alternate",
-        "clean_alternate"
-      ]
-    },
-    {
       "source_url": "https://yourroom.ru/products/stenovaya-panel-biskajskaya-sosna-101-matovyj-sl",
       "name": "Стеновая панель \"Бискайская сосна\" №101 матовый СЛ - 3000 мм СЛ",
       "customer_price": "3584",
@@ -16281,8 +16270,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-keln-20-m-ajvori-soft",
       "name": "Модульная кухня \"Кельн\" 2,0 м - Айвори софт",
-      "customer_price": "40792",
-      "old_price": "45320",
+      "customer_price": "41915",
+      "old_price": "46570",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -16319,8 +16308,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-keln-26-m-plombir-soft",
       "name": "Модульная кухня \"Кельн\" 2,6 м - Пломбир софт",
-      "customer_price": "56225",
-      "old_price": "62470",
+      "customer_price": "58320",
+      "old_price": "64800",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -16357,8 +16346,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-uglovaya-kukhnya-keln-1820-m-ajvori-soft",
       "name": "Модульная угловая кухня \"Кельн\" 1,8*2,0 м - Айвори софт",
-      "customer_price": "60221",
-      "old_price": "66910",
+      "customer_price": "61754",
+      "old_price": "68620",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -16393,8 +16382,8 @@
     {
       "source_url": "https://yourroom.ru/products/modulnaya-kukhnya-london-20-m",
       "name": "Модульная кухня \"Лондон\" 2,0 м - Дуб изумруд",
-      "customer_price": "39690",
-      "old_price": "44100",
+      "customer_price": "40424",
+      "old_price": "44920",
       "manufacturer": "Интерьер-Центр",
       "category_path": [
         "Мебель для кухни",
@@ -17172,8 +17161,8 @@
     {
       "source_url": "https://yourroom.ru/products/stul-afon-okean-velyur--chernyj-muar-konus-2-2",
       "name": "Стул \"Афон\" SL - Океан (велюр) / Черный муар (конус)",
-      "customer_price": "9290",
-      "old_price": "15480",
+      "customer_price": "8790",
+      "old_price": "14650",
       "manufacturer": "СуперДома",
       "category_path": [
         "Стулья и табуреты",
@@ -17519,11 +17508,666 @@
         "clean_alternate",
         "clean_alternate"
       ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/namatrasnik-akvastop-2-2",
+      "name": "Наматрасник аквастоп СЛ - 2000х2000 мм СЛ",
+      "customer_price": "2337",
+      "old_price": "7790",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Наматрасники для матраса"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2000x2000 мм",
+        "Вес": "31 кг",
+        "Объем": "0 м³",
+        "Срок гарантии, месяцев": "12",
+        "Ширина спального места": "2000",
+        "Длина спального места": "2000",
+        "Материал чехла": "Текстиль",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Гигиенический наматрасник из трикотажной ткани, защищающий от влаги. Предназначен для защиты от влаги и загрязнений. Продлевает срока эксплуатации матраса.",
+      "source_images": 3,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/matras-optima-mix-nezavisimye-pruzhiny800x1800mm19-2",
+      "name": "Матрас Оптима Микс (независимые пружины) h21 см СЛ - 800х1800 мм СЛ",
+      "customer_price": "6500",
+      "old_price": "21670",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Матрасы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x1800x190 мм",
+        "Вес": "31 кг",
+        "Объем": "0.26 м³",
+        "Срок гарантии, месяцев": "12 месяцев",
+        "Ширина спального места": "800",
+        "Длина спального места": "1800",
+        "Материал чехла": "Текстиль",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Матрас Optima на независимых пружинах максимально точно подстраивается под изгибы тела спящего и обеспечивает правильное положение позвоночника. Матрасы на таком блоке наиболее популярные, так как они создают оптимальные условия для комфортного и здорового сна. Матрас средней жесткости. Состав: ткань трикотаж бамбук, стеганный на 200гр. синтепона, кокосовая койра 1 см, ППУ 2 см, термовойлок, независимый пружинный блок 256, ППУ отбартовка усиленная. Рекомендуемый вес на одно спальное место до 110",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/namatrasnik-polikoton-barashki-12002000-mm-2-2-2-2",
+      "name": "Наматрасник с синтепоном (поликотон) СЛ - 1200х2000 мм СЛ",
+      "customer_price": "702",
+      "old_price": "2340",
+      "manufacturer": "Виктория",
+      "category_path": [
+        "Матрасы, наматрасники",
+        "Наматрасники для матраса"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x2000x200 мм",
+        "Вес": "31 кг",
+        "Объем": "0 м³",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "",
+      "source_images": 1,
+      "clean_images": 1,
+      "clean_modes": [
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-vega-1200-bez-zerkala-belyj-gladkij",
+      "name": "Шкаф трехдверный \"Вега\" 1200 без зеркала - Белый гладкий",
+      "customer_price": "12502",
+      "old_price": "14710",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x510x1980 мм",
+        "Вес": "98.6 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Белый гладкий"
+      },
+      "description_preview": "Трёхстворчатый шкаф \"Вега\" 1200 - практичное решение для организации хранения вещей и текстиля. Лаконичный дизайн с глухими фасадами гармонично дополнит интерьер спальни, гостиной или детской комнаты. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней части позволяют удобно рассортировать бельё, аксессуары, документы и мелкие вещи. Платяное отделение со штангой предназначено для бережного хранения верхней одежды, платьев и костюмов на вешалках. Бельевая секция с полкам",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-trekhdvernyj-vega-1200-s-zerkalom-dub-votan",
+      "name": "Шкаф трехдверный \"Вега\" 1200 с зеркалом - Дуб вотан",
+      "customer_price": "14125",
+      "old_price": "16620",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1200x510x1980 мм",
+        "Вес": "105.5 кг",
+        "Объем": "0.03 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "Зеркало; ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб вотан"
+      },
+      "description_preview": "Распашной шкаф \"Вега\" 1200 объединяет функции вместительного шкафа, бельевого комода и полноростового зеркала. Зеркальный фасад делает комнату светлее и помогает легко подобрать образ перед выходом. Лаконичный дизайн гармонично дополнит интерьер спальни, гостиной или детской комнаты. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней части позволяют удобно рассортировать бельё, аксессуары, документы и мелкие вещи. Платяное отделение со штангой предназначено для бережно",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-vega-1600-bez-zerkala-grafit",
+      "name": "Шкаф четырехдверный \"Вега\" 1600 без зеркала - Графит",
+      "customer_price": "15475",
+      "old_price": "18210",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1600x510x1980 мм",
+        "Вес": "121.7 кг",
+        "Объем": "0.04 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Графит"
+      },
+      "description_preview": "Четырёхстворчатый шкаф \"Вега\" 1600 с тремя ящиками - полноценная гардеробная система в современном лаконичном исполнении. Благодаря увеличенной ширине 1600 мм и встроенным ящикам модель легко заменяет сразу несколько предметов мебели в спальне или гостиной. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней центральной части заменяют комод и подходят для хранения белья, аксессуаров, документов и мелких вещей. Широкое платяное отделение со штангой позволяет свободно раз",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-vega-1600-bez-zerkala-dub-votan--grafit",
+      "name": "Шкаф четырехдверный \"Вега\" 1600 без зеркала - Дуб вотан / Графит",
+      "customer_price": "15475",
+      "old_price": "18210",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1600x510x1980 мм",
+        "Вес": "121.7 кг",
+        "Объем": "0.04 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб вотан / Графит"
+      },
+      "description_preview": "Четырёхстворчатый шкаф \"Вега\" 1600 с тремя ящиками - полноценная гардеробная система в современном лаконичном исполнении. Благодаря увеличенной ширине 1600 мм и встроенным ящикам модель легко заменяет сразу несколько предметов мебели в спальне или гостиной. Продуманное внутреннее наполнение: Три вместительных выдвижных ящика в нижней центральной части заменяют комод и подходят для хранения белья, аксессуаров, документов и мелких вещей. Широкое платяное отделение со штангой позволяет свободно раз",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-vega-1600-kombinirovannyj-s-zerkalom-grafit",
+      "name": "Шкаф четырехдверный \"Вега\" 1600 комбинированный с зеркалом - Графит",
+      "customer_price": "18647",
+      "old_price": "21940",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Трехдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1600x510x1980 мм",
+        "Вес": "135.2 кг",
+        "Объем": "0.05 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "Зеркало; ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Графит"
+      },
+      "description_preview": "Четырехстворчатый шкаф \"Вега\" 1600 с зеркалом сочетает функциональную систему хранения и элегантный внешний вид. Зеркальные вставки на фасадах позволяют оценить образ в полный рост, визуально расширяют границы комнаты и добавляют помещению света. Продуманная эргономика и наполнение: Левая секция (бельевая). Четыре широкие полки формируют пять просторных отделений для трикотажа, текстиля и сезонных вещей. Правая верхняя секция (платяная). Оборудована надежной штангой для бережного хранения одежды",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-vega-3yam-800-dub-votan--belyj-gladkij",
+      "name": "Шкаф двухдверный \"Вега\" 3ЯМ 800 - Дуб Вотан / Белый гладкий",
+      "customer_price": "8658",
+      "old_price": "9620",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Двухдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x510x1980 мм",
+        "Вес": "62.1 кг",
+        "Объем": "0.13 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Дуб Вотан / Белый гладкий"
+      },
+      "description_preview": "Двухдверный шкаф \"Вега\" 3ЯМ - это компактная и функциональная система хранения, которая сочетает в себе платяное отделение, полки и выдвижные ящики. Внутреннее наполнение и конструкция: Левая секция (со штангой): для аккуратного размещения одежды на плечиках. Правая секция: разделена горизонтально на две функциональные зоны: Бельевое отделение (с тремя полками, образующими четыре ниши) - для хранения сложенных вещей, постельного белья или коробок. Три вместительных выдвижных ящика. Они оснащены ",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-dvukhdvernyj-vega-3yam-800-s-zerkalom-satin",
+      "name": "Шкаф двухдверный \"Вега\" 3ЯМ 800 с зеркалом - Сатин",
+      "customer_price": "10280",
+      "old_price": "11420",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Двухдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "800x510x1980 мм",
+        "Вес": "69.1 кг",
+        "Объем": "0.13 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "Зеркало; ЛДСП",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Сатин"
+      },
+      "description_preview": "Двухдверный шкаф \"Вега\" 3ЯМ объединяет функции вместительного шкафа, бельевого комода и полноростового зеркала. Зеркальный фасад делает комнату светлее и помогает легко подобрать образ перед выходом. Лаконичный дизайн гармонично дополнит интерьер спальни, гостиной или детской комнаты. Внутреннее наполнение и конструкция: Левая секция (со штангой): для аккуратного размещения одежды на плечиках. Правая секция: разделена горизонтально на две функциональные зоны: Бельевое отделение (с тремя полками,",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-odnodvernyj-vega-400-mokko",
+      "name": "Шкаф однодверный \"Вега\" 400 - Мокко",
+      "customer_price": "6589",
+      "old_price": "7320",
+      "manufacturer": "Эра",
+      "category_path": [
+        "Распашные шкафы",
+        "Однодверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "400x510x1980 мм",
+        "Вес": "49.5 кг",
+        "Объем": "0.1 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Мокко"
+      },
+      "description_preview": "Однодверный шкаф \"Вега\" - это узкий распашной шкаф-пенал с выдвижными ящиками, который подойдет для спальни, детской, гостиной или прихожей. Компактный и вместительный шкаф \"Вега\" выполнен в современном лаконичном дизайне: отсутствие накладных ручек (фасады открываются за выступающие торцы) делает корпус визуально легким и аккуратным. Внутреннее наполнение и функционал: Верхняя секция. Закрытое отделение за распашной дверцей с тремя вместительными полками (образуют четыре ниши) для сложенной оде",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/shkaf-chetyrekhdvernyj-venturo-shk-003-s-antresolyu-kashemir",
+      "name": "Шкаф четырехдверный \"Вентуро\" ШК-003 с антресолью - Кашемир",
+      "customer_price": "24706",
+      "old_price": "27450",
+      "manufacturer": "МК Стиль",
+      "category_path": [
+        "Распашные шкафы",
+        "Четырёхдверные шкафы"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1803x510x2526 мм",
+        "Вес": "177 кг",
+        "Объем": "0.29 м³",
+        "Материал каркаса": "ЛДСП",
+        "Материал фасада": "ЛДСП",
+        "Тип сборки": "Не универсальная",
+        "Тип петель": "Без доводчиков",
+        "Тип направляющих ящиков": "Шариковые",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "24",
+        "Страна-производитель": "Россия",
+        "Цвет": "Кашемир"
+      },
+      "description_preview": "Состав комплекта Шкаф четырехдверный \"Вентуро\" ШК-003 с ящиками Кашемир В комплекте 1 шт Габариты ШхГхВ (мм) 1803 x 510 x 2075 Антресоль двухдверная \"Вентуро\" Кашемир В комплекте 2 шт Габариты ШхГхВ (мм) 900 x 509 x 541 Шкаф ВЕНТУРО ШК-003 - модель с четырьмя створками идеально подойдет для большой семьи, предоставив каждому члену семьи свое организованное пространство для хранения. Ключевые особенности: Максимальная вместимость: Просторная конструкция с четырьмя створками и тремя выдвижными ящи",
+      "source_images": 8,
+      "clean_images": 8,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-amsterdam-3",
+      "name": "Еврософа \"Амстердам-3\" шаговый - Серый (велюр) / Вензель (флок на рогожке)",
+      "customer_price": "30780",
+      "old_price": "34200",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Шаговый",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Амстердам\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 215х95х80 см Механизм трансформации: шаговый Наполнение: Независимый пружинный блок в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Вариант",
+      "source_images": 5,
+      "clean_images": 5,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-deli-seryj--print-london-velyur",
+      "name": "Еврософа \"Дели\" - Серый / Принт Лондон (велюр)",
+      "customer_price": "23400",
+      "old_price": "26000",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1850x900x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия"
+      },
+      "description_preview": "Еврософа \"Дели\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 135х185 см Общие габариты (ШхГхВ): 185х90х80 см Механизм трансформации: выкатной Наполнение: Независимый пружинный блок в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты обивки. Велюр, рогожка, микров",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-nikol-chernyj-velyur-seryj-rogozhka--venzel-flok-na-rogozhke-2",
+      "name": "Еврософа \"Николь\" выкатной - Черный (велюр), Серый (рогожка) / Вензель (флок на рогожке)",
+      "customer_price": "30060",
+      "old_price": "33400",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2150x950x800 мм",
+        "Вес": "60 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Черный (велюр), Серый (рогожка) / Вензель (флок на рогожке)"
+      },
+      "description_preview": "Еврософа \"Николь\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 140х190 см Ширина подлокотников: 12 см Общие габариты (ШхГхВ): 215х95х80 см Механизм трансформации: выкатной Наполнение: Независимый пружинный блок в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Варианты ",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_original",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-uglovaya-amsterdam-2-vykatnoj-seryj-rogozhka-ugol-levyj-7",
+      "name": "Еврософа угловая \"Амстердам-2\" выкатной - Серый (рогожка), угол левый \"7\"",
+      "customer_price": "36000",
+      "old_price": "40000",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Угловые диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2350x950x850 мм",
+        "Вес": "100 кг",
+        "Объем": "1.8 м³",
+        "Как определяется угол": "Стоя",
+        "Съемный чехол": "Нет",
+        "Декоративные подушки (подушки думки)": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Длина спального места": "2000",
+        "Ширина спального места": "1400",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Серый (рогожка), угол левый \"7\""
+      },
+      "description_preview": "Угловая еврософа \"Амстердам-2\" сочетает лаконичный современный дизайн и функциональность для ежедневного сна и отдыха. Угловой модуль образует удобную зону для отдыха сидя или полулежа, а мягкие приспинные подушки в комплекте обеспечивают комфортную поддержку спины. Механизм трансформации: Выкатной Наполнение: Независимый пружинный блок в сочетании с ППУ. Ящик для белья: Есть Ширина подлокотников: 5-18 см Спальное место: 140х200 см Габариты: 235х95х85 см",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-trasformer-stambul-vykatnoj-korichnevyj-velyur-ugol-pravyj-g",
+      "name": "Еврософа-трасформер \"Стамбул\" выкатной - Коричневый (велюр), угол правый \"Г\"",
+      "customer_price": "42120",
+      "old_price": "46800",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Угловые диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "2500x950x800 мм",
+        "Вес": "130 кг",
+        "Объем": "1.9 м³",
+        "Как определяется угол": "Стоя",
+        "Съемный чехол": "Нет",
+        "Декоративные подушки (подушки думки)": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Длина спального места": "2000",
+        "Ширина спального места": "1400",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "Коричневый (велюр), угол правый \"Г\""
+      },
+      "description_preview": "Угловая еврософа-трансформер \"Стамбул\" объединяет в себе современный дизайн, продуманную эргономику и функциональность для комфортного отдыха днем и полноценного сна ночью. Главная особенность модели - широкие практичные подлокотники, в одном встроена выдвижная секция с удобными полками. Механизм трансформации: Выкатной Наполнение: Независимый пружинный блок в сочетании с ППУ. Ящик для белья: Есть Ширина подлокотников: 25 см Спальное место: 140х200 см Габариты: 250х95х85 см",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_original"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/evrosofa-parizh-2-vykatnoj-160kh190sm-zelenyj-velyur",
+      "name": "Диван \"Париж-2\" выкатной 1,75 м - 175 см, Зеленый (велюр)",
+      "customer_price": "27900",
+      "old_price": "31000",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1750x900x1050 мм",
+        "Вес": "85 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1600",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "175 см, Зеленый (велюр)"
+      },
+      "description_preview": "Еврософа \"Париж-2\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные характеристики и габариты: Спальное место: 160х190 см Механизм трансформации: выкатной Наполнение: Независимый пружинный блок в сочетании с ППУ. Каркас: Комбинация массива дерева, фанеры, ЛДСП и ДВП высокой плотности. Бельевой ящик: Встроенный короб под сиденьем для хранения постельных принадлежностей. Ширина низких подлокотников: 5 см Показано базовое исполнение. Пропорции ",
+      "source_images": 3,
+      "clean_images": 3,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/divan-dubaj-169-sm-bezhevyj--korichnevyj-rogozhka",
+      "name": "Диван \"Дубай\" 1,69 м - 169 см, Бежевый / Коричневый (рогожка)",
+      "customer_price": "30600",
+      "old_price": "34000",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1690x900x1050 мм",
+        "Вес": "70 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "169 см, Бежевый / Коричневый (рогожка)"
+      },
+      "description_preview": "Диван \"Дубай\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные преимущества и особенности: Функциональные подлокотники. Деревянные подлокотники не только защищают обивку от истирания в самых уязвимых местах, но и заменяют компактный придиванный столик. На них удобно поставить чашку с напитком, положить книгу, смартфон или пульт от телевизора. Экономия пространства: Продуманная конструкция сохраняет полезную площадь комнаты, что особенно акту",
+      "source_images": 6,
+      "clean_images": 6,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate",
+        "clean_alternate"
+      ]
+    },
+    {
+      "source_url": "https://yourroom.ru/products/divan-london-3-173-m",
+      "name": "Диван \"Лондон-3\" 1,73 м - 140х190 см, Бежевый мрамор (велюр)",
+      "customer_price": "28800",
+      "old_price": "32000",
+      "manufacturer": "Уют Мебель",
+      "category_path": [
+        "Мягкая мебель",
+        "Диваны"
+      ],
+      "characteristics": {
+        "Габариты (ШхГхВ)": "1730x900x1050 мм",
+        "Вес": "70 кг",
+        "Объем": "0.95 м³",
+        "Съемный чехол": "Нет",
+        "Механизм трансформации": "Выкатной",
+        "Материал каркаса": "Брус, фанера, ЛДСП, ДВП.",
+        "Наполнение": "Независимый пружинный блок",
+        "Жесткость": "Средняя",
+        "Ширина спального места": "1400",
+        "Длина спального места": "1900",
+        "Нужна ли сборка": "Да",
+        "Срок гарантии, месяцев": "12",
+        "Страна-производитель": "Россия",
+        "Цвет": "140х190 см, Бежевый мрамор (велюр)"
+      },
+      "description_preview": "Диван \"Лондон-3\" - это прямой раскладной диван-кровать на пружинном блоке, предназначенный для ежедневного сна. Основные преимущества и особенности: Трансформация в спальное место: Надежный выкатной механизм раскладывания позволяет за несколько секунд превратить диван в кровать для ежедневного сна. Дополнительное хранение: Вместительный бельевой ящик под сиденьем помогает аккуратно организовать хранение постельных принадлежностей и сезонных вещей. Комфортная посадка: Оптимальная жесткость наполн",
+      "source_images": 2,
+      "clean_images": 2,
+      "clean_modes": [
+        "clean_alternate",
+        "clean_alternate"
+      ]
     }
   ],
   "complete": true,
-  "days_since_last_success": 14.0,
-  "sitemap_urls_total": 7785,
+  "days_since_last_success": 41.89,
+  "sitemap_urls_total": 7981,
   "warehouse_id": "019a5ab3-c024-706c-8b63-9059588d3d76",
-  "finished_at": "2026-11-17T16:32:51+00:00"
+  "finished_at": "2026-12-29T15:48:31+00:00"
 }
