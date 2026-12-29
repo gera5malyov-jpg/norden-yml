@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-29T13:58:34.362145+00:00",
+  "started_at_utc": "2026-12-29T15:29:00.985832+00:00",
   "mode": "is_autoarchived_true_only",
   "max_restore_per_run": 100,
   "archived_total_reported": null,
@@ -15,7 +15,7 @@
   "outcome": "fatal_error",
   "fatal_error": {
     "type": "OzonAPIError",
-    "message": "Ozon API error on /v3/product/list: HTTP 403: {\"code\":7, \"message\":\"Api-key has expired, generate a new one\"}"
+    "message": "Ozon API error on /v3/product/list: HTTP None: <urlopen error timed out>"
   },
-  "finished_at_utc": "2026-12-29T13:58:35.655438+00:00"
+  "finished_at_utc": "2026-12-29T15:37:09.091003+00:00"
 }
