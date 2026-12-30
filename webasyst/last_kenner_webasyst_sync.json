@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-29T12:56:16.658115+00:00",
+  "started_at": "2026-12-30T12:20:01.351686+00:00",
   "source": "Yandex KIT only",
   "routing_characteristic": "Webasyst=334",
   "type_name": "kennermebel-334",
@@ -15,10 +15,10 @@
   "webasyst_duplicate_skus": 0,
   "processed": 88,
   "created": 0,
-  "updated_prices_stock": 3,
+  "updated_prices_stock": 4,
   "summaries_updated_from_kit": 0,
   "kit_variants_without_images": 1,
-  "unchanged": 85,
+  "unchanged": 84,
   "features_created": 0,
   "feature_values_written": 0,
   "file_urls_resolved": 1426,
@@ -489,24 +489,24 @@
   "sample_new": [],
   "sample_updates": [
     {
+      "sku": "334-320826",
+      "fields": [
+        "stock"
+      ],
+      "price": "19760.00",
+      "compare_price": "19760.00",
+      "stock": 42,
+      "images_in_summary": 19
+    },
+    {
       "sku": "334-320851",
       "fields": [
         "stock"
       ],
       "price": "17340.00",
       "compare_price": "17340.00",
-      "stock": 32,
+      "stock": 26,
       "images_in_summary": 17
-    },
-    {
-      "sku": "334-320852",
-      "fields": [
-        "stock"
-      ],
-      "price": "17340.00",
-      "compare_price": "17340.00",
-      "stock": 36,
-      "images_in_summary": 13
     },
     {
       "sku": "334-323459",
@@ -515,13 +515,23 @@
       ],
       "price": "32770.00",
       "compare_price": "32770.00",
-      "stock": 4,
+      "stock": 6,
       "images_in_summary": 13
+    },
+    {
+      "sku": "334-324794",
+      "fields": [
+        "stock"
+      ],
+      "price": "43910.00",
+      "compare_price": "43910.00",
+      "stock": 22,
+      "images_in_summary": 18
     }
   ],
   "complete": false,
   "webasyst_routing_feature_code": "kenner_f93046718124",
   "webasyst_334_products": 88,
-  "finished_at": "2026-12-29T13:43:23.757104+00:00",
+  "finished_at": "2026-12-30T13:31:19.212179+00:00",
   "status": "degraded"
 }
